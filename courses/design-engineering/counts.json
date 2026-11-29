@@ -1,11 +1,11 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-11-28",
- "postings_in_file": 163993,
- "open_postings": 84487,
+ "snapshot": "2026-11-29",
+ "postings_in_file": 164952,
+ "open_postings": 84476,
  "track_totals": {
-  "1": 3159,
-  "3": 3186,
+  "1": 3160,
+  "3": 3187,
   "2": 74
  },
  "track_early": {
@@ -829,7 +829,7 @@
   {
    "title": "Solutions Engineer / Solutions Architect",
    "track": "3",
-   "postings": 1146,
+   "postings": 1147,
    "companies": 195,
    "early": 6,
    "top_companies": [
@@ -1033,7 +1033,7 @@
   {
    "title": "Product Designer",
    "track": "1",
-   "postings": 296,
+   "postings": 297,
    "companies": 125,
    "early": 15,
    "top_companies": [
@@ -2362,14 +2362,14 @@
    ]
   }
  ],
- "matched": 6386,
+ "matched": 6388,
  "first_run": false,
- "previous_snapshot": "2026-11-27",
- "new": 29,
- "closed": 33,
+ "previous_snapshot": "2026-11-28",
+ "new": 1,
+ "closed": 1,
  "track_new": {
-  "1": 10,
-  "2": 1,
-  "3": 18
+  "1": 1,
+  "2": 0,
+  "3": 0
  }
 }
