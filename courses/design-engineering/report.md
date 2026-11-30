@@ -1,34 +1,45 @@
-# Digital Experience Engineering (INFO 7375): job search by track, 2026-11-29
+# Digital Experience Engineering (INFO 7375): job search by track, 2026-11-30
 
 ## Executive summary
 
-**What this is.** The day's search of 84,476 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
+**What this is.** The day's search of 84,467 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
 
 **Why read it.** To see what is open now for each track, what appeared since the last run, and which postings are open to people at the start of a career.
 
 **What it found.**
 
-- **Track 1 – Creative:** 3,160 open postings, 72 with an early-career word in the title; 1 new since 2026-11-28.
-- **Track 2 – Creative Engineer:** 74 open postings, 3 with an early-career word in the title; 0 new since 2026-11-28.
-- **Track 3 – Engineer:** 3,187 open postings, 65 with an early-career word in the title; 0 new since 2026-11-28.
-- **Closed since 2026-11-28:** 1 postings that matched last time are no longer open.
+- **Track 1 – Creative:** 3,157 open postings, 72 with an early-career word in the title; 3 new since 2026-11-29.
+- **Track 2 – Creative Engineer:** 74 open postings, 3 with an early-career word in the title; 0 new since 2026-11-29.
+- **Track 3 – Engineer:** 3,186 open postings, 61 with an early-career word in the title; 8 new since 2026-11-29.
+- **Closed since 2026-11-29:** 15 postings that matched last time are no longer open.
 - **The track of each title is a proposal made by an AI.** The course designers have not confirmed it.
 
-## New since 2026-11-28
+## New since 2026-11-29
 
-### Track 1 – Creative (1 new)
+### Track 1 – Creative (3 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| Coinbase | Senior Product Designer | Remote - USA |  | yes | [posting](https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169) |
+| Legora | Staff Product Manager - Growth | New York City |  | yes | [posting](https://jobs.ashbyhq.com/legora/d18129f2-a51b-4569-a1c2-60b4072638b2) |
+| OpenAI | Creative Director, Digital Platforms | New York City |  | yes | [posting](https://jobs.ashbyhq.com/openai/9d54a8e7-295c-4827-b1f4-aaeb5abb5476) |
+| Xero | Senior Product Manager | NZ: Auckland: Xero 4 (96 St Georges Bay Rd, Level 2 & 3); NZ: Wellingt |  |  | [posting](https://jobs.ashbyhq.com/xero/a199a2f7-6800-429f-86dd-3e904cd565e9) |
 
 ### Track 2 – Creative Engineer (0 new)
 
 None.
 
-### Track 3 – Engineer (0 new)
+### Track 3 – Engineer (8 new)
 
-None.
+| Company | Job title | Location | Early-career | In the US | Link |
+|---|---|---|---|---|---|
+| Coupang | Staff Front-End Engineer (Experimentation Platform team) | Seoul, South Korea |  |  | [posting](https://www.coupang.jobs/en/jobs/?gh_jid=8428304) |
+| JFrog | Senior Automation Engineer | Tel Aviv/ Netanya, Israel |  |  | [posting](https://join.jfrog.com/job/?job=8392807&gh_jid=8392807) |
+| SpaceX | Forward Deployed Engineer | San Francisco, CA |  | yes | [posting](https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002) |
+| SpaceX | Forward Deployed Engineer | New York City, NY |  | yes | [posting](https://boards.greenhouse.io/spacex/jobs/8953001002?gh_jid=8953001002) |
+| SpaceX | Forward Deployed Engineer | Remote, United States |  | yes | [posting](https://boards.greenhouse.io/spacex/jobs/8953004002?gh_jid=8953004002) |
+| SpaceX | Forward Deployed Engineer - Public Sector | San Francisco, CA |  | yes | [posting](https://boards.greenhouse.io/spacex/jobs/8957186002?gh_jid=8957186002) |
+| SpaceX | Forward Deployed Strategist | Remote - NY |  |  | [posting](https://boards.greenhouse.io/spacex/jobs/8946152002?gh_jid=8946152002) |
+| SpaceX | Forward Deployed Strategist | Remote - CA |  |  | [posting](https://boards.greenhouse.io/spacex/jobs/8952322002?gh_jid=8952322002) |
 
 ## Every open posting in Track 2 – Creative Engineer (74)
 
@@ -109,7 +120,7 @@ None.
 | Writer | Design engineer (UK) | London, UK |  |  | [posting](https://jobs.ashbyhq.com/WRITER/00f6bb59-1f15-4429-906d-809ad100c0f5) |
 | Writer | Design engineer (US) | New York City, NY; Chicago, IL; Seattle, WA; San Francisco, CA; Austin |  | yes | [posting](https://jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db) |
 
-## Every open early-career posting, all tracks (140; 92 in the US)
+## Every open early-career posting, all tracks (136; 88 in the US)
 
 ### Track 1 – Creative (72)
 
@@ -196,7 +207,7 @@ None.
 | Jump Trading | Campus UI Software Engineer (Intern) | Chicago | yes | yes | [posting](https://www.jumptrading.com/hr/job?gh_jid=8003019) |
 | ServiceNow | Associate Accessibility Engineer Intern | Dublin, , Ireland | yes |  | [posting](https://jobs.smartrecruiters.com/servicenow/744000162586889) |
 
-### Track 3 – Engineer (65)
+### Track 3 – Engineer (61)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
@@ -225,10 +236,6 @@ None.
 | Lyft | Software Engineer Intern, Fullstack (Summer 2027 - Toronto) | Toronto, Canada | yes |  | [posting](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
 | Notion | Software Engineering Intern, Frontend (Summer 2027) | New York, New York; San Francisco, California | yes | yes | [posting](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) |
 | Palantir | Forward Deployed Infrastructure Engineer, New Grad - UK Government | London, United Kingdom | yes |  | [posting](https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6) |
-| Palantir | Forward Deployed Infrastructure Engineer, New Grad - US Government | Palo Alto, CA | yes | yes | [posting](https://jobs.lever.co/palantir/33243fb5-6907-40c7-930c-968b25d825d0) |
-| Palantir | Forward Deployed Infrastructure Engineer, New Grad - US Government | Washington, D.C. | yes | yes | [posting](https://jobs.lever.co/palantir/5a28f3a5-8655-47f2-ab19-a79b8a319da8) |
-| Palantir | Forward Deployed Infrastructure Engineer, New Grad - US Government | Honolulu, HI | yes | yes | [posting](https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12) |
-| Palantir | Forward Deployed Infrastructure Engineer, New Grad - US Government | New York, NY | yes | yes | [posting](https://jobs.lever.co/palantir/91117724-9389-48dc-912f-98e48d4d45d8) |
 | Palantir | Forward Deployed Software Engineer, Internship | Paris, France | yes |  | [posting](https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a) |
 | Palantir | Forward Deployed Software Engineer, Internship - Commercial | Seoul, South Korea | yes |  | [posting](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) |
 | Palantir | Forward Deployed Software Engineer, Internship - France | New York, NY | yes | yes | [posting](https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f) |
@@ -272,20 +279,20 @@ None.
 
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
-| Product Manager | 1,324 | 317 | 30 | Veeva, Stripe, ServiceNow, Anduril |
-| Project / Program Manager | 1,101 | 222 | 11 | Anduril, OpenAI, Waymo, Anthropic |
+| Product Manager | 1,323 | 316 | 30 | Veeva, Stripe, ServiceNow, Anduril |
+| Project / Program Manager | 1,100 | 222 | 11 | Anduril, OpenAI, Waymo, Anthropic |
 | Product Designer | 297 | 125 | 15 | Palantir, Anduril, Stripe, SurveyMonkey |
-| AI Product Manager | 173 | 87 | 1 | Sierra, Wrike, Veeva, ServiceNow |
+| AI Product Manager | 172 | 86 | 1 | Sierra, Wrike, Veeva, ServiceNow |
 | Visual / Brand / Graphic Designer | 70 | 51 | 0 | Brex, Harvey, Stripe, Navan |
 | Design Manager / Design Lead | 66 | 44 | 0 | AKQA, Datadog, Nubank, Airbnb |
-| Creative Director / Art Director | 59 | 34 | 0 | AKQA, Ogilvy, Duolingo, Hasbro |
-| Technical Writer / Documentation Engineer | 59 | 25 | 3 | Anduril, Saronic, Palantir, ClickHouse |
+| Creative Director / Art Director | 60 | 34 | 0 | AKQA, Ogilvy, Duolingo, Hasbro |
+| Technical Writer / Documentation Engineer | 58 | 24 | 3 | Anduril, Saronic, Palantir, ClickHouse |
 | UX Designer | 48 | 26 | 1 | Scopely, Ubiquiti, Canonical, Twitch |
 | UX / User Researcher | 25 | 18 | 1 | ServiceNow, Esri, Okta, PointClickCare |
 | Content Designer / UX Writer | 23 | 18 | 1 | Harvey, Illumio, Legora, Elastic |
 | AI Product Designer | 19 | 16 | 0 | Decagon, Instacart, ServiceNow, Handshake |
 | Experience Designer | 19 | 13 | 0 | General Assembly, AppFolio, Airbnb, Spotify |
-| Learning Experience Designer | 18 | 14 | 1 | General Assembly, Spotify, OpenAI, Quantexa |
+| Learning Experience Designer | 17 | 13 | 1 | General Assembly, Spotify, OpenAI, Quantexa |
 | Responsible AI Specialist | 16 | 13 | 0 | Xero, Decagon, Kong, Strava |
 | UI Designer | 16 | 9 | 0 | Ubiquiti, Sakana AI, Socure, Accenture Federal Services |
 | Instructional Designer | 15 | 10 | 7 | Qualtrics, Anduril, Quantexa, Thumbtack |
@@ -333,14 +340,14 @@ None.
 
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
-| Solutions Engineer / Solutions Architect | 1,147 | 195 | 6 | Databricks, Esri, Stripe, Snowflake |
+| Solutions Engineer / Solutions Architect | 1,145 | 195 | 6 | Databricks, Esri, Stripe, Snowflake |
 | Full-Stack Engineer | 539 | 157 | 6 | SpaceX, Affirm, OpenAI, Accenture Federal Services |
-| Forward Deployed Engineer | 523 | 104 | 39 | Databricks, Palantir, OpenAI, Anduril |
-| AI Engineer / Applied AI Engineer | 239 | 100 | 1 | OpenAI, Anthropic, DataCamp, Rubrik |
+| Forward Deployed Engineer | 524 | 105 | 35 | Databricks, Palantir, OpenAI, Anduril |
+| AI Engineer / Applied AI Engineer | 238 | 99 | 1 | OpenAI, Anthropic, DataCamp, Rubrik |
 | Customer Engineer / Implementation Engineer | 169 | 39 | 2 | Cloudflare, Adyen, Veeva, Brex |
-| Front-End Engineer / Developer | 145 | 72 | 5 | Anduril, Grafana Labs, Roblox, ClickUp |
+| Front-End Engineer / Developer | 145 | 71 | 5 | Anduril, Grafana Labs, Roblox, ClickUp |
 | Product Engineer | 124 | 42 | 0 | Esri, HelloFresh, Docebo, Drata |
-| Automation / Workflow Engineer | 104 | 51 | 1 | Stripe, Five9, Grab, Accenture Federal Services |
+| Automation / Workflow Engineer | 105 | 52 | 1 | Stripe, Five9, Grab, Accenture Federal Services |
 | Developer Advocate / Developer Relations | 70 | 39 | 0 | Elastic, Datadog, Supabase, Databricks |
 | Growth Engineer / Marketing Technologist | 58 | 36 | 1 | Grafana Labs, Zscaler, Cresta, Navan |
 | AI Agent Engineer / Developer | 57 | 26 | 1 | Cresta, Veeva, ServiceNow, Scale AI |

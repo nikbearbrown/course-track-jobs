@@ -1,15 +1,15 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-11-29",
- "postings_in_file": 164952,
- "open_postings": 84476,
+ "snapshot": "2026-11-30",
+ "postings_in_file": 165898,
+ "open_postings": 84467,
  "track_totals": {
-  "1": 3160,
-  "3": 3187,
+  "1": 3157,
+  "3": 3186,
   "2": 74
  },
  "track_early": {
-  "3": 65,
+  "3": 61,
   "1": 72,
   "2": 3
  },
@@ -192,7 +192,7 @@
    "title": "Front-End Engineer / Developer",
    "track": "3",
    "postings": 145,
-   "companies": 72,
+   "companies": 71,
    "early": 5,
    "top_companies": [
     "Anduril",
@@ -647,8 +647,8 @@
   {
    "title": "AI Engineer / Applied AI Engineer",
    "track": "3",
-   "postings": 239,
-   "companies": 100,
+   "postings": 238,
+   "companies": 99,
    "early": 1,
    "top_companies": [
     "OpenAI",
@@ -778,9 +778,9 @@
   {
    "title": "Forward Deployed Engineer",
    "track": "3",
-   "postings": 523,
-   "companies": 104,
-   "early": 39,
+   "postings": 524,
+   "companies": 105,
+   "early": 35,
    "top_companies": [
     "Databricks",
     "Palantir",
@@ -799,7 +799,6 @@
     "Domino Data Lab: Forward Deployed Engineer, Intern - Campus Recruiting 2027",
     "Legora: Junior/Mid-level Forward Deployed Engineer",
     "Palantir: Forward Deployed Infrastructure Engineer, New Grad - UK Government",
-    "Palantir: Forward Deployed Infrastructure Engineer, New Grad - US Government",
     "Palantir: Forward Deployed Software Engineer, Internship",
     "Palantir: Forward Deployed Software Engineer, Internship - Commercial",
     "Palantir: Forward Deployed Software Engineer, Internship - France",
@@ -829,7 +828,7 @@
   {
    "title": "Solutions Engineer / Solutions Architect",
    "track": "3",
-   "postings": 1147,
+   "postings": 1145,
    "companies": 195,
    "early": 6,
    "top_companies": [
@@ -857,8 +856,8 @@
   {
    "title": "AI Product Manager",
    "track": "1",
-   "postings": 173,
-   "companies": 87,
+   "postings": 172,
+   "companies": 86,
    "early": 1,
    "top_companies": [
     "Sierra",
@@ -970,8 +969,8 @@
   {
    "title": "Automation / Workflow Engineer",
    "track": "3",
-   "postings": 104,
-   "companies": 51,
+   "postings": 105,
+   "companies": 52,
    "early": 1,
    "top_companies": [
     "Stripe",
@@ -987,8 +986,8 @@
    "examples": [
     "Automation Engineer",
     "Integration Engineer",
-    "QA Automation Engineer II, Nav Native",
-    "Senior Automation Engineer"
+    "Senior Automation Engineer",
+    "QA Automation Engineer II, Nav Native"
    ]
   },
   {
@@ -1554,8 +1553,8 @@
   {
    "title": "Learning Experience Designer",
    "track": "1",
-   "postings": 18,
-   "companies": 14,
+   "postings": 17,
+   "companies": 13,
    "early": 1,
    "top_companies": [
     "General Assembly",
@@ -1577,7 +1576,6 @@
     "Hearst: Learning Experience Designer",
     "HelloFresh: Learning Experience (LX) Platform Manager",
     "Intuitive Surgical: Learning Experience Research Intern",
-    "Navitas: Learning Designer",
     "OneTrust: Principal Learning Experience Designer",
     "OpenAI: Software Engineer, Native Learning Experiences",
     "Peloton: Sr. Learning Experience Designer",
@@ -1588,9 +1586,9 @@
     "TELUS Digital: Learning Experience Designer"
    ],
    "examples": [
-    "Learning Designer",
     "Learning Experience Designer",
     "Software Engineer, Native Learning Experiences",
+    "Learning Designer",
     "Senior Learning Designer, Indian Languages"
    ]
   },
@@ -1767,8 +1765,8 @@
   {
    "title": "Technical Writer / Documentation Engineer",
    "track": "1",
-   "postings": 59,
-   "companies": 25,
+   "postings": 58,
+   "companies": 24,
    "early": 3,
    "top_companies": [
     "Anduril",
@@ -1839,8 +1837,7 @@
     "Sigma Computing: Technical Writer Intern (Summer 2027)",
     "Sigma Computing: Technical Writer Intern (Summer 2027)",
     "Together AI: Technical Writer Intern, Developer Experience (Summer 2027)",
-    "Vonage: Technical Writer",
-    "Wiz: Technical Writer"
+    "Vonage: Technical Writer"
    ],
    "examples": [
     "Senior Technical Writer",
@@ -2056,8 +2053,8 @@
   {
    "title": "Product Manager",
    "track": "1",
-   "postings": 1324,
-   "companies": 317,
+   "postings": 1323,
+   "companies": 316,
    "early": 30,
    "top_companies": [
     "Veeva",
@@ -2103,7 +2100,7 @@
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1101,
+   "postings": 1100,
    "companies": 222,
    "early": 11,
    "top_companies": [
@@ -2226,7 +2223,7 @@
   {
    "title": "Creative Director / Art Director",
    "track": "1",
-   "postings": 59,
+   "postings": 60,
    "companies": 34,
    "early": 0,
    "top_companies": [
@@ -2273,6 +2270,7 @@
     "Ogilvy: Senior Art Director",
     "Ogilvy: Senior Art Director",
     "OpenAI: Art Director, Business Marketing",
+    "OpenAI: Creative Director, Digital Platforms",
     "Peloton: Associate Creative Director, Design",
     "Perplexity: Senior Art Director",
     "Pinterest: Lead Art Director",
@@ -2362,14 +2360,14 @@
    ]
   }
  ],
- "matched": 6388,
+ "matched": 6384,
  "first_run": false,
- "previous_snapshot": "2026-11-28",
- "new": 1,
- "closed": 1,
+ "previous_snapshot": "2026-11-29",
+ "new": 11,
+ "closed": 15,
  "track_new": {
-  "1": 1,
+  "1": 3,
   "2": 0,
-  "3": 0
+  "3": 8
  }
 }
