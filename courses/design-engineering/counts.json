@@ -1,11 +1,11 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-05",
- "postings_in_file": 176835,
- "open_postings": 83457,
+ "snapshot": "2026-12-06",
+ "postings_in_file": 180902,
+ "open_postings": 83381,
  "track_totals": {
-  "1": 3058,
-  "3": 3116,
+  "1": 3053,
+  "3": 3112,
   "2": 72
  },
  "track_early": {
@@ -640,8 +640,8 @@
   {
    "title": "AI Engineer / Applied AI Engineer",
    "track": "3",
-   "postings": 240,
-   "companies": 98,
+   "postings": 239,
+   "companies": 97,
    "early": 1,
    "top_companies": [
     "OpenAI",
@@ -812,8 +812,8 @@
   {
    "title": "Solutions Engineer / Solutions Architect",
    "track": "3",
-   "postings": 1127,
-   "companies": 191,
+   "postings": 1124,
+   "companies": 190,
    "early": 6,
    "top_companies": [
     "Databricks",
@@ -841,8 +841,8 @@
   {
    "title": "AI Product Manager",
    "track": "1",
-   "postings": 160,
-   "companies": 83,
+   "postings": 159,
+   "companies": 82,
    "early": 1,
    "top_companies": [
     "Sierra",
@@ -865,14 +865,14 @@
   {
    "title": "AI Evaluation / Evals",
    "track": "3",
-   "postings": 43,
+   "postings": 45,
    "companies": 20,
    "early": 3,
    "top_companies": [
     "LangChain",
     "Anduril",
-    "Harvey",
     "Mercor",
+    "Harvey",
     "Legora"
    ],
    "early_examples": [
@@ -887,6 +887,7 @@
     "Anduril: Director, Program Test & Evaluation Engineering - Advanced Effects",
     "Anduril: Principal Test & Evaluation Engineer - Networked Battlefield Systems",
     "Anduril: Senior Test & Evaluation Engineer",
+    "Anduril: Senior Test & Evaluation Engineer, Connected Warfare",
     "Anduril: Staff Test & Evaluation Engineer",
     "Anduril: Staff Test & Evaluation Engineer - Networked Battlefield Systems",
     "Anduril: Test and Evaluation Engineer",
@@ -913,6 +914,7 @@
     "Legora: Technical Legal Engineer - Evals",
     "Legora: Technical Legal Engineer - Evals, Legal Research",
     "Lila Sciences: Senior II/ Staff Robotics Platform Evaluation Engineer",
+    "Mercor: Member of Technical Staff, Enterprise Evals Platform",
     "Mercor: Senior PMM, Evals",
     "Mercor: Software Engineer, Applied AI- Evals",
     "Mercor: Tech Lead, Applied AI - Evals",
@@ -1320,15 +1322,15 @@
   {
    "title": "Content Designer / UX Writer",
    "track": "1",
-   "postings": 17,
+   "postings": 16,
    "companies": 13,
    "early": 1,
    "top_companies": [
     "Harvey",
     "Illumio",
     "Legora",
-    "Robinhood",
-    "Perplexity"
+    "Perplexity",
+    "Virta Health"
    ],
    "early_examples": [
     "Illumio: Content Strategist Intern"
@@ -1345,7 +1347,6 @@
     "Legora: Senior Content Strategist",
     "Legora: Staff Content Designer",
     "Perplexity: Content Designer",
-    "Robinhood: Senior Content Designer",
     "Robinhood: Senior Content Designer, National Impact",
     "Smartsheet: Content Designer II (Remote Eligible - Costa Rica)",
     "Stripe: Briefing Content Strategist",
@@ -1354,9 +1355,9 @@
    ],
    "examples": [
     "Staff Content Designer",
-    "Senior Content Designer",
     "Content Strategist Intern",
-    "Content Designer I"
+    "Content Designer I",
+    "Senior Content Strategist"
    ]
   },
   {
@@ -1813,7 +1814,7 @@
   {
    "title": "Customer Engineer / Implementation Engineer",
    "track": "3",
-   "postings": 173,
+   "postings": 172,
    "companies": 36,
    "early": 3,
    "top_companies": [
@@ -1821,7 +1822,7 @@
     "Veeva",
     "Adyen",
     "Box",
-    "Samsara"
+    "Mixpanel"
    ],
    "early_examples": [
     "Box: Associate Implementation Consultant",
@@ -1973,8 +1974,8 @@
   {
    "title": "Full-Stack Engineer",
    "track": "3",
-   "postings": 517,
-   "companies": 154,
+   "postings": 516,
+   "companies": 153,
    "early": 6,
    "top_companies": [
     "SpaceX",
@@ -2002,7 +2003,7 @@
   {
    "title": "Product Manager",
    "track": "1",
-   "postings": 1294,
+   "postings": 1295,
    "companies": 312,
    "early": 25,
    "top_companies": [
@@ -2068,14 +2069,14 @@
     "Project Manager",
     "Technical Program Manager",
     "Senior Technical Program Manager",
-    "Staff Technical Program Manager"
+    "Program Manager"
    ]
   },
   {
    "title": "Design Manager / Design Lead",
    "track": "1",
-   "postings": 63,
-   "companies": 42,
+   "postings": 64,
+   "companies": 43,
    "early": 0,
    "top_companies": [
     "Datadog",
@@ -2121,6 +2122,7 @@
     "Epoch AI: Design Lead / Head of Design",
     "Fivetran: Senior Product Design Manager",
     "Fivetran: Senior Product Design Manager",
+    "Flatiron Health: Lead Product Design Manager, Clinical Workflows",
     "Harvey: Senior Manager, Product Design, Admin and Enterprise Platform",
     "Harvey: Senior Manager, Product Design, Admin and Enterprise Platform",
     "Hearst: Temporary Design Director, ELLE",
@@ -2160,15 +2162,15 @@
   {
    "title": "Creative Director / Art Director",
    "track": "1",
-   "postings": 61,
-   "companies": 31,
+   "postings": 55,
+   "companies": 30,
    "early": 0,
    "top_companies": [
-    "Ogilvy",
     "AKQA",
-    "WPP",
+    "Ogilvy",
     "Duolingo",
-    "Hasbro"
+    "Hasbro",
+    "Robinhood"
    ],
    "early_examples": [],
    "all_matches": [
@@ -2197,15 +2199,12 @@
     "Mercury: Art Director - Stories",
     "Mercury: Group Creative Director - Brand Narrative",
     "Ogilvy: Art Director",
-    "Ogilvy: Art Director",
     "Ogilvy: Creative Director",
     "Ogilvy: Mid-level Art Director",
     "Ogilvy: Senior Art Director",
     "Ogilvy: Senior Art Director",
     "Ogilvy: Senior Art Director",
     "Ogilvy: Senior Art Director",
-    "Ogilvy: Senior Social Art Director",
-    "Ogilvy: Social Creative Director",
     "Peloton: Associate Creative Director, Design",
     "Pendo: Creative Director, Narrative",
     "Perplexity: Senior Art Director",
@@ -2217,7 +2216,6 @@
     "Robinhood: Creative Director, Brand (Copy)",
     "Robinhood: Principal Creative Director",
     "Roblox: Creative Director",
-    "Roku: Creative Director, Filmmaker for Brand Storytelling",
     "Samsara: Creative Director",
     "Scopely: Art Director",
     "Scopely: Associate Art Director",
@@ -2227,8 +2225,6 @@
     "Sweetgreen: Senior Art Director",
     "The New York Times: Art Director",
     "The New York Times: Associate Creative Director",
-    "WPP: Art Director",
-    "WPP: Art Director",
     "WPP: VML & Ogilvy | Creative Director (Open X), Japan",
     "WPP: VML & Ogilvy | Creative Director, Japan",
     "Waabi: Creative Director",
@@ -2237,8 +2233,8 @@
    "examples": [
     "Senior Art Director",
     "Creative Director",
-    "Art Director",
-    "Associate Creative Director"
+    "Associate Creative Director",
+    "Art Director"
    ]
   },
   {
@@ -2302,14 +2298,14 @@
    ]
   }
  ],
- "matched": 6207,
+ "matched": 6198,
  "first_run": false,
- "previous_snapshot": "2026-12-04",
- "new": 121,
- "closed": 148,
+ "previous_snapshot": "2026-12-05",
+ "new": 5,
+ "closed": 15,
  "track_new": {
-  "1": 66,
-  "2": 1,
-  "3": 56
+  "1": 4,
+  "2": 0,
+  "3": 1
  }
 }
