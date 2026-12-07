@@ -1,39 +1,41 @@
-# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-06
+# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-07
 
 ## Executive summary
 
-**What this is.** The day's search of 83,381 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
+**What this is.** The day's search of 83,411 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
 
 **Why read it.** To see what is open now for each track, what appeared since the last run, and which postings are open to people at the start of a career.
 
 **What it found.**
 
-- **Track 1 – Creative:** 3,053 open postings, 63 with an early-career word in the title; 4 new since 2026-12-05.
-- **Track 2 – Creative Engineer:** 72 open postings, 0 with an early-career word in the title; 0 new since 2026-12-05.
-- **Track 3 – Engineer:** 3,112 open postings, 64 with an early-career word in the title; 1 new since 2026-12-05.
-- **Closed since 2026-12-05:** 15 postings that matched last time are no longer open.
+- **Track 1 – Creative:** 3,047 open postings, 63 with an early-career word in the title; 1 new since 2026-12-06.
+- **Track 2 – Creative Engineer:** 72 open postings, 0 with an early-career word in the title; 0 new since 2026-12-06.
+- **Track 3 – Engineer:** 3,114 open postings, 64 with an early-career word in the title; 6 new since 2026-12-06.
+- **Closed since 2026-12-06:** 12 postings that matched last time are no longer open.
 - **The track of each title is a proposal made by an AI.** The course designers have not confirmed it.
 
-## New since 2026-12-05
+## New since 2026-12-06
 
-### Track 1 – Creative (4 new)
+### Track 1 – Creative (1 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| DoorDash | Product Manager, Regulatory Readiness & Privacy | New York, NY |  | yes | [posting](https://job-boards.greenhouse.io/doordashusa/jobs/8448696) |
-| Flatiron Health | Lead Product Design Manager, Clinical Workflows | NY office |  |  | [posting](https://flatiron.com/careers/open-positions/job?gh_jid=8385868) |
-| Harvard University | Program Manager | Boston, MA, United States |  | yes | [posting](https://jobs.smartrecruiters.com/harvarduniversity/3743990017266336) |
-| Maven Clinic | Senior Product Manager | San Francisco, CA; Remote, US |  | yes | [posting](https://job-boards.greenhouse.io/mavenclinic/jobs/8973344002) |
+| Coupang | Senior Product Manager - Coupang Play | Seoul, South Korea |  |  | [posting](https://www.coupang.jobs/en/jobs/?gh_jid=8188914) |
 
 ### Track 2 – Creative Engineer (0 new)
 
 None.
 
-### Track 3 – Engineer (1 new)
+### Track 3 – Engineer (6 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| Anduril | Senior Test & Evaluation Engineer, Connected Warfare | Colorado Springs, Colorado, United States |  | yes | [posting](https://boards.greenhouse.io/andurilindustries/jobs/5277870007?gh_jid=5277870007) |
+| Cloudflare | Manager, Customer Engineering (China) | Hybrid |  |  | [posting](https://boards.greenhouse.io/cloudflare/jobs/8387744?gh_jid=8387744) |
+| Databricks | Specialist Solutions Architect - Data Engineering (Digital Native Business) | United States |  | yes | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002) |
+| Nasdaq | Full Stack Developer – Java, Angular/React, AWS, DevOps | Mumbai |  |  | [posting](https://job-boards.greenhouse.io/nasdaq/jobs/4536376009) |
+| Nasdaq | Sr Specialist AI Engineer (Multi agentic System & RAG) | Bangalore |  |  | [posting](https://job-boards.greenhouse.io/nasdaq/jobs/4536274009) |
+| Snowflake | Principal Solutions Architect, Migrations | SG-Singapore |  |  | [posting](https://jobs.ashbyhq.com/snowflake/1c3a8667-bf11-4091-b8e5-2ffcf1d19734) |
+| Xero | Principal ML and AI Engineer - AI Products | AU: Melbourne: (260 Burwood Rd); AU: Sydney (45 Clarence St) |  |  | [posting](https://jobs.ashbyhq.com/xero/a645b77e-8d7a-4af5-b9f4-5f99c0e75594) |
 
 ## Every open posting in Track 2 – Creative Engineer (72)
 
@@ -262,10 +264,10 @@ None.
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
 | Product Manager | 1,295 | 312 | 25 | Veeva, Stripe, Anduril, Databricks |
-| Project / Program Manager | 1,057 | 215 | 7 | Anduril, OpenAI, Anthropic, Zoox |
-| Product Designer | 289 | 120 | 14 | Palantir, Anduril, SurveyMonkey, Stripe |
+| Project / Program Manager | 1,055 | 215 | 7 | Anduril, OpenAI, Anthropic, Zoox |
+| Product Designer | 288 | 119 | 14 | Palantir, Anduril, SurveyMonkey, Stripe |
 | AI Product Manager | 159 | 82 | 1 | Sierra, Veeva, Wrike, Elastic |
-| Visual / Brand / Graphic Designer | 67 | 47 | 0 | Brex, Harvey, SpaceX, Stripe |
+| Visual / Brand / Graphic Designer | 65 | 45 | 0 | Brex, Harvey, SpaceX, Stripe |
 | Design Manager / Design Lead | 64 | 43 | 0 | Datadog, Nubank, Airbnb, AKQA |
 | Technical Writer / Documentation Engineer | 58 | 24 | 4 | Anduril, Saronic, Palantir, ClickHouse |
 | Creative Director / Art Director | 55 | 30 | 0 | AKQA, Ogilvy, Duolingo, Hasbro |
@@ -278,8 +280,8 @@ None.
 | Learning Experience Designer | 15 | 12 | 1 | Duolingo, General Assembly, Spotify, OpenAI |
 | Responsible AI Specialist | 15 | 13 | 0 | SpaceX, Decagon, Kong, Strava |
 | Instructional Designer | 13 | 8 | 6 | Qualtrics, Anduril, Quantexa, Feedzai |
-| Design Systems Designer | 12 | 9 | 0 | Harvey, Anduril, Zscaler, Speak |
 | Motion / Interactive Designer or Developer | 12 | 12 | 1 | Perplexity, Saronic, Deliveroo, Figma |
+| Design Systems Designer | 11 | 8 | 0 | Harvey, Anduril, Zscaler, Speak |
 | Conversation Designer | 5 | 3 | 0 | Cresta, N26, Decagon |
 | Educational Technologist | 4 | 3 | 0 | Intuitive Surgical, Speak, Datadog |
 | Human Factors Engineer | 4 | 2 | 0 | AbbVie, Intuitive Surgical |
@@ -288,12 +290,12 @@ None.
 | HCI / Human-AI Interaction Researcher | 2 | 1 | 1 | Snorkel AI |
 | Interaction Designer | 2 | 2 | 0 | Observe.AI, Intuitive Surgical |
 | Design Strategist | 1 | 1 | 0 | Omada Health |
-| Digital / Experience / Technology Consultant | 1 | 1 | 0 | Samsara |
 | Game UI / UX Designer or Artist | 1 | 1 | 0 | Supercell |
 | Service Designer | 1 | 1 | 1 | Zoox |
 | Usability / Experience QA | 1 | 1 | 0 | Canonical |
 | Civic Technologist / Digital Service Designer | 0 | 0 | 0 |  |
 | Design Operations (DesignOps) | 0 | 0 | 0 |  |
+| Digital / Experience / Technology Consultant | 0 | 0 | 0 |  |
 | Information Architect | 0 | 0 | 0 |  |
 | No-Code / Low-Code Builder | 0 | 0 | 0 |  |
 
@@ -323,10 +325,10 @@ None.
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
 | Solutions Engineer / Solutions Architect | 1,124 | 190 | 6 | Databricks, Snowflake, Stripe, MongoDB |
-| Full-Stack Engineer | 516 | 153 | 6 | SpaceX, Affirm, OpenAI, Accenture Federal Services |
-| Forward Deployed Engineer | 496 | 98 | 35 | Databricks, Palantir, OpenAI, Anduril |
-| AI Engineer / Applied AI Engineer | 239 | 97 | 1 | OpenAI, Anthropic, Endava, DataCamp |
-| Customer Engineer / Implementation Engineer | 172 | 36 | 3 | Cloudflare, Veeva, Adyen, Box |
+| Full-Stack Engineer | 515 | 154 | 6 | SpaceX, Affirm, OpenAI, Accenture Federal Services |
+| Forward Deployed Engineer | 495 | 98 | 35 | Databricks, Palantir, OpenAI, Anduril |
+| AI Engineer / Applied AI Engineer | 241 | 99 | 1 | OpenAI, Anthropic, Endava, DataCamp |
+| Customer Engineer / Implementation Engineer | 174 | 36 | 3 | Cloudflare, Veeva, Adyen, Box |
 | Front-End Engineer / Developer | 147 | 70 | 6 | Roblox, ClickUp, Brex, Harvey |
 | Product Engineer | 114 | 40 | 0 | Esri, HelloFresh, Docebo, Ashby |
 | Automation / Workflow Engineer | 109 | 55 | 1 | Stripe, Five9, Grab, Accenture Federal Services |

@@ -1,11 +1,11 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-06",
- "postings_in_file": 180902,
- "open_postings": 83381,
+ "snapshot": "2026-12-07",
+ "postings_in_file": 185322,
+ "open_postings": 83411,
  "track_totals": {
-  "1": 3053,
-  "3": 3112,
+  "1": 3047,
+  "3": 3114,
   "2": 72
  },
  "track_early": {
@@ -13,7 +13,7 @@
   "1": 63
  },
  "track_also": {
-  "2": 437,
+  "2": 436,
   "3": 16,
   "1": 1
  },
@@ -474,8 +474,8 @@
   {
    "title": "Design Systems Designer",
    "track": "1",
-   "postings": 12,
-   "companies": 9,
+   "postings": 11,
+   "companies": 8,
    "early": 0,
    "top_companies": [
     "Harvey",
@@ -492,7 +492,6 @@
     "Canonical: UX Designer - Design systems",
     "Harvey: Senior or Staff Product Designer, Design Systems",
     "Harvey: Senior or Staff Product Designer, Design Systems",
-    "New Relic: Senior Visual Designer (Brand & Design Systems)",
     "Speak: Product Designer, Design Systems",
     "Stripe: Product Designer, Design Systems",
     "Whoop: Product Designer II, Design Systems",
@@ -640,8 +639,8 @@
   {
    "title": "AI Engineer / Applied AI Engineer",
    "track": "3",
-   "postings": 239,
-   "companies": 97,
+   "postings": 241,
+   "companies": 99,
    "early": 1,
    "top_companies": [
     "OpenAI",
@@ -762,7 +761,7 @@
   {
    "title": "Forward Deployed Engineer",
    "track": "3",
-   "postings": 496,
+   "postings": 495,
    "companies": 98,
    "early": 35,
    "top_companies": [
@@ -1010,8 +1009,8 @@
   {
    "title": "Product Designer",
    "track": "1",
-   "postings": 289,
-   "companies": 120,
+   "postings": 288,
+   "companies": 119,
    "early": 14,
    "top_companies": [
     "Palantir",
@@ -1232,8 +1231,8 @@
   {
    "title": "Visual / Brand / Graphic Designer",
    "track": "1",
-   "postings": 67,
-   "companies": 47,
+   "postings": 65,
+   "companies": 45,
    "early": 0,
    "top_companies": [
     "Brex",
@@ -1281,7 +1280,6 @@
     "Navan: Brand Designer",
     "Navan: Brand Designer",
     "Navan: Freelance Brand Designer",
-    "New Relic: Senior Visual Designer (Brand & Design Systems)",
     "Northwestern Mutual: Senior Visual Designer",
     "Notion: Brand Designer, Creative Studio",
     "Ogilvy: Graphic Designer",
@@ -1290,7 +1288,6 @@
     "Reflection AI: Brand Designer",
     "Render: Brand Designer",
     "Render: Staff Brand Designer",
-    "Riot Games: Visual Designer - Wild Rift (Contract)",
     "Ripple: Senior Brand Designer",
     "Robinhood: Staff Visual Designer, Product Creative",
     "Roblox: Director, Brand Designer (Short Term)",
@@ -1797,24 +1794,18 @@
   {
    "title": "Digital / Experience / Technology Consultant",
    "track": "1",
-   "postings": 1,
-   "companies": 1,
+   "postings": 0,
+   "companies": 0,
    "early": 0,
-   "top_companies": [
-    "Samsara"
-   ],
+   "top_companies": [],
    "early_examples": [],
-   "all_matches": [
-    "Samsara: Digital Transformation Consultant (ISM/ESM)"
-   ],
-   "examples": [
-    "Digital Transformation Consultant (ISM/ESM)"
-   ]
+   "all_matches": [],
+   "examples": []
   },
   {
    "title": "Customer Engineer / Implementation Engineer",
    "track": "3",
-   "postings": 172,
+   "postings": 174,
    "companies": 36,
    "early": 3,
    "top_companies": [
@@ -1822,7 +1813,7 @@
     "Veeva",
     "Adyen",
     "Box",
-    "Mixpanel"
+    "Samsara"
    ],
    "early_examples": [
     "Box: Associate Implementation Consultant",
@@ -1974,8 +1965,8 @@
   {
    "title": "Full-Stack Engineer",
    "track": "3",
-   "postings": 516,
-   "companies": 153,
+   "postings": 515,
+   "companies": 154,
    "early": 6,
    "top_companies": [
     "SpaceX",
@@ -1996,8 +1987,8 @@
    "examples": [
     "Full Stack Engineer",
     "Senior Software Engineer, Full Stack",
-    "Senior Full Stack Engineer",
-    "Senior Software Engineer - Fullstack"
+    "Senior Software Engineer - Fullstack",
+    "Senior Full Stack Engineer"
    ]
   },
   {
@@ -2045,7 +2036,7 @@
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1057,
+   "postings": 1055,
    "companies": 215,
    "early": 7,
    "top_companies": [
@@ -2298,14 +2289,14 @@
    ]
   }
  ],
- "matched": 6198,
+ "matched": 6194,
  "first_run": false,
- "previous_snapshot": "2026-12-05",
- "new": 5,
- "closed": 15,
+ "previous_snapshot": "2026-12-06",
+ "new": 7,
+ "closed": 12,
  "track_new": {
-  "1": 4,
+  "1": 1,
   "2": 0,
-  "3": 1
+  "3": 6
  }
 }
