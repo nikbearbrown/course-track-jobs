@@ -1,4 +1,4 @@
-# Digital Experience Engineering (INFO 7375): new postings, 2026-12-10
+# Digital Experience Engineering (INFO 7375): new postings, 2026-12-11
 
 ## Executive summary
 
@@ -6,15 +6,13 @@
 
 **Why read it.** These are the two groups worth checking every day. The full list of every open posting is in [jobs.csv](jobs.csv) and the full report is in [report.md](report.md).
 
-**What it found.** Since 2026-12-09: 1 new in Track 2 – Creative Engineer; 0 new with an early-career title (0 in the US). Across all tracks 128 postings are new.
+**What it found.** Nothing new today in these two groups. 74 postings are new since 2026-12-10 across all tracks, none of them in a core track or with an early-career title.
 
 The track of each job title is a proposal made by an AI. The course designers have not confirmed it.
 
-## New in Track 2 – Creative Engineer (1)
+## New in Track 2 – Creative Engineer (0)
 
-| Company | Job title | Location | In the US | Link |
-|---|---|---|---|---|
-| Asana | Evangelist | US - Remote | yes | [posting](https://www.asana.com/jobs/apply/8470379?gh_jid=8470379) |
+None today.
 
 ## New early-career postings, all tracks (0)
 
