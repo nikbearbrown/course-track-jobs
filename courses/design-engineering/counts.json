@@ -1,28 +1,28 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-11",
- "postings_in_file": 194949,
- "open_postings": 83209,
+ "snapshot": "2026-12-12",
+ "postings_in_file": 196979,
+ "open_postings": 83282,
  "track_totals": {
-  "1": 2968,
-  "3": 3064,
-  "2": 70
+  "1": 2985,
+  "3": 3071,
+  "2": 69
  },
  "track_early": {
-  "3": 61,
-  "1": 65,
+  "3": 62,
+  "1": 66,
   "2": 1
  },
  "track_also": {
-  "2": 404,
+  "2": 400,
   "3": 17
  },
  "rows": [
   {
    "title": "Design Engineer",
    "track": "2",
-   "postings": 26,
-   "companies": 15,
+   "postings": 25,
+   "companies": 14,
    "early": 0,
    "top_companies": [
     "Ashby",
@@ -33,7 +33,6 @@
    ],
    "early_examples": [],
    "all_matches": [
-    "Arize AI: Senior Open Source Design Engineer",
     "Ashby: Design Engineer - Americas",
     "Ashby: Design Engineer - Canada",
     "Ashby: Design Engineer - EU",
@@ -187,15 +186,15 @@
   {
    "title": "Front-End Engineer / Developer",
    "track": "3",
-   "postings": 131,
-   "companies": 66,
+   "postings": 129,
+   "companies": 65,
    "early": 5,
    "top_companies": [
     "Roblox",
     "ClickUp",
+    "Accenture Federal Services",
     "Brex",
-    "Harvey",
-    "LangChain"
+    "Harvey"
    ],
    "early_examples": [
     "AbbVie: Associate Front-End Software Engineer II",
@@ -263,13 +262,13 @@
   {
    "title": "Product Engineer",
    "track": "3",
-   "postings": 104,
-   "companies": 38,
+   "postings": 101,
+   "companies": 37,
    "early": 0,
    "top_companies": [
     "Esri",
-    "HelloFresh",
     "Docebo",
+    "HelloFresh",
     "Ashby",
     "ClickHouse"
    ],
@@ -330,7 +329,7 @@
   {
    "title": "Growth Engineer / Marketing Technologist",
    "track": "3",
-   "postings": 61,
+   "postings": 60,
    "companies": 40,
    "early": 1,
    "top_companies": [
@@ -352,8 +351,8 @@
     "ClickHouse: Product Marketing Engineer",
     "ClickHouse: Product Marketing Engineer",
     "Cloudflare: Systems Engineer, Growth Engineering",
-    "Delivery Hero: Lead, CRM MarTech",
     "Delivery Hero: Senior Data Engineer – MarTech",
+    "Delivery Hero: Senior Manager, CRM MarTech",
     "Drata: GTM Engineer",
     "ElevenLabs: Website Growth Engineer",
     "Fastly: Staff Technical Marketing Engineer",
@@ -403,13 +402,12 @@
     "Zscaler: Principal Technical Marketing Engineer",
     "Zscaler: Principal Technical Marketing Engineer",
     "Zscaler: Principal Technical Marketing Engineer",
-    "Zscaler: Principal Technical Marketing Engineer",
     "Zscaler: Senior Technical Marketing Engineer"
    ],
    "examples": [
     "GTM Engineer",
-    "Principal Technical Marketing Engineer",
     "Senior GTM Engineer",
+    "Principal Technical Marketing Engineer",
     "Product Marketing Engineer"
    ]
   },
@@ -568,8 +566,8 @@
   {
    "title": "AI Product Designer",
    "track": "1",
-   "postings": 21,
-   "companies": 17,
+   "postings": 22,
+   "companies": 18,
    "early": 0,
    "top_companies": [
     "Decagon",
@@ -592,6 +590,7 @@
     "Five9: Conversational Designer - AI Services",
     "Instacart: Senior Product Designer II - Growth Systems & AI Workflows",
     "Instacart: Senior Product Designer II - Growth Systems & AI Workflows",
+    "Nasdaq: UX Product Designer (Nasdaq AI Platform)",
     "Observe.AI: AI Agent Experience Designer",
     "Pika: Product Designer (AI Native)",
     "Pinterest: Sr. Product Designer - Measurement, Data, & AI",
@@ -636,8 +635,8 @@
   {
    "title": "AI Engineer / Applied AI Engineer",
    "track": "3",
-   "postings": 239,
-   "companies": 102,
+   "postings": 244,
+   "companies": 104,
    "early": 1,
    "top_companies": [
     "OpenAI",
@@ -660,8 +659,8 @@
   {
    "title": "AI Agent Engineer / Developer",
    "track": "3",
-   "postings": 52,
-   "companies": 23,
+   "postings": 53,
+   "companies": 24,
    "early": 1,
    "top_companies": [
     "Cresta",
@@ -708,6 +707,7 @@
     "Nubank: Staff Engineer, AI Agents",
     "Observe.AI: AI Agent Engineer, Client Facing",
     "Observe.AI: AI Agent Experience Designer",
+    "Okta: Senior Product Manager, Okta for AI Agents",
     "Otter.ai: Senior Software Engineer, AI Agent & LLM",
     "Otter.ai: Software Engineer, AI Agent & LLM",
     "Payoneer: Principal Product Manager - AI Agent Platform",
@@ -737,34 +737,40 @@
   {
    "title": "LLM / Generative AI Application Developer",
    "track": "3",
-   "postings": 3,
-   "companies": 2,
-   "early": 0,
+   "postings": 5,
+   "companies": 3,
+   "early": 1,
    "top_companies": [
     "Accenture Federal Services",
+    "Dataiku",
     "The New York Times"
    ],
-   "early_examples": [],
+   "early_examples": [
+    "Dataiku: Associate GenAI Engineer"
+   ],
    "all_matches": [
     "Accenture Federal Services: Cleared GenAI Engineer",
     "Accenture Federal Services: Generative AI Applications Engineer (Agents & RAG)",
+    "Dataiku: Associate GenAI Engineer",
+    "Dataiku: GenAI Engineer",
     "The New York Times: Senior LLM Engineer, R&D"
    ],
    "examples": [
     "Cleared GenAI Engineer",
     "Generative AI Applications Engineer (Agents & RAG)",
-    "Senior LLM Engineer, R&D"
+    "Associate GenAI Engineer",
+    "GenAI Engineer"
    ]
   },
   {
    "title": "Forward Deployed Engineer",
    "track": "3",
-   "postings": 495,
-   "companies": 96,
+   "postings": 486,
+   "companies": 95,
    "early": 34,
    "top_companies": [
-    "Databricks",
     "Palantir",
+    "Databricks",
     "OpenAI",
     "Anduril",
     "SpaceX"
@@ -809,8 +815,8 @@
   {
    "title": "Solutions Engineer / Solutions Architect",
    "track": "3",
-   "postings": 1130,
-   "companies": 188,
+   "postings": 1135,
+   "companies": 186,
    "early": 7,
    "top_companies": [
     "Databricks",
@@ -837,8 +843,8 @@
   {
    "title": "AI Product Manager",
    "track": "1",
-   "postings": 148,
-   "companies": 81,
+   "postings": 153,
+   "companies": 84,
    "early": 1,
    "top_companies": [
     "Sierra",
@@ -861,7 +867,7 @@
   {
    "title": "AI Evaluation / Evals",
    "track": "3",
-   "postings": 44,
+   "postings": 43,
    "companies": 20,
    "early": 2,
    "top_companies": [
@@ -903,7 +909,6 @@
     "LangChain: Senior Fullstack Engineer,  AI Observability & Evals Platform",
     "LangChain: Senior Fullstack Engineer,  AI Observability & Evals Platform",
     "LangChain: Senior Fullstack Software Engineer, AI Observability & Evals Platform",
-    "LangChain: Software Engineering Manager, AI Observability & Evals Platform (NY)",
     "LangChain: Software Engineering Manager, AI Observability & Evals Platform (SF)",
     "Legora: Technical Legal Engineer - Evals",
     "Legora: Technical Legal Engineer - Evals, Legal Research",
@@ -942,7 +947,7 @@
   {
    "title": "Automation / Workflow Engineer",
    "track": "3",
-   "postings": 111,
+   "postings": 112,
    "companies": 58,
    "early": 0,
    "top_companies": [
@@ -1003,8 +1008,8 @@
   {
    "title": "Product Designer",
    "track": "1",
-   "postings": 270,
-   "companies": 111,
+   "postings": 273,
+   "companies": 114,
    "early": 13,
    "top_companies": [
     "Palantir",
@@ -1033,7 +1038,7 @@
   {
    "title": "UX Designer",
    "track": "1",
-   "postings": 49,
+   "postings": 48,
    "companies": 23,
    "early": 1,
    "top_companies": [
@@ -1058,8 +1063,6 @@
     "Clover Health: Staff UX Designer",
     "Coupang: [쿠팡페이] Staff UI/UX Designer (신사업)",
     "Decagon: Agent UX Designer",
-    "Delivery Hero: UX Designer",
-    "Delivery Hero: UX Designer",
     "Expeditors: UX Designer II, Global Technology",
     "Hasbro: Sr UX Designer - D&D Beyond",
     "Jam City: UI/UX Designer",
@@ -1095,6 +1098,7 @@
     "Ubiquiti: UI/UX Designer",
     "Ubiquiti: UX/UI Designer",
     "Ubiquiti: UX/UI Designer",
+    "Vonage: UX Designer",
     "Zoox: UX Designer Intern [Summer 2027]"
    ],
    "examples": [
@@ -1164,15 +1168,15 @@
   {
    "title": "Experience Designer",
    "track": "1",
-   "postings": 17,
+   "postings": 16,
    "companies": 13,
    "early": 0,
    "top_companies": [
     "AppFolio",
     "TELUS Digital",
-    "Thoughtworks",
     "General Assembly",
-    "Decagon"
+    "Decagon",
+    "Thoughtworks"
    ],
    "early_examples": [],
    "all_matches": [
@@ -1191,7 +1195,6 @@
     "Riot Games: Senior User Experience Designer - Unpublished R&D Product",
     "TELUS Digital: Learning Experience Designer",
     "TELUS Digital: Learning Experience Designer",
-    "Thoughtworks: Experience Designer Consultant",
     "Thoughtworks: Lead Experience Designer"
    ],
    "examples": [
@@ -1223,22 +1226,21 @@
   {
    "title": "Visual / Brand / Graphic Designer",
    "track": "1",
-   "postings": 60,
+   "postings": 57,
    "companies": 43,
    "early": 0,
    "top_companies": [
     "Brex",
     "SpaceX",
-    "Harvey",
     "Stripe",
-    "Navan"
+    "Navan",
+    "Render"
    ],
    "early_examples": [],
    "all_matches": [
     "Accenture Federal Services: Graphic Designer",
     "Affirm: Visual Designer II",
     "Appian: Graphic Designer",
-    "Appian: Senior Graphic Designer",
     "Baseten: Brand Designer",
     "Black Forest Labs: Brand Designer",
     "Brex: Senior Brand Designer",
@@ -1257,12 +1259,10 @@
     "Figma: Brand Designer, Web",
     "Five9: Graphic Designer",
     "Flexport: Senior Brand Designer",
-    "Harvey: Staff Brand Designer",
-    "Harvey: Staff Brand Designer",
+    "Gusto: Staff Brand Designer",
     "Harvey: Staff Product Brand Designer",
     "IDEO: Senior Visual Communication Designer",
     "Iterable: Lead Brand Designer",
-    "Keeper Security: Senior Graphic Designer",
     "Lambda: Senior Brand Designer",
     "Legora: Senior Visual Designer",
     "Monzo: Staff Brand Designer",
@@ -1377,15 +1377,15 @@
   {
    "title": "UX / User Researcher",
    "track": "1",
-   "postings": 17,
-   "companies": 15,
+   "postings": 20,
+   "companies": 16,
    "early": 2,
    "top_companies": [
+    "Braze",
     "Snowflake",
     "Esri",
     "Dust",
-    "Harvey",
-    "Asana"
+    "Harvey"
    ],
    "early_examples": [
     "Lyft: UX Research Intern (Summer 2027)",
@@ -1393,6 +1393,9 @@
    ],
    "all_matches": [
     "Asana: Staff UX Researcher, AI",
+    "Braze: Lead UX Researcher",
+    "Braze: Lead UX Researcher",
+    "Braze: Lead UX Researcher",
     "Canonical: Senior Design Researcher - User Science",
     "Coinbase: Staff Design Researcher",
     "Datadog: Senior UX Researcher, Core Pillars",
@@ -1411,10 +1414,10 @@
     "Zoox: UX Researcher Intern, Rider Experience [Summer 2027]"
    ],
    "examples": [
+    "Lead UX Researcher",
     "User Researcher",
     "Senior User Researcher",
-    "Sr. UX Researcher - ArcGIS Apps",
-    "Staff User Researcher"
+    "Sr. UX Researcher - ArcGIS Apps"
    ]
   },
   {
@@ -1496,15 +1499,15 @@
   {
    "title": "Learning Experience Designer",
    "track": "1",
-   "postings": 14,
-   "companies": 11,
+   "postings": 16,
+   "companies": 12,
    "early": 1,
    "top_companies": [
     "TELUS Digital",
     "Duolingo",
     "General Assembly",
-    "OpenAI",
-    "Adyen"
+    "PointClickCare",
+    "OpenAI"
    ],
    "early_examples": [
     "Intuitive Surgical: Learning Experience Research Intern"
@@ -1521,6 +1524,8 @@
     "OneTrust: Principal Learning Experience Designer",
     "OpenAI: Software Engineer, Native Learning Experiences",
     "Peloton: Sr. Learning Experience Designer",
+    "PointClickCare: (Canada) Learning Designer",
+    "PointClickCare: (US) Learning Designer",
     "Pursuit: AI Learning Experience Lead",
     "TELUS Digital: Learning Experience Designer",
     "TELUS Digital: Learning Experience Designer"
@@ -1608,8 +1613,8 @@
   {
    "title": "Developer Advocate / Developer Relations",
    "track": "3",
-   "postings": 63,
-   "companies": 36,
+   "postings": 64,
+   "companies": 37,
    "early": 0,
    "top_companies": [
     "Elastic",
@@ -1626,6 +1631,7 @@
     "Anthropic: Developer Relations Manager, Claude Platform",
     "Anthropic: Developer Relations, Platform",
     "Backblaze: Sr. Developer Relations Manager",
+    "Bandwidth: Software Engineer (Developer Relations, SI Integrations)",
     "Canonical: Developer Relations Engineer",
     "Cerebras: Developer Relations",
     "Cerebras: Head of Developer Relations",
@@ -1694,7 +1700,7 @@
   {
    "title": "Technical Writer / Documentation Engineer",
    "track": "1",
-   "postings": 45,
+   "postings": 46,
    "companies": 22,
    "early": 4,
    "top_companies": [
@@ -1726,7 +1732,6 @@
     "Anduril: Technical Writer, Ghost",
     "Anduril: Technical Writer, Intelligence Systems",
     "Anduril: Technical Writer, Warfighter Systems",
-    "Astronomer: Documentation Engineer",
     "Cerebras: DevX Technical Writer",
     "ClickHouse: Manager, Documentation Engineering",
     "ClickHouse: Manager, Documentation Engineering",
@@ -1752,6 +1757,8 @@
     "Saronic: Technical Writer, Service",
     "Sigma Computing: Technical Writer Intern (Summer 2027)",
     "Sigma Computing: Technical Writer Intern (Summer 2027)",
+    "Tailscale: Technical Writer",
+    "Tailscale: Technical Writer",
     "Together AI: Technical Writer Intern, Developer Experience (Summer 2027)",
     "Vonage: Technical Writer (junior/mid)",
     "Zscaler: Senior Technical Writer"
@@ -1760,7 +1767,7 @@
     "Technical Writer",
     "Senior Technical Writer",
     "Senior Technical Writer I",
-    "Documentation Engineer"
+    "Manager, Documentation Engineering"
    ]
   },
   {
@@ -1786,8 +1793,8 @@
   {
    "title": "Customer Engineer / Implementation Engineer",
    "track": "3",
-   "postings": 179,
-   "companies": 37,
+   "postings": 182,
+   "companies": 38,
    "early": 2,
    "top_companies": [
     "Cloudflare",
@@ -1889,24 +1896,24 @@
    "title": "Technical Artist",
    "track": "2",
    "postings": 12,
-   "companies": 6,
+   "companies": 5,
    "early": 0,
    "top_companies": [
     "Riot Games",
     "Scopely",
     "Lucid Motors",
-    "Naughty Dog",
-    "Roblox"
+    "Roblox",
+    "Kabam"
    ],
    "early_examples": [],
    "all_matches": [
     "Kabam: Senior Technical Artist (Contract)",
     "Lucid Motors: Sr. VR Technical Artist",
-    "Naughty Dog: Prop / Technical Artist",
     "Riot Games: Principal Rendering Technical Artist, Optimization - Unpublished R&D Product",
     "Riot Games: Rendering Technical Artist - Unpublished R&D Product",
     "Riot Games: Rendering Technical Artist II - League of Legends (Contract)",
     "Riot Games: Senior Technical Artist, Animation - Unpublished R&D Product",
+    "Riot Games: Senior Technical Artist, Rigging - Unpublished R&D Product",
     "Riot Games: Senior VFX Technical Artist - Unpublished R&D Product",
     "Riot Games: Technical Artist, Tools & Pipeline - Unpublished R&D Product",
     "Roblox: Senior Technical Artist",
@@ -1915,29 +1922,30 @@
    ],
    "examples": [
     "Sr. VR Technical Artist",
-    "Prop / Technical Artist",
     "Senior Technical Artist, Animation - Unpublished R&D Product",
-    "Rendering Technical Artist II - League of Legends (Contract)"
+    "Rendering Technical Artist II - League of Legends (Contract)",
+    "Senior VFX Technical Artist - Unpublished R&D Product"
    ]
   },
   {
    "title": "Digital / Creative Producer",
    "track": "1",
-   "postings": 6,
-   "companies": 5,
+   "postings": 7,
+   "companies": 6,
    "early": 1,
    "top_companies": [
     "Hearst",
+    "Baseten",
     "Adyen",
     "Chainguard",
-    "Hasbro",
-    "Pendo"
+    "Hasbro"
    ],
    "early_examples": [
     "Hasbro: Associate Creative Producer, Digital Licensing (Mobile Gaming)"
    ],
    "all_matches": [
     "Adyen: Creative Producer",
+    "Baseten: Creative Producer",
     "Chainguard: Sr. Creative Producer, Brand",
     "Hasbro: Associate Creative Producer, Digital Licensing (Mobile Gaming)",
     "Hearst: Creative Producer, Good Housekeeping",
@@ -1954,8 +1962,8 @@
   {
    "title": "Full-Stack Engineer",
    "track": "3",
-   "postings": 489,
-   "companies": 152,
+   "postings": 493,
+   "companies": 151,
    "early": 6,
    "top_companies": [
     "SpaceX",
@@ -1974,8 +1982,8 @@
    ],
    "all_matches": null,
    "examples": [
-    "Full Stack Engineer",
     "Senior Software Engineer, Full Stack",
+    "Full Stack Engineer",
     "Senior Software Engineer, Fullstack",
     "Senior Software Engineer - Fullstack"
    ]
@@ -1983,9 +1991,9 @@
   {
    "title": "Product Manager",
    "track": "1",
-   "postings": 1242,
+   "postings": 1251,
    "companies": 308,
-   "early": 25,
+   "early": 26,
    "top_companies": [
     "Veeva",
     "Stripe",
@@ -2009,6 +2017,7 @@
     "Illumio: Product Manager Intern",
     "Lemonade: Associate Insurance Product Manager, Car",
     "Omada Health: Associate Product Manager, Data Governance",
+    "Pinterest: Product Manager Intern 2027 (USA)",
     "Saronic: Associate Product Manager",
     "Sezzle: Product Manager Intern, ShopX(Rewards)",
     "Stripe: Product Manager: New Grad Accelerator",
@@ -2018,15 +2027,15 @@
    "examples": [
     "Senior Product Manager",
     "Product Manager",
-    "Principal Product Manager",
-    "Staff Product Manager"
+    "Staff Product Manager",
+    "Principal Product Manager"
    ]
   },
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1060,
-   "companies": 208,
+   "postings": 1061,
+   "companies": 203,
    "early": 6,
    "top_companies": [
     "Anduril",
@@ -2054,15 +2063,15 @@
   {
    "title": "Design Manager / Design Lead",
    "track": "1",
-   "postings": 54,
-   "companies": 38,
+   "postings": 58,
+   "companies": 39,
    "early": 0,
    "top_companies": [
     "Datadog",
     "Nubank",
     "AKQA",
-    "BitGo",
-    "IDEO"
+    "Anthropic",
+    "BitGo"
    ],
    "early_examples": [],
    "all_matches": [
@@ -2072,10 +2081,13 @@
     "AKQA: Product Design Director",
     "AbbVie: Manager, Design Quality Late-Stage Development",
     "Accenture Federal Services: Creative, Content & Design Lead Senior Manager",
+    "Adyen: Product Design Manager, Unified Platform",
     "Airbnb: Senior Program Manager, Design",
     "AngelList: Product Design Lead",
+    "Anthropic: Policy Design Lead, Health",
     "Anthropic: Policy Design Manager, Conventional Weapons",
     "Anthropic: Web Design Manager",
+    "Asana: Product Design Manager, Client Management",
     "Asana: Senior Manager, Product Design",
     "BitGo: Head of Design, Product Design",
     "BitGo: Head of Design, Product Design",
@@ -2112,6 +2124,7 @@
     "Nubank: Head of Design, Global App Platforms",
     "Okta: Manager, Product Design - Okta Research & Development",
     "OpenAI: Event Design Lead",
+    "OpenAI: Head of Design, Enterprise Verticals",
     "Patreon: Product Design Manager",
     "Roblox: Games Creative/Design Director",
     "Scale AI: Senior Product Design Manager, Enterprise",
@@ -2131,15 +2144,15 @@
   {
    "title": "Creative Director / Art Director",
    "track": "1",
-   "postings": 57,
+   "postings": 55,
    "companies": 30,
    "early": 0,
    "top_companies": [
     "Ogilvy",
     "AKQA",
-    "Duolingo",
     "Hasbro",
-    "Robinhood"
+    "Robinhood",
+    "Scopely"
    ],
    "early_examples": [],
    "all_matches": [
@@ -2155,11 +2168,8 @@
     "Block: Creative Director, Experiential",
     "Datadog: Art Director - Brand",
     "Duolingo: Associate Creative Director",
-    "Duolingo: Senior Creative Director, Marketing",
-    "Duolingo: Senior Creative Director, Marketing",
     "Esri: Art Director, Team Lead - Digital/Web",
     "Glossier: Creative Director",
-    "Harvey: Creative Director, Social Video",
     "Hasbro: Art Director (Contract/Temporary) - D&D Universes Beyond",
     "Hasbro: Art Director, Collectibility",
     "Hasbro: Senior Creative Director, Brand Experience, Toys & Games",
@@ -2175,6 +2185,7 @@
     "Ogilvy: Senior Art Director",
     "Ogilvy: Senior Art Director",
     "Ogilvy: Stage - Assistant AI Art Director F/H",
+    "Okta: Brand Art Director",
     "Peloton: Associate Creative Director, Design",
     "Pendo: Creative Director, Narrative",
     "Perplexity: Senior Art Director",
@@ -2270,14 +2281,14 @@
    ]
   }
  ],
- "matched": 6067,
+ "matched": 6089,
  "first_run": false,
- "previous_snapshot": "2026-12-10",
- "new": 74,
- "closed": 128,
+ "previous_snapshot": "2026-12-11",
+ "new": 119,
+ "closed": 113,
  "track_new": {
-  "1": 41,
-  "2": 0,
-  "3": 33
+  "1": 56,
+  "2": 1,
+  "3": 62
  }
 }
