@@ -1,11 +1,11 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-12",
- "postings_in_file": 196979,
- "open_postings": 83282,
+ "snapshot": "2026-12-13",
+ "postings_in_file": 197669,
+ "open_postings": 83233,
  "track_totals": {
-  "1": 2985,
-  "3": 3071,
+  "1": 2986,
+  "3": 3064,
   "2": 69
  },
  "track_early": {
@@ -765,8 +765,8 @@
   {
    "title": "Forward Deployed Engineer",
    "track": "3",
-   "postings": 486,
-   "companies": 95,
+   "postings": 485,
+   "companies": 94,
    "early": 34,
    "top_companies": [
     "Palantir",
@@ -815,7 +815,7 @@
   {
    "title": "Solutions Engineer / Solutions Architect",
    "track": "3",
-   "postings": 1135,
+   "postings": 1134,
    "companies": 186,
    "early": 7,
    "top_companies": [
@@ -1226,8 +1226,8 @@
   {
    "title": "Visual / Brand / Graphic Designer",
    "track": "1",
-   "postings": 57,
-   "companies": 43,
+   "postings": 56,
+   "companies": 42,
    "early": 0,
    "top_companies": [
     "Brex",
@@ -1250,7 +1250,6 @@
     "Canonical: Visual Designer",
     "CoStar: Brand Designer",
     "Dapper Labs: Graphic Designer",
-    "Delivery Hero: Senior Graphic Designer",
     "Discord: Senior Staff Brand Designer",
     "DoorDash: Principal Visual Designer, Merchant",
     "DoorDash: Staff Visual Designer- Studio Central",
@@ -1306,8 +1305,8 @@
   {
    "title": "Content Designer / UX Writer",
    "track": "1",
-   "postings": 18,
-   "companies": 15,
+   "postings": 17,
+   "companies": 14,
    "early": 1,
    "top_companies": [
     "Harvey",
@@ -1320,7 +1319,6 @@
     "Illumio: Content Strategist Intern"
    ],
    "all_matches": [
-    "AKQA: Senior Content Strategist - Freelance",
     "Affirm: Content Designer II",
     "Coupang: Senior Content Strategist (계약직)",
     "Faire: SEO/AEO Content Strategist",
@@ -1793,7 +1791,7 @@
   {
    "title": "Customer Engineer / Implementation Engineer",
    "track": "3",
-   "postings": 182,
+   "postings": 181,
    "companies": 38,
    "early": 2,
    "top_companies": [
@@ -1962,7 +1960,7 @@
   {
    "title": "Full-Stack Engineer",
    "track": "3",
-   "postings": 493,
+   "postings": 489,
    "companies": 151,
    "early": 6,
    "top_companies": [
@@ -2034,8 +2032,8 @@
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1061,
-   "companies": 203,
+   "postings": 1065,
+   "companies": 205,
    "early": 6,
    "top_companies": [
     "Anduril",
@@ -2063,7 +2061,7 @@
   {
    "title": "Design Manager / Design Lead",
    "track": "1",
-   "postings": 58,
+   "postings": 57,
    "companies": 39,
    "early": 0,
    "top_companies": [
@@ -2124,7 +2122,6 @@
     "Nubank: Head of Design, Global App Platforms",
     "Okta: Manager, Product Design - Okta Research & Development",
     "OpenAI: Event Design Lead",
-    "OpenAI: Head of Design, Enterprise Verticals",
     "Patreon: Product Design Manager",
     "Roblox: Games Creative/Design Director",
     "Scale AI: Senior Product Design Manager, Enterprise",
@@ -2281,14 +2278,14 @@
    ]
   }
  ],
- "matched": 6089,
+ "matched": 6083,
  "first_run": false,
- "previous_snapshot": "2026-12-11",
- "new": 119,
- "closed": 113,
+ "previous_snapshot": "2026-12-12",
+ "new": 6,
+ "closed": 13,
  "track_new": {
-  "1": 56,
-  "2": 1,
-  "3": 62
+  "1": 5,
+  "2": 0,
+  "3": 1
  }
 }
