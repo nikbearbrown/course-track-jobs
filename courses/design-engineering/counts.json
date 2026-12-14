@@ -1,11 +1,11 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-13",
- "postings_in_file": 197669,
- "open_postings": 83233,
+ "snapshot": "2026-12-14",
+ "postings_in_file": 198782,
+ "open_postings": 83206,
  "track_totals": {
-  "1": 2986,
-  "3": 3064,
+  "1": 2985,
+  "3": 3065,
   "2": 69
  },
  "track_early": {
@@ -815,7 +815,7 @@
   {
    "title": "Solutions Engineer / Solutions Architect",
    "track": "3",
-   "postings": 1134,
+   "postings": 1135,
    "companies": 186,
    "early": 7,
    "top_companies": [
@@ -947,8 +947,8 @@
   {
    "title": "Automation / Workflow Engineer",
    "track": "3",
-   "postings": 112,
-   "companies": 58,
+   "postings": 111,
+   "companies": 57,
    "early": 0,
    "top_companies": [
     "Stripe",
@@ -1791,7 +1791,7 @@
   {
    "title": "Customer Engineer / Implementation Engineer",
    "track": "3",
-   "postings": 181,
+   "postings": 182,
    "companies": 38,
    "early": 2,
    "top_companies": [
@@ -2032,7 +2032,7 @@
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1065,
+   "postings": 1064,
    "companies": 205,
    "early": 6,
    "top_companies": [
@@ -2280,12 +2280,12 @@
  ],
  "matched": 6083,
  "first_run": false,
- "previous_snapshot": "2026-12-12",
+ "previous_snapshot": "2026-12-13",
  "new": 6,
- "closed": 13,
+ "closed": 8,
  "track_new": {
-  "1": 5,
+  "1": 4,
   "2": 0,
-  "3": 1
+  "3": 2
  }
 }

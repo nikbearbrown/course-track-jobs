@@ -1,40 +1,40 @@
-# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-13
+# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-14
 
 ## Executive summary
 
-**What this is.** The day's search of 83,233 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
+**What this is.** The day's search of 83,206 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
 
 **Why read it.** To see what is open now for each track, what appeared since the last run, and which postings are open to people at the start of a career.
 
 **What it found.**
 
-- **Track 1 – Creative:** 2,986 open postings, 66 with an early-career word in the title; 5 new since 2026-12-12.
-- **Track 2 – Creative Engineer:** 69 open postings, 1 with an early-career word in the title; 0 new since 2026-12-12.
-- **Track 3 – Engineer:** 3,064 open postings, 62 with an early-career word in the title; 1 new since 2026-12-12.
-- **Closed since 2026-12-12:** 13 postings that matched last time are no longer open.
+- **Track 1 – Creative:** 2,985 open postings, 66 with an early-career word in the title; 4 new since 2026-12-13.
+- **Track 2 – Creative Engineer:** 69 open postings, 1 with an early-career word in the title; 0 new since 2026-12-13.
+- **Track 3 – Engineer:** 3,065 open postings, 62 with an early-career word in the title; 2 new since 2026-12-13.
+- **Closed since 2026-12-13:** 8 postings that matched last time are no longer open.
 - **The track of each title is a proposal made by an AI.** The course designers have not confirmed it.
 
-## New since 2026-12-12
+## New since 2026-12-13
 
-### Track 1 – Creative (5 new)
+### Track 1 – Creative (4 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| Cloudflare | Technical Program Manager, Data Center Spares and RMA | Hybrid |  |  | [posting](https://boards.greenhouse.io/cloudflare/jobs/8384330?gh_jid=8384330) |
-| Coinbase | Senior Technical Program Manager, Base & Wallet | Remote - USA |  | yes | [posting](https://www.coinbase.com/careers/positions/8198065?gh_jid=8198065) |
-| Coinbase | Senior Technical Program Manager, CDP & Coinbase for Agents | Remote - USA |  | yes | [posting](https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111) |
-| Coinbase | Senior Technical Program Manager, Onboarding, Growth & Yield | Remote - USA |  | yes | [posting](https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646) |
-| Domino's | Lead Construction Project Manager | Ann Arbor, MI, United States |  | yes | [posting](https://jobs.smartrecruiters.com/dominos/744000166794689) |
+| Anduril | Senior Technical Program Manager | Costa Mesa, California, United States |  | yes | [posting](https://boards.greenhouse.io/andurilindustries/jobs/5323469007?gh_jid=5323469007) |
+| Delivery Hero | Rider Supply Project Manager | Singapore, , Singapore |  |  | [posting](https://jobs.smartrecruiters.com/deliveryhero/744000166864583) |
+| Grab | Lead Product Manager, Data Platform | Jakarta, , Indonesia |  |  | [posting](https://jobs.smartrecruiters.com/grab/744000166871779) |
+| Lemonade | Senior Insurance Product Manager, UK Market | EU |  |  | [posting](https://jobs.ashbyhq.com/Lemonade/dd445a07-c226-428a-940d-20b63fa54aa0) |
 
 ### Track 2 – Creative Engineer (0 new)
 
 None.
 
-### Track 3 – Engineer (1 new)
+### Track 3 – Engineer (2 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| Snowflake | Senior Solution Engineer, Manufacturing | KR-Seoul |  |  | [posting](https://jobs.ashbyhq.com/snowflake/b3d23599-8cd2-48b4-8607-ada1648010fb) |
+| Cloudflare | Senior Customer Engineer, iGaming | Hybrid |  |  | [posting](https://boards.greenhouse.io/cloudflare/jobs/8414004?gh_jid=8414004) |
+| GitLab | Senior Solutions Architect (Australia) | Remote, Australia |  |  | [posting](https://job-boards.greenhouse.io/gitlab/jobs/8980289002) |
 
 ## Every open posting in Track 2 – Creative Engineer (69)
 
@@ -263,7 +263,7 @@ None.
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
 | Product Manager | 1,251 | 308 | 26 | Veeva, Stripe, Anduril, Databricks |
-| Project / Program Manager | 1,065 | 205 | 6 | Anduril, OpenAI, Anthropic, Zoox |
+| Project / Program Manager | 1,064 | 205 | 6 | Anduril, OpenAI, Anthropic, Zoox |
 | Product Designer | 273 | 114 | 13 | Palantir, Stripe, SurveyMonkey, Anduril |
 | AI Product Manager | 153 | 84 | 1 | Sierra, Veeva, Wrike, Decagon |
 | Design Manager / Design Lead | 57 | 39 | 0 | Datadog, Nubank, AKQA, Anthropic |
@@ -323,13 +323,13 @@ None.
 
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
-| Solutions Engineer / Solutions Architect | 1,134 | 186 | 7 | Databricks, Snowflake, MongoDB, Stripe |
+| Solutions Engineer / Solutions Architect | 1,135 | 186 | 7 | Databricks, Snowflake, MongoDB, Stripe |
 | Full-Stack Engineer | 489 | 151 | 6 | SpaceX, Affirm, OpenAI, Accenture Federal Services |
 | Forward Deployed Engineer | 485 | 94 | 34 | Palantir, Databricks, OpenAI, Anduril |
 | AI Engineer / Applied AI Engineer | 244 | 104 | 1 | OpenAI, Anthropic, DataCamp, Endava |
-| Customer Engineer / Implementation Engineer | 181 | 38 | 2 | Cloudflare, Veeva, Adyen, Mixpanel |
+| Customer Engineer / Implementation Engineer | 182 | 38 | 2 | Cloudflare, Veeva, Adyen, Mixpanel |
 | Front-End Engineer / Developer | 129 | 65 | 5 | Roblox, ClickUp, Accenture Federal Services, Brex |
-| Automation / Workflow Engineer | 112 | 58 | 0 | Stripe, Five9, Grab, Accenture Federal Services |
+| Automation / Workflow Engineer | 111 | 57 | 0 | Stripe, Five9, Grab, Accenture Federal Services |
 | Product Engineer | 101 | 37 | 0 | Esri, Docebo, HelloFresh, Ashby |
 | Developer Advocate / Developer Relations | 64 | 37 | 0 | Elastic, Databricks, Supabase, Anthropic |
 | Growth Engineer / Marketing Technologist | 60 | 40 | 1 | Grafana Labs, Tailscale, Zscaler, ClickHouse |
