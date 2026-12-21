@@ -1,36 +1,41 @@
-# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-20
+# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-21
 
 ## Executive summary
 
-**What this is.** The day's search of 82,752 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
+**What this is.** The day's search of 82,666 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
 
 **Why read it.** To see what is open now for each track, what appeared since the last run, and which postings are open to people at the start of a career.
 
 **What it found.**
 
-- **Track 1 – Creative:** 2,892 open postings, 68 with an early-career word in the title; 1 new since 2026-12-19.
-- **Track 2 – Creative Engineer:** 70 open postings, 1 with an early-career word in the title; 0 new since 2026-12-19.
-- **Track 3 – Engineer:** 3,013 open postings, 62 with an early-career word in the title; 1 new since 2026-12-19.
-- **Closed since 2026-12-19:** 10 postings that matched last time are no longer open.
+- **Track 1 – Creative:** 2,885 open postings, 68 with an early-career word in the title; 4 new since 2026-12-20.
+- **Track 2 – Creative Engineer:** 70 open postings, 1 with an early-career word in the title; 0 new since 2026-12-20.
+- **Track 3 – Engineer:** 3,008 open postings, 62 with an early-career word in the title; 3 new since 2026-12-20.
+- **Closed since 2026-12-20:** 20 postings that matched last time are no longer open.
 - **The track of each title is a proposal made by an AI.** The course designers have not confirmed it.
 
-## New since 2026-12-19
+## New since 2026-12-20
 
-### Track 1 – Creative (1 new)
+### Track 1 – Creative (4 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| HelloFresh | Product Manager, Commercial Strategy and Campaign Management (all genders) | København, Capital RegionDenmark, Denmark |  |  | [posting](https://careers.hellofresh.com/global/en/job/8431101?gh_jid=8431101) |
+| Axonius | Principal Product Manager | Tel Aviv, Israel |  |  | [posting](https://www.axonius.com/company/careers/open-jobs?gh_jid=8207992003) |
+| Databricks | Technical Program Manager | Brisbane, Australia; Melbourne, Australia; Sydney, Australia |  |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8994844002) |
+| Grab | Lead Product Manager, Data Platform | HCMC, , Vietnam |  |  | [posting](https://jobs.smartrecruiters.com/grab/744000168116309) |
+| Grab | Lead Product Manager, Data Platform | Jakarta, , Indonesia |  |  | [posting](https://jobs.smartrecruiters.com/grab/744000168116878) |
 
 ### Track 2 – Creative Engineer (0 new)
 
 None.
 
-### Track 3 – Engineer (1 new)
+### Track 3 – Engineer (3 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| Anthropic | Finance Systems Integration Engineer | San Francisco, CA |  | yes | [posting](https://job-boards.greenhouse.io/anthropic/jobs/5515771008) |
+| Harvard University | Scientific AI Engineer | Boston, MA, United States |  | yes | [posting](https://jobs.smartrecruiters.com/harvarduniversity/3743990017553026) |
+| Mercor | Member of Technical Staff, Enterprise Evals Platform | New York City |  | yes | [posting](https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229) |
+| Snowflake | Senior Solution Engineer - GCC | IN-Bangalore-MSO |  |  | [posting](https://jobs.ashbyhq.com/snowflake/7297bab6-d578-437d-b8de-b3fd85a2f5a1) |
 
 ## Every open posting in Track 2 – Creative Engineer (70)
 
@@ -261,13 +266,13 @@ None.
 
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
-| Product Manager | 1,191 | 286 | 27 | Veeva, Stripe, Anduril, Databricks |
-| Project / Program Manager | 1,063 | 208 | 10 | Anduril, OpenAI, Anthropic, Intuitive Surgical |
+| Product Manager | 1,189 | 286 | 27 | Veeva, Stripe, Anduril, Databricks |
+| Project / Program Manager | 1,060 | 208 | 10 | Anduril, OpenAI, Anthropic, Intuitive Surgical |
 | Product Designer | 254 | 106 | 13 | Palantir, Anduril, Stripe, Harvey |
 | AI Product Manager | 144 | 84 | 1 | Veeva, Wrike, Decagon, Sierra |
 | Creative Director / Art Director | 61 | 31 | 0 | Ogilvy, AKQA, The New York Times, WPP |
-| Design Manager / Design Lead | 59 | 37 | 0 | AbbVie, AKQA, IDEO, Nubank |
-| Visual / Brand / Graphic Designer | 52 | 43 | 0 | Brex, SpaceX, Stripe, Render |
+| Design Manager / Design Lead | 58 | 36 | 0 | AbbVie, AKQA, IDEO, Nubank |
+| Visual / Brand / Graphic Designer | 51 | 42 | 0 | Brex, SpaceX, Stripe, Render |
 | Technical Writer / Documentation Engineer | 46 | 22 | 3 | Anduril, Saronic, Palantir, ClickHouse |
 | UX Designer | 37 | 19 | 1 | Scopely, Ubiquiti, OneTrust, Canonical |
 | UX / User Researcher | 23 | 18 | 2 | Braze, Snowflake, Esri, Mozilla |
@@ -322,18 +327,18 @@ None.
 
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
-| Solutions Engineer / Solutions Architect | 1,135 | 181 | 8 | Databricks, MongoDB, Snowflake, Stripe |
+| Solutions Engineer / Solutions Architect | 1,134 | 180 | 8 | Databricks, MongoDB, Snowflake, Stripe |
 | Forward Deployed Engineer | 489 | 96 | 34 | Palantir, Databricks, OpenAI, Anduril |
-| Full-Stack Engineer | 475 | 148 | 7 | SpaceX, Affirm, OpenAI, Accenture Federal Services |
+| Full-Stack Engineer | 474 | 147 | 7 | SpaceX, Affirm, OpenAI, Accenture Federal Services |
 | AI Engineer / Applied AI Engineer | 235 | 104 | 1 | OpenAI, DataCamp, Endava, Rubrik |
-| Customer Engineer / Implementation Engineer | 171 | 36 | 2 | Cloudflare, Veeva, Adyen, Samsara |
-| Front-End Engineer / Developer | 120 | 59 | 4 | Roblox, ClickUp, Brex, Harvey |
+| Customer Engineer / Implementation Engineer | 170 | 36 | 2 | Cloudflare, Veeva, Adyen, Stripe |
+| Front-End Engineer / Developer | 117 | 58 | 4 | Roblox, ClickUp, Brex, Harvey |
 | Automation / Workflow Engineer | 101 | 57 | 0 | Stripe, Accenture Federal Services, Grab, Kodiak Robotics |
 | Product Engineer | 97 | 38 | 0 | Esri, Docebo, Ashby, ClickHouse |
 | Developer Advocate / Developer Relations | 61 | 35 | 0 | Elastic, Databricks, Supabase, Anthropic |
 | Growth Engineer / Marketing Technologist | 59 | 39 | 1 | Tailscale, ClickHouse, Zscaler, Handshake |
 | AI Agent Engineer / Developer | 55 | 26 | 1 | Cresta, Veeva, Dashlane, Scale AI |
-| AI Evaluation / Evals | 39 | 18 | 1 | LangChain, Anduril, Mercor, Harvey |
+| AI Evaluation / Evals | 40 | 18 | 1 | LangChain, Mercor, Anduril, Harvey |
 | Web Developer / Web Engineer | 23 | 13 | 3 | Esri, Robinhood, Canonical, Showpad |
 | Front-End / UI Platform Engineer | 9 | 8 | 0 | Stripe, Harvey, LangChain, Anduril |
 | LLM / Generative AI Application Developer | 6 | 4 | 1 | Accenture Federal Services, Dataiku, The New York Times, Experian |

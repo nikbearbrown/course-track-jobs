@@ -1,11 +1,11 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-20",
- "postings_in_file": 210381,
- "open_postings": 82752,
+ "snapshot": "2026-12-21",
+ "postings_in_file": 214473,
+ "open_postings": 82666,
  "track_totals": {
-  "1": 2892,
-  "3": 3013,
+  "1": 2885,
+  "3": 3008,
   "2": 70
  },
  "track_early": {
@@ -14,7 +14,7 @@
   "2": 1
  },
  "track_also": {
-  "2": 384,
+  "2": 381,
   "3": 19,
   "1": 2
  },
@@ -180,8 +180,8 @@
   {
    "title": "Front-End Engineer / Developer",
    "track": "3",
-   "postings": 120,
-   "companies": 59,
+   "postings": 117,
+   "companies": 58,
    "early": 4,
    "top_companies": [
     "Roblox",
@@ -199,9 +199,9 @@
    "all_matches": null,
    "examples": [
     "Senior Frontend Engineer",
-    "Senior Software Engineer, Frontend",
     "Senior Software Engineer - Frontend",
-    "Staff Frontend Engineer"
+    "Senior Software Engineer, Frontend",
+    "Staff Software Engineer, Frontend"
    ]
   },
   {
@@ -798,8 +798,8 @@
   {
    "title": "Solutions Engineer / Solutions Architect",
    "track": "3",
-   "postings": 1135,
-   "companies": 181,
+   "postings": 1134,
+   "companies": 180,
    "early": 8,
    "top_companies": [
     "Databricks",
@@ -851,13 +851,13 @@
   {
    "title": "AI Evaluation / Evals",
    "track": "3",
-   "postings": 39,
+   "postings": 40,
    "companies": 18,
    "early": 1,
    "top_companies": [
     "LangChain",
-    "Anduril",
     "Mercor",
+    "Anduril",
     "Harvey",
     "Abridge"
    ],
@@ -893,6 +893,7 @@
     "Legora: Technical Legal Engineer - Evals",
     "Legora: Technical Legal Engineer - Evals, Legal Research",
     "Mercor: Member of Technical Staff, Enterprise Evals Platform",
+    "Mercor: Member of Technical Staff, Enterprise Evals Platform",
     "Mercor: Senior PMM, Evals",
     "Mercor: Software Engineer, Applied AI- Evals",
     "Mercor: Tech Lead, Applied AI - Evals",
@@ -909,7 +910,7 @@
     "Research Engineer / Scientist, Data & Evals",
     "Senior Fullstack Engineer,  AI Observability & Evals Platform",
     "Senior Backend Software Engineer, AI Observability & Evals Platform",
-    "Eval + Data Operations Leadership, Human Data Manager"
+    "Member of Technical Staff, Enterprise Evals Platform"
    ]
   },
   {
@@ -1192,8 +1193,8 @@
   {
    "title": "Visual / Brand / Graphic Designer",
    "track": "1",
-   "postings": 52,
-   "companies": 43,
+   "postings": 51,
+   "companies": 42,
    "early": 0,
    "top_companies": [
     "Brex",
@@ -1254,8 +1255,7 @@
     "Stripe: Staff Brand Designer, Creative Lab",
     "Synthesia: Senior Brand Designer, Web",
     "TaskRabbit: Senior Visual Designer",
-    "Vercel: Senior Brand Designer",
-    "Wiz: Brand Designer Lead"
+    "Vercel: Senior Brand Designer"
    ],
    "examples": [
     "Senior Brand Designer",
@@ -1752,15 +1752,15 @@
   {
    "title": "Customer Engineer / Implementation Engineer",
    "track": "3",
-   "postings": 171,
+   "postings": 170,
    "companies": 36,
    "early": 2,
    "top_companies": [
     "Cloudflare",
     "Veeva",
     "Adyen",
-    "Samsara",
-    "Stripe"
+    "Stripe",
+    "Box"
    ],
    "early_examples": [
     "Box: Associate Implementation Consultant",
@@ -1769,8 +1769,8 @@
    "all_matches": null,
    "examples": [
     "Implementation Engineer",
-    "Implementation Consultant",
     "Senior Implementation Consultant",
+    "Implementation Consultant",
     "Enterprise Implementation Consultant"
    ]
   },
@@ -1917,8 +1917,8 @@
   {
    "title": "Full-Stack Engineer",
    "track": "3",
-   "postings": 475,
-   "companies": 148,
+   "postings": 474,
+   "companies": 147,
    "early": 7,
    "top_companies": [
     "SpaceX",
@@ -1938,8 +1938,8 @@
    ],
    "all_matches": null,
    "examples": [
-    "Senior Software Engineer, Full Stack",
     "Full Stack Engineer",
+    "Senior Software Engineer, Full Stack",
     "Full Stack Developer",
     "Senior Software Engineer, Fullstack"
    ]
@@ -1947,7 +1947,7 @@
   {
    "title": "Product Manager",
    "track": "1",
-   "postings": 1191,
+   "postings": 1189,
    "companies": 286,
    "early": 27,
    "top_companies": [
@@ -1991,7 +1991,7 @@
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1063,
+   "postings": 1060,
    "companies": 208,
    "early": 10,
    "top_companies": [
@@ -2023,8 +2023,8 @@
   {
    "title": "Design Manager / Design Lead",
    "track": "1",
-   "postings": 59,
-   "companies": 37,
+   "postings": 58,
+   "companies": 36,
    "early": 0,
    "top_companies": [
     "AbbVie",
@@ -2086,7 +2086,6 @@
     "Nubank: Head of Design, Digital Assets",
     "Nubank: Head of Design, Global App Platforms",
     "Okta: Manager, Product Design - Okta Research & Development",
-    "OpenAI: Product Design Lead",
     "Patreon: Product Design Manager",
     "Scale AI: Senior Product Design Manager, Enterprise",
     "Scale AI: Senior Product Design Manager, Enterprise",
@@ -2099,7 +2098,7 @@
     "Senior Product Design Manager",
     "Senior Manager, Design Intelligence and AI Catalyst",
     "Head of Design, Product Design",
-    "Product Design Lead"
+    "Design Lead"
    ]
   },
   {
@@ -2249,14 +2248,14 @@
    ]
   }
  ],
- "matched": 5937,
+ "matched": 5925,
  "first_run": false,
- "previous_snapshot": "2026-12-19",
- "new": 2,
- "closed": 10,
+ "previous_snapshot": "2026-12-20",
+ "new": 7,
+ "closed": 20,
  "track_new": {
-  "1": 1,
+  "1": 4,
   "2": 0,
-  "3": 1
+  "3": 3
  }
 }
