@@ -1,21 +1,21 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-23",
- "postings_in_file": 222541,
- "open_postings": 82702,
+ "snapshot": "2026-12-24",
+ "postings_in_file": 224433,
+ "open_postings": 82687,
  "track_totals": {
-  "1": 2895,
-  "3": 2997,
-  "2": 70
+  "1": 2885,
+  "3": 2999,
+  "2": 73
  },
  "track_early": {
   "3": 64,
-  "1": 70,
+  "1": 64,
   "2": 1
  },
  "track_also": {
-  "2": 387,
-  "3": 19,
+  "2": 389,
+  "3": 22,
   "1": 2
  },
  "rows": [
@@ -201,19 +201,19 @@
     "Senior Frontend Engineer",
     "Senior Software Engineer - Frontend",
     "Senior Software Engineer, Frontend",
-    "Staff Software Engineer, Frontend"
+    "Frontend Engineer"
    ]
   },
   {
    "title": "Web Developer / Web Engineer",
    "track": "3",
-   "postings": 22,
+   "postings": 20,
    "companies": 12,
    "early": 3,
    "top_companies": [
     "Esri",
-    "Robinhood",
     "Canonical",
+    "Robinhood",
     "Showpad",
     "Baseten"
    ],
@@ -239,8 +239,6 @@
     "OneTrust: Web Developer — React & Next.js",
     "Optimizely: Junior Web Developer",
     "Robinhood: Senior Web Engineer, Options",
-    "Robinhood: Staff Web Engineer, Advisory Products",
-    "Robinhood: Staff Web Engineer, Advisory Products",
     "Robinhood: Web Engineer, International",
     "Showpad: Junior Web Developer",
     "Showpad: Lead Web Developer",
@@ -249,14 +247,14 @@
    "examples": [
     "Sr. Web Developer - AEC Integration",
     "Accessibility Web Developer II – ArcGIS Enterprise",
-    "Staff Web Engineer, Advisory Products",
-    "Junior Web Developer"
+    "Junior Web Developer",
+    "Web Engineer"
    ]
   },
   {
    "title": "Product Engineer",
    "track": "3",
-   "postings": 97,
+   "postings": 96,
    "companies": 38,
    "early": 1,
    "top_companies": [
@@ -319,15 +317,15 @@
   {
    "title": "Growth Engineer / Marketing Technologist",
    "track": "3",
-   "postings": 70,
+   "postings": 75,
    "companies": 45,
    "early": 2,
    "top_companies": [
     "Fivetran",
     "Tailscale",
     "ClickHouse",
-    "Zscaler",
-    "Granola"
+    "Sigma Computing",
+    "Zscaler"
    ],
    "early_examples": [
     "DoorDash: GTM Engineer, B2B Marketing Technology (Associate Manager, Growth Marketing)",
@@ -379,6 +377,7 @@
     "NICE: Senior Marketing Operations Manager, MarTech & AI",
     "Navan: Senior GTM Engineer",
     "Navan: Senior GTM Engineer",
+    "Notion: GTM Engineer, Marketing Systems",
     "Notion: Growth Engineer, Startups & SMBs",
     "Payoneer: MarTech & AI Enablement Manager, Greater China",
     "Perplexity: Growth GTM Engineer, Revenue Operations",
@@ -388,7 +387,10 @@
     "Salesloft: Senior GTM Engineer",
     "Sanity: Senior Growth Engineer, Acquisitions",
     "Sierra: GTM Engineer",
-    "Snowflake: GTM Engineer - ABM, Advertising and Growth Marketing",
+    "Sigma Computing: GTM Engineer",
+    "Sigma Computing: GTM Engineer",
+    "Sigma Computing: Lead GTM Engineer",
+    "Sigma Computing: Lead GTM Engineer",
     "Tailscale: GTM Engineer",
     "Tailscale: GTM Engineer",
     "Tailscale: GTM Engineer",
@@ -400,6 +402,7 @@
     "Together AI: Technical Marketing Engineer",
     "Vultr: GTM Engineer",
     "ZoomInfo: GTM Engineer (Professional Services)",
+    "ZoomInfo: Senior GTM Engineer",
     "Zscaler: Principal Technical Marketing Engineer",
     "Zscaler: Principal Technical Marketing Engineer",
     "Zscaler: Principal Technical Marketing Engineer",
@@ -632,8 +635,8 @@
   {
    "title": "AI Engineer / Applied AI Engineer",
    "track": "3",
-   "postings": 232,
-   "companies": 104,
+   "postings": 229,
+   "companies": 102,
    "early": 1,
    "top_companies": [
     "OpenAI",
@@ -656,7 +659,7 @@
   {
    "title": "AI Agent Engineer / Developer",
    "track": "3",
-   "postings": 56,
+   "postings": 55,
    "companies": 25,
    "early": 1,
    "top_companies": [
@@ -674,7 +677,6 @@
     "CoreWeave: Senior Forward Deployed Engineer, AI Agents",
     "Coupang: [쿠팡] AI Agent Development & Validation PM",
     "Cresta: Forward Deployed Engineering Intern (AI Agent)",
-    "Cresta: Forward Deployed Product Manager - AI Agent (EMEA)",
     "Cresta: Forward Deployed Product Manager, AI Agent",
     "Cresta: Lead Engineer - AI Agent Voice Experience",
     "Cresta: Principal Solutions Engineer, AI Agent",
@@ -767,9 +769,9 @@
   {
    "title": "Forward Deployed Engineer",
    "track": "3",
-   "postings": 489,
-   "companies": 95,
-   "early": 34,
+   "postings": 490,
+   "companies": 96,
+   "early": 35,
    "top_companies": [
     "Palantir",
     "Databricks",
@@ -784,6 +786,7 @@
     "C3 AI: Forward Deployed Engineer,  New Grad 2027",
     "Coinbase: Forward Deployed Engineer Intern (HR Technology)",
     "Cresta: Forward Deployed Engineering Intern (AI Agent)",
+    "Databricks: AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
     "Databricks: Associate Forward Deployed Engineer",
     "Domino Data Lab: Forward Deployed Engineer, Intern - Campus Recruiting 2027",
     "Legora: Junior/Mid-level Forward Deployed Engineer",
@@ -816,8 +819,8 @@
   {
    "title": "Solutions Engineer / Solutions Architect",
    "track": "3",
-   "postings": 1124,
-   "companies": 181,
+   "postings": 1131,
+   "companies": 179,
    "early": 8,
    "top_companies": [
     "Databricks",
@@ -845,8 +848,8 @@
   {
    "title": "AI Product Manager",
    "track": "1",
-   "postings": 142,
-   "companies": 82,
+   "postings": 144,
+   "companies": 81,
    "early": 1,
    "top_companies": [
     "Veeva",
@@ -863,7 +866,7 @@
     "Senior Product Manager, AI Platform & Ecosystem",
     "Product Manager - Veeva QMS - AI",
     "Senior Technical Product Manager (AI) - Vault Medical",
-    "Product Manager - Veeva QualityDocs & Training (AI)"
+    "Technical Product Manager (AI) - PromoMats - Commercial Content"
    ]
   },
   {
@@ -946,15 +949,15 @@
   {
    "title": "Automation / Workflow Engineer",
    "track": "3",
-   "postings": 103,
+   "postings": 102,
    "companies": 56,
    "early": 1,
    "top_companies": [
     "Stripe",
     "AbbVie",
     "Accenture Federal Services",
-    "NICE",
-    "Grab"
+    "Grab",
+    "Kodiak Robotics"
    ],
    "early_examples": [
     "AbbVie: Associate Automation Engineering"
@@ -1010,8 +1013,8 @@
   {
    "title": "Product Designer",
    "track": "1",
-   "postings": 255,
-   "companies": 108,
+   "postings": 254,
+   "companies": 107,
    "early": 13,
    "top_companies": [
     "Palantir",
@@ -1159,8 +1162,8 @@
   {
    "title": "Experience Designer",
    "track": "1",
-   "postings": 14,
-   "companies": 12,
+   "postings": 13,
+   "companies": 11,
    "early": 0,
    "top_companies": [
     "AppFolio",
@@ -1181,7 +1184,6 @@
     "Hearst: Learning Experience Designer",
     "Northwestern Mutual: Senior User Experience Designer",
     "Observe.AI: AI Agent Experience Designer",
-    "OneTrust: Principal Learning Experience Designer",
     "Peloton: Sr. Learning Experience Designer",
     "Riot Games: Senior User Experience Designer - Unpublished R&D Product",
     "TELUS Digital: Learning Experience Designer"
@@ -1215,7 +1217,7 @@
   {
    "title": "Visual / Brand / Graphic Designer",
    "track": "1",
-   "postings": 52,
+   "postings": 53,
    "companies": 42,
    "early": 0,
    "top_companies": [
@@ -1230,7 +1232,6 @@
     "Accenture Federal Services: Graphic Designer",
     "Accor: Marcom Executive & Graphic Designer",
     "Affirm: Visual Designer II",
-    "Appian: Graphic Designer",
     "Bill.com: Senior Staff Graphic Designer",
     "Bill.com: Staff Graphic Designer",
     "Brex: Senior Brand Designer",
@@ -1247,6 +1248,8 @@
     "Factory: Graphic Designer",
     "Five9: Graphic Designer",
     "Flexport: Senior Brand Designer",
+    "Freshworks: Senior Graphic Designer",
+    "Freshworks: Senior Graphic Designer",
     "Gusto: Staff Brand Designer",
     "Harvey: Staff Product Brand Designer",
     "HeyGen: Brand Designer (Contract)",
@@ -1290,8 +1293,8 @@
   {
    "title": "Content Designer / UX Writer",
    "track": "1",
-   "postings": 16,
-   "companies": 14,
+   "postings": 15,
+   "companies": 13,
    "early": 1,
    "top_companies": [
     "Harvey",
@@ -1304,7 +1307,6 @@
     "Illumio: Content Strategist Intern"
    ],
    "all_matches": [
-    "Accenture Federal Services: Content Designer",
     "Affirm: Content Designer II",
     "Coupang: UX Researcher & Content Strategist (Japan)",
     "Faire: SEO/AEO Content Strategist",
@@ -1323,9 +1325,9 @@
    ],
    "examples": [
     "Staff Content Designer",
-    "Content Designer",
     "Content Strategist",
-    "Content Strategist Intern"
+    "Content Strategist Intern",
+    "Senior Content Strategist"
    ]
   },
   {
@@ -1342,19 +1344,13 @@
   {
    "title": "Design Strategist",
    "track": "1",
-   "postings": 1,
-   "companies": 1,
+   "postings": 0,
+   "companies": 0,
    "early": 0,
-   "top_companies": [
-    "Omada Health"
-   ],
+   "top_companies": [],
    "early_examples": [],
-   "all_matches": [
-    "Omada Health: Senior Product and Design Strategist"
-   ],
-   "examples": [
-    "Senior Product and Design Strategist"
-   ]
+   "all_matches": [],
+   "examples": []
   },
   {
    "title": "UX / User Researcher",
@@ -1491,8 +1487,8 @@
   {
    "title": "Learning Experience Designer",
    "track": "1",
-   "postings": 15,
-   "companies": 12,
+   "postings": 14,
+   "companies": 11,
    "early": 1,
    "top_companies": [
     "Harvey",
@@ -1513,7 +1509,6 @@
     "Hearst: Learning Experience Designer",
     "HelloFresh: Learning Experience (LX) Platform Manager",
     "Intuitive Surgical: Learning Experience Research Intern",
-    "OneTrust: Principal Learning Experience Designer",
     "OpenAI: Software Engineer, Native Learning Experiences",
     "Peloton: Sr. Learning Experience Designer",
     "PointClickCare: (Canada) Learning Designer",
@@ -1684,8 +1679,8 @@
   {
    "title": "Technical Writer / Documentation Engineer",
    "track": "1",
-   "postings": 48,
-   "companies": 23,
+   "postings": 47,
+   "companies": 22,
    "early": 3,
    "top_companies": [
     "Anduril",
@@ -1722,7 +1717,6 @@
     "Epirus: Senior Technical Writer & Curriculum Architect",
     "Epirus: Technical Writer & Curriculum Design Developer",
     "Fastly: Technical Writer",
-    "Fivetran: Staff Technical Writer",
     "GitLab: Staff Technical Writer",
     "Modal: Documentation Engineer",
     "Netgear: Knowledge Base Technical Writer",
@@ -1758,32 +1752,35 @@
   {
    "title": "Digital / Experience / Technology Consultant",
    "track": "1",
-   "postings": 1,
-   "companies": 1,
+   "postings": 2,
+   "companies": 2,
    "early": 0,
    "top_companies": [
-    "Anthropic"
+    "Anthropic",
+    "Bill.com"
    ],
    "early_examples": [],
    "all_matches": [
-    "Anthropic: Security Technology Consultant"
+    "Anthropic: Security Technology Consultant",
+    "Bill.com: People Technology Consultant, Staff"
    ],
    "examples": [
-    "Security Technology Consultant"
+    "Security Technology Consultant",
+    "People Technology Consultant, Staff"
    ]
   },
   {
    "title": "Customer Engineer / Implementation Engineer",
    "track": "3",
-   "postings": 169,
-   "companies": 37,
+   "postings": 168,
+   "companies": 36,
    "early": 1,
    "top_companies": [
     "Cloudflare",
     "Veeva",
     "Adyen",
     "Stripe",
-    "Box"
+    "PointClickCare"
    ],
    "early_examples": [
     "Box: Associate Implementation Consultant"
@@ -1938,9 +1935,9 @@
   {
    "title": "Full-Stack Engineer",
    "track": "3",
-   "postings": 463,
+   "postings": 459,
    "companies": 141,
-   "early": 7,
+   "early": 6,
    "top_companies": [
     "SpaceX",
     "Affirm",
@@ -1952,7 +1949,6 @@
     "AbbVie: Associate Full-Stack Software Engineer II",
     "Affirm: Analyst, Early Career (Full Stack)",
     "C3 AI: Platform Full-Stack Engineer, New Grad 2027",
-    "Formlabs: Software Engineer Intern (Full stack)",
     "Gecko Robotics: Full Stack Software Engineering Intern",
     "Lyft: Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
     "Notion: Software Engineering Intern, Full Stack (Summer 2027)"
@@ -1968,9 +1964,9 @@
   {
    "title": "Product Manager",
    "track": "1",
-   "postings": 1195,
-   "companies": 284,
-   "early": 28,
+   "postings": 1194,
+   "companies": 286,
+   "early": 22,
    "top_companies": [
     "Veeva",
     "Stripe",
@@ -1987,7 +1983,6 @@
     "Cloudflare: Product Manager Intern (2027) - Austin, TX",
     "Cloudflare: Product Manager Intern (2027) - Lisbon, PT",
     "Cloudflare: Product Manager Intern (2027) - London, UK",
-    "Coinbase: Associate Product Manager Intern",
     "Databricks: Product Manager, New Grad (2027) - Amsterdam",
     "Databricks: Product Manager, New Grad (2027) - Belgrade",
     "Databricks: Product Manager, New Grad (2027) - Berlin",
@@ -1998,7 +1993,6 @@
     "Pinterest: Product Manager Intern 2027 (USA)",
     "Robinhood: Associate Product Manager",
     "Saronic: Associate Product Manager",
-    "Sezzle: Product Manager Intern, ShopX(Rewards)",
     "Stripe: Product Manager: New Grad Accelerator",
     "Veeva: Associate Product Manager - Vault CRM Suite"
    ],
@@ -2006,15 +2000,15 @@
    "examples": [
     "Senior Product Manager",
     "Product Manager",
-    "Principal Product Manager",
-    "Staff Product Manager"
+    "Staff Product Manager",
+    "Principal Product Manager"
    ]
   },
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1062,
-   "companies": 208,
+   "postings": 1057,
+   "companies": 206,
    "early": 11,
    "top_companies": [
     "Anduril",
@@ -2046,8 +2040,8 @@
   {
    "title": "Design Manager / Design Lead",
    "track": "1",
-   "postings": 60,
-   "companies": 38,
+   "postings": 58,
+   "companies": 37,
    "early": 0,
    "top_companies": [
     "AbbVie",
@@ -2088,8 +2082,6 @@
     "Delivery Hero: Senior Product Design Manager",
     "Descript: Brand Design Lead",
     "DoorDash: Design Lead",
-    "Elastic: Senior Product Design Manager",
-    "Elastic: Senior Product Design Manager",
     "Fivetran: Senior Product Design Manager",
     "Fivetran: Senior Product Design Manager",
     "Flatiron Health: Lead Product Design Manager, Clinical Workflows",
@@ -2120,24 +2112,24 @@
     "Zoox: Design Manager"
    ],
    "examples": [
-    "Senior Product Design Manager",
     "Senior Manager, Design Intelligence and AI Catalyst",
     "Head of Design, Product Design",
+    "Senior Product Design Manager",
     "Design Lead"
    ]
   },
   {
    "title": "Creative Director / Art Director",
    "track": "1",
-   "postings": 60,
+   "postings": 61,
    "companies": 30,
    "early": 0,
    "top_companies": [
     "Ogilvy",
     "AKQA",
+    "WPP",
     "Hasbro",
-    "Robinhood",
-    "WPP"
+    "Robinhood"
    ],
    "early_examples": [],
    "all_matches": [
@@ -2161,7 +2153,7 @@
     "Hasbro: Marketing Creative Director",
     "Hasbro: Senior Creative Director, Brand Experience, Toys & Games",
     "Hearst: Creative Director, Cosmopolitan & Seventeen",
-    "Kabam: Senior Creative Director",
+    "Lattice: Creative Director",
     "Mercury: Art Director - Stories",
     "Mercury: Group Creative Director - Brand Narrative",
     "Ogilvy: Art Director",
@@ -2198,6 +2190,7 @@
     "WPP: Creative Director",
     "WPP: Social Creative Director",
     "WPP: VML & Ogilvy | Creative Director (Open X), Japan",
+    "WPP: VML & Ogilvy | Creative Director, Japan",
     "WPP: VML & Ogilvy | Creative Director, Japan",
     "Waabi: Creative Director",
     "Whoop: Art Director, Brand Creative"
@@ -2242,44 +2235,47 @@
   {
    "title": "Evangelist (AI, developer, product)",
    "track": "2",
-   "postings": 9,
+   "postings": 12,
    "companies": 8,
    "early": 0,
    "top_companies": [
+    "Asana",
     "Kong",
     "Snowflake",
     "Appen",
-    "Appian",
-    "Asana"
+    "Appian"
    ],
    "early_examples": [],
    "all_matches": [
     "Appen: Researcher Evangelist (San Francisco)",
     "Appian: Chief Field Evangelist",
     "Asana: Evangelist",
+    "Asana: Evangelist",
+    "Asana: Evangelist",
+    "Asana: Evangelist",
+    "Asana: Evangelist",
     "Five9: Sr AI Evangelist - Sales",
-    "Kong: AI Evangelist - APJ",
     "Kong: AI Evangelist - EMEA",
     "NICE: Product Marketing Manager, AI Evangelism",
     "Snowflake: Senior Product Marketing Manager and Evangelist, ASEAN",
     "Twilio: Developer Evangelist"
    ],
    "examples": [
-    "AI Evangelist - APJ",
+    "Evangelist",
     "AI Evangelist - EMEA",
     "Senior Product Marketing Manager and Evangelist, ASEAN",
     "Researcher Evangelist (San Francisco)"
    ]
   }
  ],
- "matched": 5923,
+ "matched": 5919,
  "first_run": false,
- "previous_snapshot": "2026-12-22",
- "new": 109,
- "closed": 120,
+ "previous_snapshot": "2026-12-23",
+ "new": 72,
+ "closed": 83,
  "track_new": {
-  "1": 47,
-  "2": 0,
-  "3": 62
+  "1": 30,
+  "2": 4,
+  "3": 38
  }
 }

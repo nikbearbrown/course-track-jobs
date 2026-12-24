@@ -1,145 +1,109 @@
-# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-23
+# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-24
 
 ## Executive summary
 
-**What this is.** The day's search of 82,702 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
+**What this is.** The day's search of 82,687 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
 
 **Why read it.** To see what is open now for each track, what appeared since the last run, and which postings are open to people at the start of a career.
 
 **What it found.**
 
-- **Track 1 – Creative:** 2,895 open postings, 70 with an early-career word in the title; 47 new since 2026-12-22.
-- **Track 2 – Creative Engineer:** 70 open postings, 1 with an early-career word in the title; 0 new since 2026-12-22.
-- **Track 3 – Engineer:** 2,997 open postings, 64 with an early-career word in the title; 62 new since 2026-12-22.
-- **Closed since 2026-12-22:** 120 postings that matched last time are no longer open.
+- **Track 1 – Creative:** 2,885 open postings, 64 with an early-career word in the title; 30 new since 2026-12-23.
+- **Track 2 – Creative Engineer:** 73 open postings, 1 with an early-career word in the title; 4 new since 2026-12-23.
+- **Track 3 – Engineer:** 2,999 open postings, 64 with an early-career word in the title; 38 new since 2026-12-23.
+- **Closed since 2026-12-23:** 83 postings that matched last time are no longer open.
 - **The track of each title is a proposal made by an AI.** The course designers have not confirmed it.
 
-## New since 2026-12-22
+## New since 2026-12-23
 
-### Track 1 – Creative (47 new)
-
-| Company | Job title | Location | Early-career | In the US | Link |
-|---|---|---|---|---|---|
-| AbbVie | Senior IT Project Manager | North Chicago, IL, United States |  | yes | [posting](https://jobs.smartrecruiters.com/abbvie/3743990017585836) |
-| AbbVie | Transformation Project Manager - API | North Chicago, IL, United States |  | yes | [posting](https://jobs.smartrecruiters.com/abbvie/3743990017591546) |
-| Anaplan | Transformation & Process Program Manager | San Ramon, United States |  | yes | [posting](https://job-boards.greenhouse.io/anaplan/jobs/8994498002) |
-| Anaplan | Transformation & Process Program Manager | Minneapolis, United States |  | yes | [posting](https://job-boards.greenhouse.io/anaplan/jobs/8997307002) |
-| Anduril | Senior Product Designer | Costa Mesa, California, United States |  | yes | [posting](https://boards.greenhouse.io/andurilindustries/jobs/5329163007?gh_jid=5329163007) |
-| Brex | Privacy Program Manager | New York, New York, United States |  | yes | [posting](https://www.brex.com/careers/8997326002?gh_jid=8997326002) |
-| Brex | Privacy Program Manager | San Francisco, California, United States |  | yes | [posting](https://www.brex.com/careers/8997957002?gh_jid=8997957002) |
-| Brex | Privacy Program Manager | Seattle, Washington, United States |  | yes | [posting](https://www.brex.com/careers/8997961002?gh_jid=8997961002) |
-| ClickHouse | Staff Product Manager, Compliance | United States; Denver; Chicago; Seattle; Austin; Phoenix; Washington D |  | yes | [posting](https://jobs.ashbyhq.com/clickhouse/ee15d669-2eda-4484-a87b-b5ab172fd283) |
-| CoreWeave | Staff Product Manager - Data Center Hardware Platforms | Sunnyvale, CA |  | yes | [posting](https://coreweave.com/careers/job?4730293006&board=coreweave&gh_jid=4730293006) |
-| Coupang | UX Researcher & Content Strategist (Japan) | Tokyo, Japan |  |  | [posting](https://www.coupang.jobs/en/jobs/?gh_jid=8508587) |
-| Crusoe | Senior Staff Technical Program Manager, Cloud Platform Security | San Francisco, CA - US; Sunnyvale, CA - US; Bellevue, WA - US |  | yes | [posting](https://jobs.ashbyhq.com/Crusoe/9a39aad9-4ed0-446b-b74d-b331afdffcbc) |
-| Delivery Hero | SR Project manager Groceries Partnerships | Madrid, , Spain |  |  | [posting](https://jobs.smartrecruiters.com/deliveryhero/744000168483840) |
-| Delivery Hero | Technical Product Manager - (Logistics, Customer Choice) | Berlin, , Germany |  |  | [posting](https://jobs.smartrecruiters.com/deliveryhero/744000168529781) |
-| Drata | Senior Product Manager | Hybrid - San Francisco |  | yes | [posting](https://jobs.ashbyhq.com/drata/2924d169-ecc5-4e83-80e4-06eb6123187a) |
-| Esri | Design Project Manager | Redlands, CA |  | yes | [posting](https://www.esri.com/careers/5317746007?gh_jid=5317746007) |
-| Flexport | Senior Product Manager | Shanghai, China; Shenzhen, China |  |  | [posting](https://job-boards.greenhouse.io/flexport/jobs/8413596) |
-| GitLab | Staff Product Designer, AI Automations and Events | Remote, Israel; Remote, Poland; Remote, United Kingdom |  |  | [posting](https://job-boards.greenhouse.io/gitlab/jobs/8995512002) |
-| GitLab | Staff Product Designer, AI Models | Remote, Israel; Remote, Poland; Remote, United Kingdom |  |  | [posting](https://job-boards.greenhouse.io/gitlab/jobs/8995507002) |
-| Grab | Lead Product Manager, Physical AI | Singapore, , Singapore |  |  | [posting](https://jobs.smartrecruiters.com/grab/744000168461139) |
-| HelloFresh | Project Manager - Procurement OpEx (All Genders) | Berlin, Berlin, Germany |  |  | [posting](https://careers.hellofresh.com/global/en/job/8438561?gh_jid=8438561) |
-| HelloFresh | Project Manager - Procurement OpEx (All Genders) | Paris, Paris, France |  |  | [posting](https://careers.hellofresh.com/global/en/job/8509184?gh_jid=8509184) |
-| HeyGen | Brand Designer (Contract) | San Francisco / Los Angeles |  | yes | [posting](https://job-boards.greenhouse.io/heygen/jobs/5335151007) |
-| Instacart | Senior Product Manager - Agentic Commerce | United States - Remote |  | yes | [posting](https://instacart.careers/job/?gh_jid=8509099) |
-| Instacart | Senior Product Manager - Agentic Commerce | Canada - Remote (ON, AB, BC, or NS Only) |  |  | [posting](https://instacart.careers/job/?gh_jid=8509125) |
-| Lyft | Senior Product Manager - Invoicing and Partner Payouts (m/f/d) | Hamburg, Germany |  |  | [posting](https://app.careerpuck.com/job-board/lyft/job/8996593002?gh_jid=8996593002) |
-| Lyft | Senior Product Manager - Invoicing and Partner Payouts (m/f/d) | Barcelona, Spain |  |  | [posting](https://app.careerpuck.com/job-board/lyft/job/8996620002?gh_jid=8996620002) |
-| Lyft | Senior Product Manager - Invoicing and Partner Payouts (m/f/d) | Berlin, Germany |  |  | [posting](https://app.careerpuck.com/job-board/lyft/job/8996621002?gh_jid=8996621002) |
-| Lyra Health | Design Operations Manager | United States |  | yes | [posting](https://jobs.lever.co/lyrahealth/95a7ff72-0e51-41cb-8601-9b017622c046) |
-| Lyra Health | Sr. Product Designer | United States |  | yes | [posting](https://jobs.lever.co/lyrahealth/dae0e5cc-34fe-4127-ba76-003f460044f9) |
-| MatX | Technical Product Manager | Mountain View |  | yes | [posting](https://jobs.ashbyhq.com/matx/297cbe93-83e1-47f6-8f5b-f14d118bf07b) |
-| MatX | Technical Product Manager | Remote |  |  | [posting](https://jobs.ashbyhq.com/matx/59fe4991-f584-4f16-8933-bc904b32c362) |
-| Navan | Senior Product Manager | Tel-Aviv, Israel |  |  | [posting](https://navan.com/careers/openings?gh_jid=8468674) |
-| Okta | Staff Technical Program Manager | San Francisco, CA, United States |  | yes | [posting](https://www.okta.com/company/careers/job-listing/?gh_jid=8508640) |
-| OpenAI | Research Program Manager & Partnerships, RL Capabilities | San Francisco |  | yes | [posting](https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3) |
-| PandaDoc | Principal Product Manager, Document Domain | Remote (Europe); Lisbon, Portugal; Remote (Spain); Remote (Germany); K |  |  | [posting](https://jobs.ashbyhq.com/pandadoc/02992d45-1394-4ec9-a9a1-befa621ebccc) |
-| PandaDoc | Principal Product Manager, Document Domain | Warsaw, Poland |  |  | [posting](https://jobs.ashbyhq.com/pandadoc/a6e6c3f9-2726-48f2-9bc4-d7e51e8fb207) |
-| Pinterest | Sr. Staff Technical Program Manager, Monetization | San Francisco, CA, US; Remote, US |  | yes | [posting](https://www.pinterestcareers.com/jobs/?gh_jid=8499452) |
-| Plaid | Brand Design Program Manager | San Francisco HQ |  | yes | [posting](https://jobs.ashbyhq.com/plaid/0acad5ee-5caf-443a-abd3-3529b1e4692a) |
-| Snorkel AI | Staff Product Manager, Platform | San Francisco, CA (Hybrid) |  | yes | [posting](https://job-boards.greenhouse.io/snorkelai/jobs/6303168004?gh_jid=6303168004) |
-| Snorkel AI | Technical Program Manager (TPM), Open Benchmarks | San Francisco, CA (Hybrid) |  | yes | [posting](https://job-boards.greenhouse.io/snorkelai/jobs/6304233004?gh_jid=6304233004) |
-| Snowflake | Principal Program Manager - Migrations | CA-Ontario-Toronto; CA-British Columbia-Remote |  |  | [posting](https://jobs.ashbyhq.com/snowflake/9c7ebc37-2613-428a-91ed-2111174414b5) |
-| Veeva | Outbound Product Manager - Vault Safety | Spain - Barcelona |  |  | [posting](https://jobs.lever.co/veeva/76c2204a-f1f6-4ce1-96ca-6467f038151f) |
-| Veeva | Outbound Product Manager - Vault Safety | France - Paris |  |  | [posting](https://jobs.lever.co/veeva/94050c2a-595d-4860-b96b-e41ec4beacc3) |
-| Veeva | Outbound Product Manager - Vault Safety | United Kingdom - London |  |  | [posting](https://jobs.lever.co/veeva/bdebe555-8648-4a31-8700-2416af81a9f0) |
-| Waabi | Staff Technical Program Manager, Embedded Systems | Pittsburgh, PA; Remote US & Canada |  | yes | [posting](https://jobs.lever.co/waabi/524ef6fc-0869-4c0a-8d8f-b234ff3cd8fe) |
-| Waabi | Staff Technical Program Manager, Mechanical and Vehicle Builds | Pittsburgh, PA |  | yes | [posting](https://jobs.lever.co/waabi/f1e547a7-ff01-4f3c-a4b1-08fea24d53f1) |
-
-### Track 2 – Creative Engineer (0 new)
-
-None.
-
-### Track 3 – Engineer (62 new)
+### Track 1 – Creative (30 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| AbbVie | Associate Automation Engineering | Barceloneta, Barceloneta, Puerto Rico | yes |  | [posting](https://jobs.smartrecruiters.com/abbvie/3743990017592446) |
-| DoorDash | GTM Engineer, B2B Marketing Technology (Associate Manager, Growth Marketing) | Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Ange | yes | yes | [posting](https://job-boards.greenhouse.io/doordashusa/jobs/8510190) |
-| Anduril | Senior Forward Deployed Engineer, Production Technology | Raleigh, North Carolina, United States |  | yes | [posting](https://boards.greenhouse.io/andurilindustries/jobs/5334800007?gh_jid=5334800007) |
-| Anthropic | Commercial Counsel, Forward Deployed Engineering (FDE) | New York City, NY; San Francisco, CA; Seattle, WA |  | yes | [posting](https://job-boards.greenhouse.io/anthropic/jobs/5517985008) |
-| Box | Fullstack Software Engineer III, AMS | Amsterdam, Netherlands |  |  | [posting](https://job-boards.greenhouse.io/boxinc/jobs/8508847) |
-| ClickHouse | Senior Manager, Solution Architecture - SEMEA and Israel | France |  |  | [posting](https://jobs.ashbyhq.com/clickhouse/b3e1ff90-2e09-4dce-a426-d60c72f564c4) |
-| ClickHouse | Solutions Architect - Israel | Israel |  |  | [posting](https://jobs.ashbyhq.com/clickhouse/15790e5e-d4b3-4d7f-942e-0ddf64b94e2c) |
-| ClickHouse | Solutions Architect - Spain | Spain |  |  | [posting](https://jobs.ashbyhq.com/clickhouse/3a812755-7b40-4d59-a5ce-7e8488708296) |
-| Cloudflare | Principal Forward Deployed Engineer | Distributed; Hybrid |  |  | [posting](https://boards.greenhouse.io/cloudflare/jobs/8476821?gh_jid=8476821) |
-| Cloudflare | Senior Customer Engineer, Enterprise - Atlanta | Hybrid |  |  | [posting](https://boards.greenhouse.io/cloudflare/jobs/8506859?gh_jid=8506859) |
-| Cloudflare | Senior Customer Engineer, Enterprise - South Florida | Hybrid |  |  | [posting](https://boards.greenhouse.io/cloudflare/jobs/8506881?gh_jid=8506881) |
-| Cloudflare | Senior Customer Engineer, Named - Northeast | Distributed |  |  | [posting](https://boards.greenhouse.io/cloudflare/jobs/8510090?gh_jid=8510090) |
-| commercetools | Solutions Engineer, Security Specialist | North Carolina, United States |  | yes | [posting](https://job-boards.greenhouse.io/commercetools/jobs/8238465003) |
-| Databricks | Solutions Architect (Pre-sales) - Utilities/ Energy | Tokyo, Japan |  |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8998188002) |
-| Databricks | Solutions Architect (Pre-sales) – Manufacturing & Automotive | Tokyo, Japan |  |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8998190002) |
-| Databricks | Sr. Solutions Architect - Strat Media | Northeast - United States |  | yes | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8994323002) |
-| Databricks | Sr. Specialist Solutions Architect - AI Natives | Remote - California; San Francisco, California; West Coast - United St |  | yes | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8927380002) |
-| Drata | Staff AI Engineer | Hybrid - San Francisco |  | yes | [posting](https://jobs.ashbyhq.com/drata/70d07b91-9861-48bf-a0f1-2d775c297ffd) |
-| Esri | GIS Solution Engineer - Local Government (Northeast) | Philadelphia, PA |  | yes | [posting](https://www.esri.com/careers/5319160007?gh_jid=5319160007) |
-| Esri | Solution Engineer Team Lead - State and Local Government (California) | Redlands, CA |  | yes | [posting](https://www.esri.com/careers/5319254007?gh_jid=5319254007) |
-| Esri | Solution Engineer Team Lead - State and Local Government (Minneapolis) | Minneapolis, MN |  | yes | [posting](https://www.esri.com/careers/5319223007?gh_jid=5319223007) |
-| Esri | Solution Engineer Team Lead - State and Local Government (Northeast) | Philadelphia, PA |  | yes | [posting](https://www.esri.com/careers/5319271007?gh_jid=5319271007) |
-| Esri | Sr. GIS Solution Engineer - AEC | San Antonio, TX |  | yes | [posting](https://www.esri.com/careers/5322201007?gh_jid=5322201007) |
-| Esri | Sr. GIS Solution Engineer - Defense | Vienna, Virginia, United States |  | yes | [posting](https://www.esri.com/careers/5323369007?gh_jid=5323369007) |
-| Esri | Sr. GIS Solution Engineer - Logistics | Vienna, Virginia, United States |  | yes | [posting](https://www.esri.com/careers/5318785007?gh_jid=5318785007) |
-| Esri | Sr. GIS Solution Engineer- Health & Sciences | Vienna, Virginia, United States |  | yes | [posting](https://www.esri.com/careers/5318707007?gh_jid=5318707007) |
-| Everbridge | Senior Full Stack Developer | Bengaluru |  |  | [posting](https://jobs.lever.co/everbridge/e410e98c-b05c-4d80-b0c5-5dfb39d04b29) |
-| Everbridge | Senior Python, Cloud Infrastructure & AI Engineer | India |  |  | [posting](https://jobs.lever.co/everbridge/56bc0ff6-2010-478a-9cab-18e1181e1ecb) |
-| Fivetran | Marketing Engineer, Paid Media | Denver, Colorado, United States, AMER |  | yes | [posting](https://www.fivetran.com/careers/job?gh_jid=8241806003) |
-| Fivetran | Marketing Engineer, Paid Media | USA - Austin |  | yes | [posting](https://www.fivetran.com/careers/job?gh_jid=8241809003) |
-| Fivetran | Marketing Engineer, Paid Media | USA - Philadelphia (dbt) |  | yes | [posting](https://www.fivetran.com/careers/job?gh_jid=8241811003) |
-| Fivetran | Marketing Engineer, Paid Media | Oakland, California, United States |  | yes | [posting](https://www.fivetran.com/careers/job?gh_jid=8241814003) |
-| Fivetran | Marketing Engineer, Paid Media | USA - New York (dbt) |  | yes | [posting](https://www.fivetran.com/careers/job?gh_jid=8241816003) |
-| GitLab | Senior Automation Engineer, IT | Remote, United States |  | yes | [posting](https://job-boards.greenhouse.io/gitlab/jobs/8974523002) |
-| Granola | GTM Engineer (London) | London |  |  | [posting](https://jobs.ashbyhq.com/granola/a501b2c0-4cb8-4047-b7c8-e0906482451a) |
-| Gusto | AI Quality and Evals Analyst | Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San |  | yes | [posting](https://job-boards.greenhouse.io/gusto/jobs/8244953) |
-| Handshake | Senior Engineering Manager, Forward Deployed Engineering | San Francisco, CA |  | yes | [posting](https://jobs.ashbyhq.com/handshake/d78f0b3b-3e8b-4543-9259-0be72ef2f7b1) |
-| Keeper Security | Technical Implementation Specialist | Remote, US |  | yes | [posting](https://job-boards.greenhouse.io/keepersecurity/jobs/4566217009) |
-| Lattice | Senior Marketing Engineer | Remote - U.S. |  | yes | [posting](https://lattice.com/job?gh_jid=8984081002) |
-| MongoDB | Senior Solutions Architect (Modernization Specialist) | Singapore |  |  | [posting](https://www.mongodb.com/careers/job/?gh_jid=8500971) |
-| New Relic | Solutions Architect | Charlotte, North Carolina, USA |  | yes | [posting](https://job-boards.greenhouse.io/newrelic/jobs/5517686008) |
-| NICE | Senior Automation Engineer | India - Pune |  |  | [posting](https://boards.eu.greenhouse.io/nice/jobs/5086964101?gh_jid=5086964101) |
-| Nubank | Staff Software Engineer, AI Agents | Buenos Aires |  |  | [posting](https://jobs.ashbyhq.com/nubank/60a049d9-0a6d-4bc8-9398-5fd5670ae2a9) |
-| Snowflake | Commercial Solution Engineer - Expansion | GB-London |  |  | [posting](https://jobs.ashbyhq.com/snowflake/37486eb0-a34a-4778-a8b4-5290c1c29675) |
-| Snowflake | Principal Solution Engineer | CN-China-Remote; CN-Beijing-MSO; CN-Shanghai-WW |  |  | [posting](https://jobs.ashbyhq.com/snowflake/4ffb5b40-44ea-4a69-80c9-bf015d61c8b9) |
-| Snowflake | Senior Solution Engineer | US-CO-Remote; US-AZ-Remote; US-UT-Remote |  | yes | [posting](https://jobs.ashbyhq.com/snowflake/a8d42eba-34cf-4188-a5fb-0d73ea1df2cf) |
-| Snowflake | Senior Solution Engineer | CA-Quebec-Remote |  |  | [posting](https://jobs.ashbyhq.com/snowflake/ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce) |
-| Snowflake | Solution Engineer | US-NY-New York; US-GA-Remote; Miami, FL; US-IL-Chicago-MSO; US-TX-Remo |  | yes | [posting](https://jobs.ashbyhq.com/snowflake/985889d2-d7a7-4ca4-9e4c-946d08e14655) |
-| Stripe | Forward-Deployed AI Accelerator (FDA) | Seattle, San Francisco, Remote |  | yes | [posting](https://stripe.com/jobs/search?gh_jid=8506653) |
-| Stripe | Solutions Architect  (China Market) | Singapore |  |  | [posting](https://stripe.com/jobs/search?gh_jid=8486944) |
-| Stripe | Solutions Architect (Southeast Asia) | Singapore |  |  | [posting](https://stripe.com/jobs/search?gh_jid=8505825) |
-| Vultr | Forward Deployed Engineer | Remote - United States |  | yes | [posting](https://jobs.ashbyhq.com/Vultr/69e91180-0af9-42ad-91a1-cbb401a30180) |
-| Vultr | Manager, Forward Deployed Engineering Operations | Remote - United States |  | yes | [posting](https://jobs.ashbyhq.com/Vultr/188704b3-be5c-49d1-a027-8296e9f67295) |
-| Vultr | Senior Forward Deployed Engineer | Remote - United States |  | yes | [posting](https://jobs.ashbyhq.com/Vultr/d454ece7-610c-4026-b9d8-b08df6ace57a) |
-| WorldQuant | Full-stack Engineer (Front-end focus) | Hanoi OR Ho Chi Minh City |  |  | [posting](https://job-boards.greenhouse.io/worldquant/jobs/4388442006) |
-| Wrike | Solutions Architect | US - Remote |  | yes | [posting](https://job-boards.greenhouse.io/wrike/jobs/4499124005) |
-| Wrike | Solutions Architect | Ireland - Remote |  |  | [posting](https://job-boards.greenhouse.io/wrike/jobs/4766476005) |
-| Wrike | Solutions Architect | Nicosia |  |  | [posting](https://job-boards.greenhouse.io/wrike/jobs/4766477005) |
-| Wrike | Solutions Architect | Prague |  |  | [posting](https://job-boards.greenhouse.io/wrike/jobs/4766478005) |
-| Yugabyte | Applied AI Engineer | Sunnyvale, CA |  | yes | [posting](https://job-boards.greenhouse.io/yugabyte/jobs/4738153006) |
+| 1Password | Senior Product Manager | Remote (United States / Canada) |  | yes | [posting](https://jobs.ashbyhq.com/1password/bc596750-1822-40d6-98d1-8c4ed926027c) |
+| AbbVie | Supply Chain Program Manager | Sligo, SO, Ireland |  |  | [posting](https://jobs.smartrecruiters.com/abbvie/3743990017602246) |
+| Algolia | Senior Product Manager, Core Platform | London, England |  |  | [posting](https://job-boards.greenhouse.io/algolia/jobs/6277527004) |
+| Algolia | Senior Product Manager, Core Platform | Paris, France |  |  | [posting](https://job-boards.greenhouse.io/algolia/jobs/6306068004) |
+| Bill.com | People Technology Consultant, Staff | United States |  | yes | [posting](https://www.bill.com/job?6301448004&gh_jid=6301448004) |
+| Commvault | Principal Product Manager, Recovery Orchestration | Bangalore, India; Hyderbad, India; Pune, India |  |  | [posting](https://job-boards.greenhouse.io/commvault/jobs/5456259008) |
+| Coupang | [Coupang Ads] Program Manager, Ads Incentive (세일즈 인센티브 설계) | Seoul, South Korea |  |  | [posting](https://www.coupang.jobs/en/jobs/?gh_jid=8510942) |
+| Coupang | [Coupang Ads] Program Manager, Ads Trust & Product Support (광고 리스크 관리) | Seoul, South Korea |  |  | [posting](https://www.coupang.jobs/en/jobs/?gh_jid=8510944) |
+| Endava | Product Manager | Colorado, , United States |  | yes | [posting](https://jobs.smartrecruiters.com/endava/744000168755319) |
+| Experian | Product Manager | Nottingham, , United Kingdom |  |  | [posting](https://jobs.smartrecruiters.com/experian/744000168790270) |
+| Faire | Sr. Program Manager | San Francisco, CA |  | yes | [posting](https://boards.greenhouse.io/faire/jobs/8999197002?gh_jid=8999197002) |
+| Freshworks | Senior Graphic Designer | Boston, MA, United States |  | yes | [posting](https://jobs.smartrecruiters.com/freshworks/744000168800351) |
+| Freshworks | Senior Graphic Designer | San Mateo, CA, United States |  | yes | [posting](https://jobs.smartrecruiters.com/freshworks/744000168800479) |
+| Harvey | Senior Group Product Manager | San Francisco |  | yes | [posting](https://jobs.ashbyhq.com/harvey/98fe98e0-3a60-4ae7-85b6-bb0f97f726ec) |
+| Lattice | Creative Director | Remote |  |  | [posting](https://lattice.com/job?gh_jid=8989537002) |
+| Motional | Principal Product Manager, Operations Tooling (On-Mission) | Las Vegas, Nevada, United States |  | yes | [posting](https://motional.com/open-positions/?gh_jid=8241996003#/8241996003) |
+| Motional | Principal Product Manager, Operations Tooling (On-Mission) | Pittsburgh, Pennsylvania, United States |  | yes | [posting](https://motional.com/open-positions/?gh_jid=8242596003#/8242596003) |
+| Nebius | Corporate Operational Project Manager | Amsterdam, Netherlands |  |  | [posting](https://careers.nebius.com/?gh_jid=5008824101) |
+| Nuro | Staff Product Manager, Autonomous Vehicle Routing | Mountain View, California (HQ) |  | yes | [posting](https://nuro.ai/careersitem?gh_jid=8510389) |
+| OneTrust | Sales Program Manager | Atlanta, Georgia |  | yes | [posting](https://job-boards.greenhouse.io/onetrust/jobs/8472785) |
+| Relay Therapeutics | Clinical Project Manager | Cambridge, MA |  | yes | [posting](https://job-boards.greenhouse.io/relaytherapeutics/jobs/6099031004) |
+| Saronic | Product Manager, Enterprise Applications | Austin, TX |  | yes | [posting](https://jobs.ashbyhq.com/saronic/fffb7a37-568d-4396-a800-cd5367603f45) |
+| Saronic | Product Manager, Quote to Cash | Austin, TX |  | yes | [posting](https://jobs.ashbyhq.com/saronic/0e4fa489-b4a1-4a02-b237-084f3572f901) |
+| Smartsheet | Senior Product Manager I – Finance & Procurement Systems (Remote Eligible) | -REMOTE, USA- |  | yes | [posting](https://job-boards.greenhouse.io/smartsheet/jobs/8512098) |
+| Stanford Medicine Children's Health | Cleft and Craniofacial Program Manager | PALO ALTO, CA, United States |  | yes | [posting](https://jobs.smartrecruiters.com/stanfordmedicinechildrenshealth/3743990017613556) |
+| Stripe | Marketing Operations, Events Program Manager | San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US |  | yes | [posting](https://stripe.com/jobs/search?gh_jid=8501492) |
+| Veeva | Technical Product Manager (AI) - PromoMats - Commercial Content | Massachusetts - Boston |  | yes | [posting](https://jobs.lever.co/veeva/82faab57-2750-4c8a-be39-50bc58a6b51b) |
+| Veeva | Technical Product Manager (AI) - PromoMats - Commercial Content | Canada - Toronto |  |  | [posting](https://jobs.lever.co/veeva/c43cad70-834c-4f2b-aa0a-a3949c682df2) |
+| Veeva | Technical Product Manager (AI) - PromoMats - Commercial Content | Massachusetts - Boston |  | yes | [posting](https://jobs.lever.co/veeva/f86015bc-18f6-4081-8245-96b16c3f7e83) |
+| WPP | VML & Ogilvy / Creative Director, Japan | Tokyo, Japan |  |  | [posting](https://job-boards.greenhouse.io/wpp/jobs/8984774002) |
 
-2 more are in `jobs.csv` (the rows marked new).
+### Track 2 – Creative Engineer (4 new)
 
-## Every open posting in Track 2 – Creative Engineer (70)
+| Company | Job title | Location | Early-career | In the US | Link |
+|---|---|---|---|---|---|
+| Asana | Evangelist | Germany - Remote |  |  | [posting](https://www.asana.com/jobs/apply/8512417?gh_jid=8512417) |
+| Asana | Evangelist | Dublin |  |  | [posting](https://www.asana.com/jobs/apply/8512551?gh_jid=8512551) |
+| Asana | Evangelist | Paris |  |  | [posting](https://www.asana.com/jobs/apply/8512552?gh_jid=8512552) |
+| Asana | Evangelist | Warsaw |  |  | [posting](https://www.asana.com/jobs/apply/8512553?gh_jid=8512553) |
+
+### Track 3 – Engineer (38 new)
+
+| Company | Job title | Location | Early-career | In the US | Link |
+|---|---|---|---|---|---|
+| Databricks | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | New York City, New York; San Francisco, California | yes | yes | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
+| Algolia | Solutions Architect | Remote - France |  |  | [posting](https://job-boards.greenhouse.io/algolia/jobs/6279733004) |
+| Amplitude | Senior Solutions Engineer - DACH | Remote-Germany |  |  | [posting](https://jobs.ashbyhq.com/amplitude/d091ec08-5882-4819-9232-358965ba7f7c) |
+| Amplitude | Senior Solutions Engineer - Emerging Markets | Remote-Dubai |  |  | [posting](https://jobs.ashbyhq.com/amplitude/ce0bab5a-3b03-49b4-b290-55a1d38fa910) |
+| Amplitude | Solutions Engineer - Velocity Accounts | London |  |  | [posting](https://jobs.ashbyhq.com/amplitude/d1521d56-d101-4738-b74a-cec551ecf309) |
+| Anduril | Forward Deployed Engineer | Waltham, Massachusetts, United States |  | yes | [posting](https://boards.greenhouse.io/andurilindustries/jobs/5336183007?gh_jid=5336183007) |
+| Baseten | Frontend Engineer | San Francisco; New York |  | yes | [posting](https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5) |
+| BeyondTrust | Partner Solutions Engineer | Remote South Africa |  |  | [posting](https://job-boards.greenhouse.io/beyondtrust/jobs/8509595) |
+| BeyondTrust | Solutions Engineer | Remote Madrid; Remote Barcelona |  |  | [posting](https://job-boards.greenhouse.io/beyondtrust/jobs/8509516) |
+| BeyondTrust | Sr Solutions Engineer | Remote Dubai |  |  | [posting](https://job-boards.greenhouse.io/beyondtrust/jobs/8509666) |
+| Cloudflare | Senior Customer Engineer, Enterprise - South Carolina | Hybrid |  |  | [posting](https://boards.greenhouse.io/cloudflare/jobs/8508389?gh_jid=8508389) |
+| Databricks | Manager, Delivery Solutions Architects | Tokyo, Japan |  |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8982361002) |
+| Databricks | Solutions Architect | India |  |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8874900002) |
+| Databricks | Solutions Architect Greenfield Enterprise France | Paris, France |  |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8966773002) |
+| Databricks | Sr. Solutions Architect | Mumbai, India |  |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8438773002) |
+| Elastic | Senior Solution Architect | United Kingdom |  |  | [posting](https://jobs.elastic.co/jobs?gh_jid=8509511&gh_jid=8509511) |
+| Elastic | Senior Solutions Architect - Mexico City (Technical Presales) | Mexico |  |  | [posting](https://jobs.elastic.co/jobs?gh_jid=8495283&gh_jid=8495283) |
+| Experian | Gen AI Software Engineer Senior | Heredia, Heredia, Costa Rica |  |  | [posting](https://jobs.smartrecruiters.com/experian/744000168812241) |
+| Intuitive Surgical | AI Solution Engineer/Architect | Sunnyvale, CA, United States |  | yes | [posting](https://jobs.smartrecruiters.com/intuitive/744000168722009) |
+| Notion | GTM Engineer, Marketing Systems | San Francisco, California; New York, New York |  | yes | [posting](https://jobs.ashbyhq.com/notion/c95e9307-edfd-4c4d-8020-1b6eef7c1e26) |
+| Okta | Senior Solutions Engineer, Okta | San Francisco, CA, United States; US Remote West Coast |  | yes | [posting](https://www.okta.com/company/careers/job-listing/?gh_jid=8511390) |
+| OneTrust | Senior Solution Engineer - France (Paris) | Paris, France |  |  | [posting](https://job-boards.greenhouse.io/onetrust/jobs/8506914) |
+| OneTrust | Solutions Engineering Director APAC | Melbourne, Australia |  |  | [posting](https://job-boards.greenhouse.io/onetrust/jobs/8506918) |
+| PointClickCare | (Canada) Software Implementation Consultant II - Financial | Mississauga |  |  | [posting](https://jobs.lever.co/pointclickcare/f1d4ca63-b465-499c-9a9c-a2ac603977df) |
+| PointClickCare | (US) Software Implementation Consultant II - Financial | Remote, USA |  | yes | [posting](https://jobs.lever.co/pointclickcare/59f922cd-ec14-4c5d-8960-7013d5f1d298) |
+| Prolific | Enterprise Solutions Engineer | San Francisco, USA |  | yes | [posting](https://job-boards.eu.greenhouse.io/prolific/jobs/5088336101) |
+| Prolific | Enterprise Solutions Engineer | San Francisco, United States |  | yes | [posting](https://job-boards.eu.greenhouse.io/prolific/jobs/5088337101) |
+| Sigma Computing | GTM Engineer | San Francisco, CA |  | yes | [posting](https://job-boards.greenhouse.io/sigmacomputing/jobs/8241997003) |
+| Sigma Computing | GTM Engineer | New York, New York |  | yes | [posting](https://job-boards.greenhouse.io/sigmacomputing/jobs/8242008003) |
+| Sigma Computing | Lead GTM Engineer | San Francisco, CA |  | yes | [posting](https://job-boards.greenhouse.io/sigmacomputing/jobs/8242010003) |
+| Sigma Computing | Lead GTM Engineer | New York, New York |  | yes | [posting](https://job-boards.greenhouse.io/sigmacomputing/jobs/8242017003) |
+| Sumo Logic | Senior Solutions Engineer | Sydney, New South Wales, Australia |  |  | [posting](https://job-boards.greenhouse.io/sumologic/jobs/8510603) |
+| Tailscale | Senior Solutions Engineer, Enterprise | Remote (United Kingdom) |  |  | [posting](https://job-boards.greenhouse.io/tailscale/jobs/4766955005) |
+| Wrike | Senior Forward Deployed Engineer, Marketing | Czech Republic - Remote |  |  | [posting](https://job-boards.greenhouse.io/wrike/jobs/4765714005) |
+| Wrike | Senior Forward Deployed Engineer, Marketing | Cyprus - Remote |  |  | [posting](https://job-boards.greenhouse.io/wrike/jobs/4765738005) |
+| Writer | Senior solutions architect (West) | San Francisco, CA; Seattle, WA |  | yes | [posting](https://jobs.ashbyhq.com/WRITER/ba0463b1-b8ea-4e81-9d74-dce23db94e35) |
+| Zocdoc | Technical Implementation Specialist II | New York, NY |  | yes | [posting](https://job-boards.greenhouse.io/zocdoc/jobs/8503389) |
+| ZoomInfo | Senior GTM Engineer | Waltham, Massachusetts, United States |  | yes | [posting](https://www.zoominfo.com/careers?gh_jid=8880473002) |
+
+## Every open posting in Track 2 – Creative Engineer (73)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
@@ -149,6 +113,10 @@ None.
 | Appen | Researcher Evangelist (San Francisco) | San Francisco, CA |  | yes | [posting](https://job-boards.anz.greenhouse.io/appen/jobs/4010128201) |
 | Appian | Chief Field Evangelist | London, United Kingdom |  |  | [posting](https://job-boards.greenhouse.io/appian/jobs/8429008) |
 | Asana | Evangelist | US - Remote |  | yes | [posting](https://www.asana.com/jobs/apply/8470379?gh_jid=8470379) |
+| Asana | Evangelist | Germany - Remote |  |  | [posting](https://www.asana.com/jobs/apply/8512417?gh_jid=8512417) |
+| Asana | Evangelist | Dublin |  |  | [posting](https://www.asana.com/jobs/apply/8512551?gh_jid=8512551) |
+| Asana | Evangelist | Paris |  |  | [posting](https://www.asana.com/jobs/apply/8512552?gh_jid=8512552) |
+| Asana | Evangelist | Warsaw |  |  | [posting](https://www.asana.com/jobs/apply/8512553?gh_jid=8512553) |
 | Ashby | Design Engineer - Americas | Remote - US; Austin; Los Angeles; Portland; Boston; Seattle; New York; |  | yes | [posting](https://jobs.ashbyhq.com/Ashby/fd86edd7-3af0-4977-a61a-215212c296fa) |
 | Ashby | Design Engineer - Canada | Remote - Canada; Montreal; Vancouver; Toronto |  |  | [posting](https://jobs.ashbyhq.com/Ashby/85713f4a-ad14-4edd-8c56-0065f5897551) |
 | Ashby | Design Engineer - EU | Portugal; Spain; Italy; Switzerland; Croatia; Ireland; Stockholm; Roma |  |  | [posting](https://jobs.ashbyhq.com/Ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06) |
@@ -174,7 +142,6 @@ None.
 | Granola | Design Engineer (Web & Brand) | London |  |  | [posting](https://jobs.ashbyhq.com/granola/559ae443-4595-48d3-9cb8-580439762d19) |
 | IDEO | Creative Technology Lead | Chicago, IL |  | yes | [posting](https://job-boards.greenhouse.io/ideo/jobs/8354241) |
 | Kabam | Senior Technical Artist - Contractor | Montreal |  |  | [posting](https://jobs.lever.co/kabam/d076a934-080d-4cee-b59b-f0a2c81fe69d) |
-| Kong | AI Evangelist - APJ | Singapore |  |  | [posting](https://jobs.ashbyhq.com/kong/1e09ff9a-8d7b-4c3a-b8cc-e320fc73f8be) |
 | Kong | AI Evangelist - EMEA | England, United Kingdom |  |  | [posting](https://jobs.ashbyhq.com/kong/5d8b92a9-3fd9-4b7a-810d-b1eb2d3b6adb) |
 | LangChain | Senior Frontend Platform Engineer, Design Systems | Remote - US; Cambridge, MA; New York, NY |  | yes | [posting](https://jobs.ashbyhq.com/langchain/1b125fc4-be24-422f-a180-30b7431fc6cf) |
 | Legora | Design Systems Engineer | Stockholm HQ |  |  | [posting](https://jobs.ashbyhq.com/legora/9d37e6e0-15d9-4af1-b552-729bacbc4a2a) |
@@ -214,9 +181,9 @@ None.
 | Writer | Design engineer (UK) | London, UK |  |  | [posting](https://jobs.ashbyhq.com/WRITER/fe8fd0fb-b605-4be1-b9a5-d296bfdc8c30) |
 | Writer | Design engineer (US) | New York City, NY; Chicago, IL; Seattle, WA; San Francisco, CA; Austin |  | yes | [posting](https://jobs.ashbyhq.com/WRITER/790a5187-c304-496c-9d45-2028815649a4) |
 
-## Every open early-career posting, all tracks (135; 87 in the US)
+## Every open early-career posting, all tracks (129; 87 in the US)
 
-### Track 1 – Creative (70)
+### Track 1 – Creative (64)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
@@ -239,7 +206,6 @@ None.
 | Cloudflare | Product Manager Intern (2027) - Austin, TX | In-Office | yes |  | [posting](https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790) |
 | Cloudflare | Product Manager Intern (2027) - Lisbon, PT | In-Office | yes |  | [posting](https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008) |
 | Cloudflare | Product Manager Intern (2027) - London, UK | In-Office | yes |  | [posting](https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914) |
-| Coinbase | Associate Product Manager Intern | Hybrid - San Francisco, CA | yes | yes | [posting](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) |
 | CoreWeave | Associate Technical Program Manager, Data Center Security | Livingston, NJ / New York, NY | yes | yes | [posting](https://coreweave.com/careers/job?4736270006&board=coreweave&gh_jid=4736270006) |
 | Databricks | Product Manager, New Grad (2027) - Amsterdam | Amsterdam, Netherlands | yes |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8133727002) |
 | Databricks | Product Manager, New Grad (2027) - Belgrade | Belgrade, Serbia | yes |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8863326002) |
@@ -273,11 +239,6 @@ None.
 | Robinhood | Associate Product Manager | New York, NY | yes | yes | [posting](https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698) |
 | Saronic | Associate Product Manager | Austin, TX | yes | yes | [posting](https://jobs.ashbyhq.com/saronic/faedc1a5-99c2-41c8-a7ce-8329084b0224) |
 | Saronic | Engineering Project Manager – Ships (Associate - Principal) | New Orleans, LA; Brownsville, TX; Austin, TX | yes | yes | [posting](https://jobs.ashbyhq.com/saronic/f8a546b4-f19a-4565-bed1-d303b88ccefb) |
-| Sezzle | Product Manager Intern, ShopX(Rewards) | Colombia, Remote | yes |  | [posting](https://job-boards.greenhouse.io/sezzle/jobs/8044470003) |
-| Sezzle | Product Manager Intern, ShopX(Rewards) | Peru | yes |  | [posting](https://job-boards.greenhouse.io/sezzle/jobs/8044473003) |
-| Sezzle | Product Manager Intern, ShopX(Rewards) | Brazil, Remote | yes |  | [posting](https://job-boards.greenhouse.io/sezzle/jobs/8044474003) |
-| Sezzle | Product Manager Intern, ShopX(Rewards) | Mexico, Remote | yes |  | [posting](https://job-boards.greenhouse.io/sezzle/jobs/8044475003) |
-| Sezzle | Product Manager Intern, ShopX(Rewards) | Argentina, Remote | yes |  | [posting](https://job-boards.greenhouse.io/sezzle/jobs/8044476003) |
 | Sigma Computing | Technical Writer Intern (Summer 2027) | San Francisco, CA | yes | yes | [posting](https://job-boards.greenhouse.io/sigmacomputing/jobs/8034168003) |
 | Sigma Computing | Technical Writer Intern (Summer 2027) | New York, NY | yes | yes | [posting](https://job-boards.greenhouse.io/sigmacomputing/jobs/8034205003) |
 | Snorkel AI | Research Internship — Human AI Systems | San Francisco, CA (Hybrid) | yes | yes | [posting](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?gh_jid=6275141004) |
@@ -314,12 +275,12 @@ None.
 | CACI | WEB DEVELOPER, LEAD  JR #94953 | St Louis, MO, United States | yes | yes | [posting](https://jobs.smartrecruiters.com/caci/80667458) |
 | Coinbase | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | yes | yes | [posting](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | Cresta | Forward Deployed Engineering Intern (AI Agent) | Toronto, Canada (Hybrid) | yes |  | [posting](https://job-boards.greenhouse.io/cresta/jobs/5106468008) |
+| Databricks | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | New York City, New York; San Francisco, California | yes | yes | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
 | Databricks | Associate Forward Deployed Engineer | Remote - Brazil; Sao Paulo, Brazil | yes |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002) |
 | Dataiku | Associate GenAI Engineer | France, Paris; United Kingdom, London | yes |  | [posting](https://job-boards.greenhouse.io/dataiku/jobs/6271322004) |
 | Domino Data Lab | Forward Deployed Engineer, Intern - Campus Recruiting 2027 | New York City, New York | yes | yes | [posting](https://job-boards.greenhouse.io/dominodatalab/jobs/7992534) |
 | DoorDash | GTM Engineer, B2B Marketing Technology (Associate Manager, Growth Marketing) | Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Ange | yes | yes | [posting](https://job-boards.greenhouse.io/doordashusa/jobs/8510190) |
 | Formlabs | Product Engineer, Early Career (Budapest, HU) | Budapest, Hungary | yes |  | [posting](https://careers.formlabs.com/job/8506212/apply/?gh_jid=8506212) |
-| Formlabs | Software Engineer Intern (Full stack) | Budapest, Hungary | yes |  | [posting](https://careers.formlabs.com/job/8416639/apply/?gh_jid=8416639) |
 | Gecko Robotics | Full Stack Software Engineering Intern | New York City | yes | yes | [posting](https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082) |
 | Geotab | Solutions Engineering Intern - Madrid | Madrid, Spain - Spain | yes |  | [posting](https://job-boards.greenhouse.io/geotab/jobs/5462482008) |
 | Justworks | Associate GTM Engineer | New York, New York | yes | yes | [posting](https://boards.greenhouse.io/justworks/jobs/8383270?gh_jid=8383270) |
@@ -372,23 +333,23 @@ None.
 
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
-| Product Manager | 1,195 | 284 | 28 | Veeva, Stripe, Anduril, Databricks |
-| Project / Program Manager | 1,062 | 208 | 11 | Anduril, OpenAI, Anthropic, Zoox |
-| Product Designer | 255 | 108 | 13 | Palantir, Anduril, Stripe, Harvey |
-| AI Product Manager | 142 | 82 | 1 | Veeva, Wrike, Decagon, Sierra |
-| Creative Director / Art Director | 60 | 30 | 0 | Ogilvy, AKQA, Hasbro, Robinhood |
-| Design Manager / Design Lead | 60 | 38 | 0 | AbbVie, AKQA, IDEO, Nubank |
-| Visual / Brand / Graphic Designer | 52 | 42 | 0 | Brex, SpaceX, Stripe, Render |
-| Technical Writer / Documentation Engineer | 48 | 23 | 3 | Anduril, Saronic, Palantir, ClickHouse |
+| Product Manager | 1,194 | 286 | 22 | Veeva, Stripe, Anduril, Databricks |
+| Project / Program Manager | 1,057 | 206 | 11 | Anduril, OpenAI, Anthropic, Zoox |
+| Product Designer | 254 | 107 | 13 | Palantir, Anduril, Stripe, Harvey |
+| AI Product Manager | 144 | 81 | 1 | Veeva, Wrike, Decagon, Sierra |
+| Creative Director / Art Director | 61 | 30 | 0 | Ogilvy, AKQA, WPP, Hasbro |
+| Design Manager / Design Lead | 58 | 37 | 0 | AbbVie, AKQA, IDEO, Nubank |
+| Visual / Brand / Graphic Designer | 53 | 42 | 0 | Brex, SpaceX, Stripe, Render |
+| Technical Writer / Documentation Engineer | 47 | 22 | 3 | Anduril, Saronic, Palantir, ClickHouse |
 | UX Designer | 37 | 19 | 1 | Scopely, Ubiquiti, OneTrust, Canonical |
 | UX / User Researcher | 23 | 18 | 2 | Braze, Snowflake, Esri, Mozilla |
 | AI Product Designer | 20 | 16 | 0 | Decagon, Dashlane, Five9, GitLab |
 | Responsible AI Specialist | 17 | 15 | 0 | SpaceX, Decagon, Strava, Adaptive Biotechnologies |
-| Content Designer / UX Writer | 16 | 14 | 1 | Harvey, Legora, Illumio, Perplexity |
-| Learning Experience Designer | 15 | 12 | 1 | Harvey, Duolingo, PointClickCare, OpenAI |
+| Content Designer / UX Writer | 15 | 13 | 1 | Harvey, Legora, Illumio, Perplexity |
 | Motion / Interactive Designer or Developer | 15 | 13 | 2 | Sophos, Perplexity, Saronic, Deliveroo |
-| Experience Designer | 14 | 12 | 0 | AppFolio, Harvey, Decagon, TELUS Digital |
+| Learning Experience Designer | 14 | 11 | 1 | Harvey, Duolingo, PointClickCare, OpenAI |
 | UI Designer | 14 | 7 | 0 | Ubiquiti, Scopely, Socure, Accenture Federal Services |
+| Experience Designer | 13 | 11 | 0 | AppFolio, Harvey, Decagon, TELUS Digital |
 | Instructional Designer | 10 | 5 | 5 | Qualtrics, Anduril, Mindtickle, AbbVie |
 | Design Systems Designer | 4 | 3 | 0 | Harvey, Canonical, Zscaler |
 | Digital / Creative Producer | 4 | 3 | 0 | Hearst, Baseten, Chainguard |
@@ -396,15 +357,15 @@ None.
 | Human Factors Engineer | 4 | 2 | 1 | AbbVie, Intuitive Surgical |
 | Conversation Designer | 3 | 2 | 0 | Five9, Decagon |
 | Designer Advocate / Design Advocate | 2 | 1 | 0 | Figma |
+| Digital / Experience / Technology Consultant | 2 | 2 | 0 | Anthropic, Bill.com |
 | HCI / Human-AI Interaction Researcher | 2 | 1 | 1 | Snorkel AI |
 | Interaction Designer | 2 | 2 | 0 | Observe.AI, Intuitive Surgical |
 | Design Operations (DesignOps) | 1 | 1 | 0 | Lyra Health |
-| Design Strategist | 1 | 1 | 0 | Omada Health |
-| Digital / Experience / Technology Consultant | 1 | 1 | 0 | Anthropic |
 | Game UI / UX Designer or Artist | 1 | 1 | 0 | Supercell |
 | Service Designer | 1 | 1 | 1 | Zoox |
 | Usability / Experience QA | 1 | 1 | 0 | Canonical |
 | Civic Technologist / Digital Service Designer | 0 | 0 | 0 |  |
+| Design Strategist | 0 | 0 | 0 |  |
 | Information Architect | 0 | 0 | 0 |  |
 | No-Code / Low-Code Builder | 0 | 0 | 0 |  |
 
@@ -413,8 +374,8 @@ None.
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
 | Design Engineer | 25 | 14 | 0 | Ashby, Brex, Granola, Writer |
+| Evangelist (AI, developer, product) | 12 | 8 | 0 | Asana, Kong, Snowflake, Appen |
 | Technical Artist | 10 | 5 | 0 | Riot Games, Scopely, Lucid Motors, Roblox |
-| Evangelist (AI, developer, product) | 9 | 8 | 0 | Kong, Snowflake, Appen, Appian |
 | Design Systems Engineer | 8 | 7 | 0 | Thumbtack, ClickHouse, LangChain, Legora |
 | Creative Developer / Creative Engineer | 5 | 5 | 1 | Accenture Federal Services, Duolingo, IDEO, Riot Games |
 | UI Engineer / UI Developer | 3 | 3 | 0 | Gamma, Anduril, Okta |
@@ -433,19 +394,19 @@ None.
 
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
-| Solutions Engineer / Solutions Architect | 1,124 | 181 | 8 | Databricks, MongoDB, Snowflake, Stripe |
-| Forward Deployed Engineer | 489 | 95 | 34 | Palantir, Databricks, OpenAI, Anduril |
-| Full-Stack Engineer | 463 | 141 | 7 | SpaceX, Affirm, OpenAI, Accenture Federal Services |
-| AI Engineer / Applied AI Engineer | 232 | 104 | 1 | OpenAI, DataCamp, Endava, Rubrik |
-| Customer Engineer / Implementation Engineer | 169 | 37 | 1 | Cloudflare, Veeva, Adyen, Stripe |
+| Solutions Engineer / Solutions Architect | 1,131 | 179 | 8 | Databricks, MongoDB, Snowflake, Stripe |
+| Forward Deployed Engineer | 490 | 96 | 35 | Palantir, Databricks, OpenAI, Anduril |
+| Full-Stack Engineer | 459 | 141 | 6 | SpaceX, Affirm, OpenAI, Accenture Federal Services |
+| AI Engineer / Applied AI Engineer | 229 | 102 | 1 | OpenAI, DataCamp, Endava, Rubrik |
+| Customer Engineer / Implementation Engineer | 168 | 36 | 1 | Cloudflare, Veeva, Adyen, Stripe |
 | Front-End Engineer / Developer | 116 | 56 | 4 | Roblox, ClickUp, Brex, Harvey |
-| Automation / Workflow Engineer | 103 | 56 | 1 | Stripe, AbbVie, Accenture Federal Services, NICE |
-| Product Engineer | 97 | 38 | 1 | Esri, Docebo, Ashby, ClickHouse |
-| Growth Engineer / Marketing Technologist | 70 | 45 | 2 | Fivetran, Tailscale, ClickHouse, Zscaler |
+| Automation / Workflow Engineer | 102 | 56 | 1 | Stripe, AbbVie, Accenture Federal Services, Grab |
+| Product Engineer | 96 | 38 | 1 | Esri, Docebo, Ashby, ClickHouse |
+| Growth Engineer / Marketing Technologist | 75 | 45 | 2 | Fivetran, Tailscale, ClickHouse, Sigma Computing |
 | Developer Advocate / Developer Relations | 60 | 34 | 0 | Elastic, Databricks, Supabase, Anthropic |
-| AI Agent Engineer / Developer | 56 | 25 | 1 | Cresta, Veeva, Dashlane, Scale AI |
+| AI Agent Engineer / Developer | 55 | 25 | 1 | Cresta, Veeva, Dashlane, Scale AI |
 | AI Evaluation / Evals | 41 | 19 | 1 | LangChain, Mercor, Anduril, Harvey |
-| Web Developer / Web Engineer | 22 | 12 | 3 | Esri, Robinhood, Canonical, Showpad |
+| Web Developer / Web Engineer | 20 | 12 | 3 | Esri, Canonical, Robinhood, Showpad |
 | Front-End / UI Platform Engineer | 9 | 8 | 0 | Stripe, Harvey, LangChain, Anduril |
 | LLM / Generative AI Application Developer | 6 | 4 | 1 | Accenture Federal Services, Dataiku, The New York Times, Experian |
 | Design Tooling / Design Infrastructure | 3 | 1 | 0 | Brex |
