@@ -1,12 +1,12 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-24",
- "postings_in_file": 224433,
- "open_postings": 82687,
+ "snapshot": "2026-12-25",
+ "postings_in_file": 226017,
+ "open_postings": 82618,
  "track_totals": {
-  "1": 2885,
-  "3": 2999,
-  "2": 73
+  "1": 2884,
+  "3": 2988,
+  "2": 71
  },
  "track_early": {
   "3": 64,
@@ -14,8 +14,8 @@
   "2": 1
  },
  "track_also": {
-  "2": 389,
-  "3": 22,
+  "2": 384,
+  "3": 21,
   "1": 2
  },
  "rows": [
@@ -93,24 +93,21 @@
   {
    "title": "UI Engineer / UI Developer",
    "track": "2",
-   "postings": 3,
-   "companies": 3,
+   "postings": 2,
+   "companies": 2,
    "early": 0,
    "top_companies": [
     "Gamma",
-    "Anduril",
-    "Okta"
+    "Anduril"
    ],
    "early_examples": [],
    "all_matches": [
     "Anduril: Senior UI Engineer, EW",
-    "Gamma: UI Engineer",
-    "Okta: Principal UI Software Engineer"
+    "Gamma: UI Engineer"
    ],
    "examples": [
     "UI Engineer",
-    "Senior UI Engineer, EW",
-    "Principal UI Software Engineer"
+    "Senior UI Engineer, EW"
    ]
   },
   {
@@ -180,7 +177,7 @@
   {
    "title": "Front-End Engineer / Developer",
    "track": "3",
-   "postings": 116,
+   "postings": 115,
    "companies": 56,
    "early": 4,
    "top_companies": [
@@ -254,8 +251,8 @@
   {
    "title": "Product Engineer",
    "track": "3",
-   "postings": 96,
-   "companies": 38,
+   "postings": 95,
+   "companies": 37,
    "early": 1,
    "top_companies": [
     "Esri",
@@ -659,15 +656,15 @@
   {
    "title": "AI Agent Engineer / Developer",
    "track": "3",
-   "postings": 55,
+   "postings": 56,
    "companies": 25,
    "early": 1,
    "top_companies": [
     "Cresta",
     "Veeva",
     "Dashlane",
-    "Scale AI",
-    "Nubank"
+    "Nubank",
+    "Scale AI"
    ],
    "early_examples": [
     "Cresta: Forward Deployed Engineering Intern (AI Agent)"
@@ -701,6 +698,7 @@
     "Netskope: AI Agent Developer",
     "Netskope: AI Agent Quality Engineer",
     "Notion: Staff Software Engineer, AI Agents",
+    "Nubank: Staff Engineer, AI Agents",
     "Nubank: Staff Engineer, AI Agents",
     "Nubank: Staff Software Engineer, AI Agents",
     "Nuro: Senior/Staff Software Engineer, AI Agent Infrastructure",
@@ -769,7 +767,7 @@
   {
    "title": "Forward Deployed Engineer",
    "track": "3",
-   "postings": 490,
+   "postings": 491,
    "companies": 96,
    "early": 35,
    "top_companies": [
@@ -819,8 +817,8 @@
   {
    "title": "Solutions Engineer / Solutions Architect",
    "track": "3",
-   "postings": 1131,
-   "companies": 179,
+   "postings": 1123,
+   "companies": 178,
    "early": 8,
    "top_companies": [
     "Databricks",
@@ -949,13 +947,13 @@
   {
    "title": "Automation / Workflow Engineer",
    "track": "3",
-   "postings": 102,
+   "postings": 101,
    "companies": 56,
    "early": 1,
    "top_companies": [
     "Stripe",
-    "AbbVie",
     "Accenture Federal Services",
+    "AbbVie",
     "Grab",
     "Kodiak Robotics"
    ],
@@ -1013,7 +1011,7 @@
   {
    "title": "Product Designer",
    "track": "1",
-   "postings": 254,
+   "postings": 253,
    "companies": 107,
    "early": 13,
    "top_companies": [
@@ -1034,8 +1032,8 @@
    ],
    "all_matches": null,
    "examples": [
-    "Senior Product Designer",
     "Staff Product Designer",
+    "Senior Product Designer",
     "Product Designer",
     "Lead Product Designer"
    ]
@@ -1043,14 +1041,14 @@
   {
    "title": "UX Designer",
    "track": "1",
-   "postings": 37,
+   "postings": 36,
    "companies": 19,
    "early": 1,
    "top_companies": [
     "Scopely",
     "Ubiquiti",
-    "OneTrust",
     "Canonical",
+    "OneTrust",
     "AppFolio"
    ],
    "early_examples": [
@@ -1071,7 +1069,6 @@
     "Hasbro: Sr UX Designer - D&D Beyond",
     "Kabam: UX/UI Designer - Contractor",
     "Northwestern Mutual: Senior User Experience Designer",
-    "OneTrust: Senior UX Designer",
     "OneTrust: Staff UX Designer",
     "OneTrust: Staff UX Designer",
     "OneTrust: Staff UX Designer",
@@ -1217,8 +1214,8 @@
   {
    "title": "Visual / Brand / Graphic Designer",
    "track": "1",
-   "postings": 53,
-   "companies": 42,
+   "postings": 54,
+   "companies": 43,
    "early": 0,
    "top_companies": [
     "Brex",
@@ -1232,6 +1229,7 @@
     "Accenture Federal Services: Graphic Designer",
     "Accor: Marcom Executive & Graphic Designer",
     "Affirm: Visual Designer II",
+    "Baseten: Brand Designer",
     "Bill.com: Senior Staff Graphic Designer",
     "Bill.com: Staff Graphic Designer",
     "Brex: Senior Brand Designer",
@@ -1772,8 +1770,8 @@
   {
    "title": "Customer Engineer / Implementation Engineer",
    "track": "3",
-   "postings": 168,
-   "companies": 36,
+   "postings": 167,
+   "companies": 35,
    "early": 1,
    "top_companies": [
     "Cloudflare",
@@ -1796,15 +1794,15 @@
   {
    "title": "Motion / Interactive Designer or Developer",
    "track": "1",
-   "postings": 15,
-   "companies": 13,
+   "postings": 12,
+   "companies": 12,
    "early": 2,
    "top_companies": [
-    "Sophos",
     "Perplexity",
     "Saronic",
     "Deliveroo",
-    "Duolingo"
+    "Duolingo",
+    "Figma"
    ],
    "early_examples": [
     "AbbVie: Motion Designer - Internship",
@@ -1821,17 +1819,14 @@
     "Pinterest: Staff Motion Designer, Design Innovation",
     "Saronic: Motion Designer",
     "Scopely: Senior Motion Designer",
-    "Sophos: Video & Motion Designer, Social & Digital Marketing",
-    "Sophos: Video & Motion Designer, Social & Digital Marketing",
-    "Sophos: Video & Motion Designer, Social & Digital Marketing",
     "SpaceX: Sr. Motion Designer",
     "Stripe: Motion Designer 3D, Stripe Identity"
    ],
    "examples": [
-    "Video & Motion Designer, Social & Digital Marketing",
     "Motion Designer",
     "Senior Motion Designer",
-    "Staff Motion Designer- Studio Central"
+    "Staff Motion Designer- Studio Central",
+    "Motion Designer Thrive Intern"
    ]
   },
   {
@@ -1854,23 +1849,20 @@
   {
    "title": "XR / Spatial Experience Designer or Developer",
    "track": "2",
-   "postings": 3,
-   "companies": 3,
+   "postings": 2,
+   "companies": 2,
    "early": 0,
    "top_companies": [
     "Gecko Robotics",
-    "Esri",
     "SpaceX"
    ],
    "early_examples": [],
    "all_matches": [
-    "Esri: Spatial Data Engineer I",
     "Gecko Robotics: Staff Product Designer | Spatial Experiences",
     "SpaceX: Spatial Interior Designer (Starlink)"
    ],
    "examples": [
     "Staff Product Designer | Spatial Experiences",
-    "Spatial Data Engineer I",
     "Spatial Interior Designer (Starlink)"
    ]
   },
@@ -1935,7 +1927,7 @@
   {
    "title": "Full-Stack Engineer",
    "track": "3",
-   "postings": 459,
+   "postings": 458,
    "companies": 141,
    "early": 6,
    "top_companies": [
@@ -1965,7 +1957,7 @@
    "title": "Product Manager",
    "track": "1",
    "postings": 1194,
-   "companies": 286,
+   "companies": 284,
    "early": 22,
    "top_companies": [
     "Veeva",
@@ -2000,14 +1992,14 @@
    "examples": [
     "Senior Product Manager",
     "Product Manager",
-    "Staff Product Manager",
-    "Principal Product Manager"
+    "Principal Product Manager",
+    "Staff Product Manager"
    ]
   },
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1057,
+   "postings": 1060,
    "companies": 206,
    "early": 11,
    "top_companies": [
@@ -2268,14 +2260,14 @@
    ]
   }
  ],
- "matched": 5919,
+ "matched": 5905,
  "first_run": false,
- "previous_snapshot": "2026-12-23",
- "new": 72,
- "closed": 83,
+ "previous_snapshot": "2026-12-24",
+ "new": 19,
+ "closed": 37,
  "track_new": {
-  "1": 30,
-  "2": 4,
-  "3": 38
+  "1": 10,
+  "2": 0,
+  "3": 9
  }
 }
