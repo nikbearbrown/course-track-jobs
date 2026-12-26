@@ -1,10 +1,10 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-25",
- "postings_in_file": 226017,
- "open_postings": 82618,
+ "snapshot": "2026-12-26",
+ "postings_in_file": 226821,
+ "open_postings": 82571,
  "track_totals": {
-  "1": 2884,
+  "1": 2881,
   "3": 2988,
   "2": 71
  },
@@ -1999,7 +1999,7 @@
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1060,
+   "postings": 1056,
    "companies": 206,
    "early": 11,
    "top_companies": [
@@ -2113,7 +2113,7 @@
   {
    "title": "Creative Director / Art Director",
    "track": "1",
-   "postings": 61,
+   "postings": 62,
    "companies": 30,
    "early": 0,
    "top_companies": [
@@ -2171,6 +2171,7 @@
     "Samsara: Creative Director",
     "Saronic: Art Director, Brand",
     "Scopely: Art Director",
+    "Scopely: Art Director - Pikmin Bloom | アートディレクター",
     "Scopely: Associate Art Director",
     "Scopely: Associate Art Director",
     "Sierra: Creative Director",
@@ -2260,14 +2261,14 @@
    ]
   }
  ],
- "matched": 5905,
+ "matched": 5902,
  "first_run": false,
- "previous_snapshot": "2026-12-24",
- "new": 19,
- "closed": 37,
+ "previous_snapshot": "2026-12-25",
+ "new": 1,
+ "closed": 4,
  "track_new": {
-  "1": 10,
+  "1": 1,
   "2": 0,
-  "3": 9
+  "3": 0
  }
 }

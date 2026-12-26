@@ -1,53 +1,34 @@
-# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-25
+# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-26
 
 ## Executive summary
 
-**What this is.** The day's search of 82,618 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
+**What this is.** The day's search of 82,571 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
 
 **Why read it.** To see what is open now for each track, what appeared since the last run, and which postings are open to people at the start of a career.
 
 **What it found.**
 
-- **Track 1 – Creative:** 2,884 open postings, 64 with an early-career word in the title; 10 new since 2026-12-24.
-- **Track 2 – Creative Engineer:** 71 open postings, 1 with an early-career word in the title; 0 new since 2026-12-24.
-- **Track 3 – Engineer:** 2,988 open postings, 64 with an early-career word in the title; 9 new since 2026-12-24.
-- **Closed since 2026-12-24:** 37 postings that matched last time are no longer open.
+- **Track 1 – Creative:** 2,881 open postings, 64 with an early-career word in the title; 1 new since 2026-12-25.
+- **Track 2 – Creative Engineer:** 71 open postings, 1 with an early-career word in the title; 0 new since 2026-12-25.
+- **Track 3 – Engineer:** 2,988 open postings, 64 with an early-career word in the title; 0 new since 2026-12-25.
+- **Closed since 2026-12-25:** 4 postings that matched last time are no longer open.
 - **The track of each title is a proposal made by an AI.** The course designers have not confirmed it.
 
-## New since 2026-12-24
+## New since 2026-12-25
 
-### Track 1 – Creative (10 new)
+### Track 1 – Creative (1 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| Baseten | Brand Designer | San Francisco |  | yes | [posting](https://jobs.ashbyhq.com/baseten/49ca4009-751f-456d-8506-16190e4b5ff7) |
-| Everbridge | Technical Project Manager (Romandy, Switzerland) | Switzerland |  |  | [posting](https://jobs.lever.co/everbridge/6733dab1-14a6-4236-9ca6-472d27a1ec2f) |
-| Flexport | Group Product Manager | Amsterdam, Netherlands |  |  | [posting](https://job-boards.greenhouse.io/flexport/jobs/8512746) |
-| Harvard University | Program Manager, K-12 | Boston, MA, United States |  | yes | [posting](https://jobs.smartrecruiters.com/harvarduniversity/3743990017618176) |
-| Payoneer | Cyber Security GRC Program Manager | Herzliya, Tel Aviv District, Israel |  |  | [posting](https://www.payoneer.com/careers/position/8508795/?gh_jid=8508795) |
-| PointClickCare | Sr. Product Manager - Revenue Cycle Management | Remote, USA |  | yes | [posting](https://jobs.lever.co/pointclickcare/14d2d397-7f85-4771-91d8-ce761919262e) |
-| PointClickCare | Sr. Product Manager - Revenue Cycle Management | Remote or Mississauga |  |  | [posting](https://jobs.lever.co/pointclickcare/d47fa7f0-0d0b-472f-87f1-63365c03c15a) |
-| Samsara | Program Manager, Finance – Order-to-Cash Escalations | Remote - UK |  |  | [posting](https://www.samsara.com/company/careers/roles/8433718?gh_jid=8433718) |
-| Via | Principal Product Manager | New York City |  | yes | [posting](https://job-boards.greenhouse.io/via/jobs/8999718002) |
-| Via | Principal Product Manager | San Francisco |  | yes | [posting](https://job-boards.greenhouse.io/via/jobs/8999719002) |
+| Scopely | Art Director - Pikmin Bloom / アートディレクター | JP - Tokyo, Japan |  |  | [posting](https://job-boards.greenhouse.io/scopely/jobs/5520218008?gh_jid=5520218008) |
 
 ### Track 2 – Creative Engineer (0 new)
 
 None.
 
-### Track 3 – Engineer (9 new)
+### Track 3 – Engineer (0 new)
 
-| Company | Job title | Location | Early-career | In the US | Link |
-|---|---|---|---|---|---|
-| Databricks | Solutions Architect (Pre-sales) – Manufacturing & Automotive | Tokyo, Japan |  |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8974241002) |
-| Databricks | Specialist Solutions Architect (Data Warehousing) | Tokyo, Japan |  |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002) |
-| Databricks | Sr. Forward Deployed Engineer | Seoul, South Korea |  |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8963292002) |
-| Databricks | Sr. Technical Solutions Engineer | Tokyo, Japan |  |  | [posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8407883002) |
-| Factory | Solutions Architect, Partnerships - Cyber Partners | San Francisco, CA; New York, NY |  | yes | [posting](https://jobs.ashbyhq.com/factory/b7dcbc55-a953-4261-9d47-ff65b49b6626) |
-| GitLab | Senior Solutions Architect (West) | Remote, United States |  | yes | [posting](https://job-boards.greenhouse.io/gitlab/jobs/8997893002) |
-| GitLab | Solutions Architect (SMB) | Remote, United States |  | yes | [posting](https://job-boards.greenhouse.io/gitlab/jobs/8997945002) |
-| GitLab | Solutions Architect - Financial Services | Remote, United States |  | yes | [posting](https://job-boards.greenhouse.io/gitlab/jobs/8995480002) |
-| Trace3 | Regional Sr. Solutions Architect (AI) | Irvine, CA, United States |  | yes | [posting](https://job-boards.greenhouse.io/trace3/jobs/8512037?gh_jid=8512037) |
+None.
 
 ## Every open posting in Track 2 – Creative Engineer (71)
 
@@ -278,10 +259,10 @@ None.
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
 | Product Manager | 1,194 | 284 | 22 | Veeva, Stripe, Anduril, Databricks |
-| Project / Program Manager | 1,060 | 206 | 11 | Anduril, OpenAI, Anthropic, Zoox |
+| Project / Program Manager | 1,056 | 206 | 11 | Anduril, OpenAI, Anthropic, Zoox |
 | Product Designer | 253 | 107 | 13 | Palantir, Anduril, Stripe, Harvey |
 | AI Product Manager | 144 | 81 | 1 | Veeva, Wrike, Decagon, Sierra |
-| Creative Director / Art Director | 61 | 30 | 0 | Ogilvy, AKQA, WPP, Hasbro |
+| Creative Director / Art Director | 62 | 30 | 0 | Ogilvy, AKQA, WPP, Hasbro |
 | Design Manager / Design Lead | 58 | 37 | 0 | AbbVie, AKQA, IDEO, Nubank |
 | Visual / Brand / Graphic Designer | 54 | 43 | 0 | Brex, SpaceX, Stripe, Render |
 | Technical Writer / Documentation Engineer | 47 | 22 | 3 | Anduril, Saronic, Palantir, ClickHouse |
