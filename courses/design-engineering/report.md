@@ -1,26 +1,27 @@
-# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-26
+# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-27
 
 ## Executive summary
 
-**What this is.** The day's search of 82,571 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
+**What this is.** The day's search of 82,549 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
 
 **Why read it.** To see what is open now for each track, what appeared since the last run, and which postings are open to people at the start of a career.
 
 **What it found.**
 
-- **Track 1 – Creative:** 2,881 open postings, 64 with an early-career word in the title; 1 new since 2026-12-25.
-- **Track 2 – Creative Engineer:** 71 open postings, 1 with an early-career word in the title; 0 new since 2026-12-25.
-- **Track 3 – Engineer:** 2,988 open postings, 64 with an early-career word in the title; 0 new since 2026-12-25.
-- **Closed since 2026-12-25:** 4 postings that matched last time are no longer open.
+- **Track 1 – Creative:** 2,881 open postings, 64 with an early-career word in the title; 2 new since 2026-12-26.
+- **Track 2 – Creative Engineer:** 71 open postings, 1 with an early-career word in the title; 0 new since 2026-12-26.
+- **Track 3 – Engineer:** 2,986 open postings, 64 with an early-career word in the title; 0 new since 2026-12-26.
+- **Closed since 2026-12-26:** 4 postings that matched last time are no longer open.
 - **The track of each title is a proposal made by an AI.** The course designers have not confirmed it.
 
-## New since 2026-12-25
+## New since 2026-12-26
 
-### Track 1 – Creative (1 new)
+### Track 1 – Creative (2 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| Scopely | Art Director - Pikmin Bloom / アートディレクター | JP - Tokyo, Japan |  |  | [posting](https://job-boards.greenhouse.io/scopely/jobs/5520218008?gh_jid=5520218008) |
+| Anthropic | Legal Program Manager, AI Model Development | San Francisco, CA; New York City, NY |  | yes | [posting](https://job-boards.greenhouse.io/anthropic/jobs/5516474008) |
+| Domino's | Lead Construction Project Manager | Ann Arbor, MI, United States |  | yes | [posting](https://jobs.smartrecruiters.com/dominos/744000169015959) |
 
 ### Track 2 – Creative Engineer (0 new)
 
@@ -322,7 +323,7 @@ None.
 | Solutions Engineer / Solutions Architect | 1,123 | 178 | 8 | Databricks, MongoDB, Snowflake, Stripe |
 | Forward Deployed Engineer | 491 | 96 | 35 | Palantir, Databricks, OpenAI, Anduril |
 | Full-Stack Engineer | 458 | 141 | 6 | SpaceX, Affirm, OpenAI, Accenture Federal Services |
-| AI Engineer / Applied AI Engineer | 229 | 102 | 1 | OpenAI, DataCamp, Endava, Rubrik |
+| AI Engineer / Applied AI Engineer | 227 | 102 | 1 | OpenAI, DataCamp, Endava, Rubrik |
 | Customer Engineer / Implementation Engineer | 167 | 35 | 1 | Cloudflare, Veeva, Adyen, Stripe |
 | Front-End Engineer / Developer | 115 | 56 | 4 | Roblox, ClickUp, Brex, Harvey |
 | Automation / Workflow Engineer | 101 | 56 | 1 | Stripe, Accenture Federal Services, AbbVie, Grab |

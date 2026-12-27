@@ -1,11 +1,11 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-26",
- "postings_in_file": 226821,
- "open_postings": 82571,
+ "snapshot": "2026-12-27",
+ "postings_in_file": 227577,
+ "open_postings": 82549,
  "track_totals": {
   "1": 2881,
-  "3": 2988,
+  "3": 2986,
   "2": 71
  },
  "track_early": {
@@ -632,7 +632,7 @@
   {
    "title": "AI Engineer / Applied AI Engineer",
    "track": "3",
-   "postings": 229,
+   "postings": 227,
    "companies": 102,
    "early": 1,
    "top_companies": [
@@ -640,7 +640,7 @@
     "DataCamp",
     "Endava",
     "Rubrik",
-    "Databricks"
+    "Anthropic"
    ],
    "early_examples": [
     "Schonfeld: AI Engineer (Junior/Senior)"
@@ -2261,13 +2261,13 @@
    ]
   }
  ],
- "matched": 5902,
+ "matched": 5900,
  "first_run": false,
- "previous_snapshot": "2026-12-25",
- "new": 1,
+ "previous_snapshot": "2026-12-26",
+ "new": 2,
  "closed": 4,
  "track_new": {
-  "1": 1,
+  "1": 2,
   "2": 0,
   "3": 0
  }
