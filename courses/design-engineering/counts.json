@@ -1,11 +1,11 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-27",
- "postings_in_file": 227577,
- "open_postings": 82549,
+ "snapshot": "2026-12-28",
+ "postings_in_file": 228263,
+ "open_postings": 82514,
  "track_totals": {
-  "1": 2881,
-  "3": 2986,
+  "1": 2880,
+  "3": 2983,
   "2": 71
  },
  "track_early": {
@@ -817,8 +817,8 @@
   {
    "title": "Solutions Engineer / Solutions Architect",
    "track": "3",
-   "postings": 1123,
-   "companies": 178,
+   "postings": 1121,
+   "companies": 177,
    "early": 8,
    "top_companies": [
     "Databricks",
@@ -1927,7 +1927,7 @@
   {
    "title": "Full-Stack Engineer",
    "track": "3",
-   "postings": 458,
+   "postings": 457,
    "companies": 141,
    "early": 6,
    "top_companies": [
@@ -1999,7 +1999,7 @@
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1056,
+   "postings": 1055,
    "companies": 206,
    "early": 11,
    "top_companies": [
@@ -2261,14 +2261,14 @@
    ]
   }
  ],
- "matched": 5900,
+ "matched": 5896,
  "first_run": false,
- "previous_snapshot": "2026-12-26",
- "new": 2,
- "closed": 4,
+ "previous_snapshot": "2026-12-27",
+ "new": 3,
+ "closed": 7,
  "track_new": {
-  "1": 2,
+  "1": 0,
   "2": 0,
-  "3": 0
+  "3": 3
  }
 }

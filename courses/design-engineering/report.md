@@ -1,35 +1,36 @@
-# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-27
+# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-28
 
 ## Executive summary
 
-**What this is.** The day's search of 82,549 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
+**What this is.** The day's search of 82,514 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
 
 **Why read it.** To see what is open now for each track, what appeared since the last run, and which postings are open to people at the start of a career.
 
 **What it found.**
 
-- **Track 1 – Creative:** 2,881 open postings, 64 with an early-career word in the title; 2 new since 2026-12-26.
-- **Track 2 – Creative Engineer:** 71 open postings, 1 with an early-career word in the title; 0 new since 2026-12-26.
-- **Track 3 – Engineer:** 2,986 open postings, 64 with an early-career word in the title; 0 new since 2026-12-26.
-- **Closed since 2026-12-26:** 4 postings that matched last time are no longer open.
+- **Track 1 – Creative:** 2,880 open postings, 64 with an early-career word in the title; 0 new since 2026-12-27.
+- **Track 2 – Creative Engineer:** 71 open postings, 1 with an early-career word in the title; 0 new since 2026-12-27.
+- **Track 3 – Engineer:** 2,983 open postings, 64 with an early-career word in the title; 3 new since 2026-12-27.
+- **Closed since 2026-12-27:** 7 postings that matched last time are no longer open.
 - **The track of each title is a proposal made by an AI.** The course designers have not confirmed it.
 
-## New since 2026-12-26
+## New since 2026-12-27
 
-### Track 1 – Creative (2 new)
+### Track 1 – Creative (0 new)
 
-| Company | Job title | Location | Early-career | In the US | Link |
-|---|---|---|---|---|---|
-| Anthropic | Legal Program Manager, AI Model Development | San Francisco, CA; New York City, NY |  | yes | [posting](https://job-boards.greenhouse.io/anthropic/jobs/5516474008) |
-| Domino's | Lead Construction Project Manager | Ann Arbor, MI, United States |  | yes | [posting](https://jobs.smartrecruiters.com/dominos/744000169015959) |
+None.
 
 ### Track 2 – Creative Engineer (0 new)
 
 None.
 
-### Track 3 – Engineer (0 new)
+### Track 3 – Engineer (3 new)
 
-None.
+| Company | Job title | Location | Early-career | In the US | Link |
+|---|---|---|---|---|---|
+| JFrog | Senior Manager Solutions Engineering - Enterprise | london |  |  | [posting](https://join.jfrog.com/job/?job=8512877&gh_jid=8512877) |
+| Thoughtworks | Senior Full-stack Developer (Nest.js/ Node.js, TypeScript, React, Next.js) | Singapore |  |  | [posting](https://jobs.ashbyhq.com/thoughtworks/2b991c89-56fa-4769-a3f0-5cb9c724a593) |
+| Vonage | Full Stack Developer III (C# + Vue.Js/React.Js) | Bangalore |  |  | [posting](https://job-boards.greenhouse.io/vonage/jobs/8998525002) |
 
 ## Every open posting in Track 2 – Creative Engineer (71)
 
@@ -260,7 +261,7 @@ None.
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
 | Product Manager | 1,194 | 284 | 22 | Veeva, Stripe, Anduril, Databricks |
-| Project / Program Manager | 1,056 | 206 | 11 | Anduril, OpenAI, Anthropic, Zoox |
+| Project / Program Manager | 1,055 | 206 | 11 | Anduril, OpenAI, Anthropic, Zoox |
 | Product Designer | 253 | 107 | 13 | Palantir, Anduril, Stripe, Harvey |
 | AI Product Manager | 144 | 81 | 1 | Veeva, Wrike, Decagon, Sierra |
 | Creative Director / Art Director | 62 | 30 | 0 | Ogilvy, AKQA, WPP, Hasbro |
@@ -320,9 +321,9 @@ None.
 
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
-| Solutions Engineer / Solutions Architect | 1,123 | 178 | 8 | Databricks, MongoDB, Snowflake, Stripe |
+| Solutions Engineer / Solutions Architect | 1,121 | 177 | 8 | Databricks, MongoDB, Snowflake, Stripe |
 | Forward Deployed Engineer | 491 | 96 | 35 | Palantir, Databricks, OpenAI, Anduril |
-| Full-Stack Engineer | 458 | 141 | 6 | SpaceX, Affirm, OpenAI, Accenture Federal Services |
+| Full-Stack Engineer | 457 | 141 | 6 | SpaceX, Affirm, OpenAI, Accenture Federal Services |
 | AI Engineer / Applied AI Engineer | 227 | 102 | 1 | OpenAI, DataCamp, Endava, Rubrik |
 | Customer Engineer / Implementation Engineer | 167 | 35 | 1 | Cloudflare, Veeva, Adyen, Stripe |
 | Front-End Engineer / Developer | 115 | 56 | 4 | Roblox, ClickUp, Brex, Harvey |
