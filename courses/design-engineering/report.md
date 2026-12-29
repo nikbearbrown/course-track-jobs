@@ -1,38 +1,55 @@
-# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-28
+# Digital Experience Engineering (INFO 7375): job search by track, 2026-12-29
 
 ## Executive summary
 
-**What this is.** The day's search of 82,514 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
+**What this is.** The day's search of 82,393 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
 
 **Why read it.** To see what is open now for each track, what appeared since the last run, and which postings are open to people at the start of a career.
 
 **What it found.**
 
-- **Track 1 – Creative:** 2,880 open postings, 64 with an early-career word in the title; 0 new since 2026-12-27.
-- **Track 2 – Creative Engineer:** 71 open postings, 1 with an early-career word in the title; 0 new since 2026-12-27.
-- **Track 3 – Engineer:** 2,983 open postings, 64 with an early-career word in the title; 3 new since 2026-12-27.
-- **Closed since 2026-12-27:** 7 postings that matched last time are no longer open.
+- **Track 1 – Creative:** 2,866 open postings, 66 with an early-career word in the title; 9 new since 2026-12-28.
+- **Track 2 – Creative Engineer:** 72 open postings, 1 with an early-career word in the title; 1 new since 2026-12-28.
+- **Track 3 – Engineer:** 2,961 open postings, 64 with an early-career word in the title; 8 new since 2026-12-28.
+- **Closed since 2026-12-28:** 62 postings that matched last time are no longer open.
 - **The track of each title is a proposal made by an AI.** The course designers have not confirmed it.
 
-## New since 2026-12-27
+## New since 2026-12-28
 
-### Track 1 – Creative (0 new)
-
-None.
-
-### Track 2 – Creative Engineer (0 new)
-
-None.
-
-### Track 3 – Engineer (3 new)
+### Track 1 – Creative (9 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| JFrog | Senior Manager Solutions Engineering - Enterprise | london |  |  | [posting](https://join.jfrog.com/job/?job=8512877&gh_jid=8512877) |
-| Thoughtworks | Senior Full-stack Developer (Nest.js/ Node.js, TypeScript, React, Next.js) | Singapore |  |  | [posting](https://jobs.ashbyhq.com/thoughtworks/2b991c89-56fa-4769-a3f0-5cb9c724a593) |
-| Vonage | Full Stack Developer III (C# + Vue.Js/React.Js) | Bangalore |  |  | [posting](https://job-boards.greenhouse.io/vonage/jobs/8998525002) |
+| Western Union | Associate Product Manager | USA - GA - Atlanta | yes | yes | [posting](https://job-boards.greenhouse.io/westernunion/jobs/4564613009) |
+| Western Union | Associate Product Manager | USA - CO - Denver | yes | yes | [posting](https://job-boards.greenhouse.io/westernunion/jobs/4564654009) |
+| Affirm | Senior Product Manager | Remote UK |  |  | [posting](https://job-boards.greenhouse.io/affirm/jobs/8240896003) |
+| Bill.com | Senior Product Manager - Ledger Subscriber Ecosystem | Draper, Utah, United States; San Jose, California, United States; Unit |  | yes | [posting](https://www.bill.com/job?6307225004&gh_jid=6307225004) |
+| Esri | Sr. Content Designer - Marketing | Redlands, CA |  | yes | [posting](https://www.esri.com/careers/5327946007?gh_jid=5327946007) |
+| Peloton | Sr. Product Manager | New York, New York |  | yes | [posting](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8438963) |
+| Reddit | Experience Program Manager, Events | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA |  | yes | [posting](https://job-boards.greenhouse.io/reddit/jobs/8477770) |
+| Western Union | Senior Product Designer | USA - CO - Denver; USA - GA - Atlanta |  | yes | [posting](https://job-boards.greenhouse.io/westernunion/jobs/4563652009) |
+| Zscaler | Staff Product Manager | Remote - USA |  | yes | [posting](https://job-boards.greenhouse.io/zscaler/jobs/5336490007) |
 
-## Every open posting in Track 2 – Creative Engineer (71)
+### Track 2 – Creative Engineer (1 new)
+
+| Company | Job title | Location | Early-career | In the US | Link |
+|---|---|---|---|---|---|
+| Nasdaq | UI Developer / AI Platform | Atlanta |  | yes | [posting](https://job-boards.greenhouse.io/nasdaq/jobs/4566109009) |
+
+### Track 3 – Engineer (8 new)
+
+| Company | Job title | Location | Early-career | In the US | Link |
+|---|---|---|---|---|---|
+| Accenture Federal Services | Full Stack Developer | Washington, DC |  | yes | [posting](https://boards.greenhouse.io/accenturefederalservices/jobs/4711113006?gh_jid=4711113006) |
+| Alloy | Senior Solutions Engineer, Strategic Accounts | Remote, United States |  | yes | [posting](https://www.alloy.com/about/jobs/detail?gh_jid=9001221002&gh_jid=9001221002) |
+| Commvault | Implementation Specialist, Professional Services | ACT - Australia (Remote) |  |  | [posting](https://job-boards.greenhouse.io/commvault/jobs/5517071008) |
+| Harness | Forward Deployed Engineer (Implementation Engineering) | Indianapolis, Indiana, United States; Ohio, United States |  | yes | [posting](https://www.harness.io/company/jobs/apply?gh_jid=5338764007&gh_jid=5338764007) |
+| JFrog | Full Stack Engineer | Bangalore |  |  | [posting](https://join.jfrog.com/job/?job=8512732&gh_jid=8512732) |
+| JFrog | Senior Solutions Engineer | LONDON |  |  | [posting](https://join.jfrog.com/job/?job=8516929&gh_jid=8516929) |
+| Nebius | Senior Customer AI Engineer - Token Factory | Remote - United States |  | yes | [posting](https://careers.nebius.com/?gh_jid=5082350101) |
+| NICE | Solutions Architect | Philippines - Manila |  |  | [posting](https://boards.eu.greenhouse.io/nice/jobs/5089450101?gh_jid=5089450101) |
+
+## Every open posting in Track 2 – Creative Engineer (72)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
@@ -76,6 +93,7 @@ None.
 | Lucid Motors | Sr. VR Technical Artist | Newark, CA |  | yes | [posting](https://lucidmotors.com/careers/search/5252521007?gh_jid=5252521007) |
 | Mindtickle | Lead Design Engineer | Pune, Maharashtra; Bengaluru, Karnataka |  |  | [posting](https://jobs.lever.co/mindtickle/a2bc1371-eade-465a-a017-46c746742baa) |
 | Minerva | Senior Design Engineer | New York City |  | yes | [posting](https://jobs.ashbyhq.com/minerva/b06da930-2eac-4eb2-b8ba-78868cda2889) |
+| Nasdaq | UI Developer / AI Platform | Atlanta |  | yes | [posting](https://job-boards.greenhouse.io/nasdaq/jobs/4566109009) |
 | NICE | AI Interaction Engineer, CX | Australia - Sydney |  |  | [posting](https://boards.eu.greenhouse.io/nice/jobs/5042073101?gh_jid=5042073101) |
 | NICE | Product Marketing Manager, AI Evangelism | Germany - Remote |  |  | [posting](https://boards.eu.greenhouse.io/nice/jobs/4999865101?gh_jid=4999865101) |
 | Notion | Design Engineer, Notion.com | New York, New York |  | yes | [posting](https://jobs.ashbyhq.com/notion/881d1ece-c6a4-476d-b18d-d699627195e5) |
@@ -108,9 +126,9 @@ None.
 | Writer | Design engineer (UK) | London, UK |  |  | [posting](https://jobs.ashbyhq.com/WRITER/fe8fd0fb-b605-4be1-b9a5-d296bfdc8c30) |
 | Writer | Design engineer (US) | New York City, NY; Chicago, IL; Seattle, WA; San Francisco, CA; Austin |  | yes | [posting](https://jobs.ashbyhq.com/WRITER/790a5187-c304-496c-9d45-2028815649a4) |
 
-## Every open early-career posting, all tracks (129; 87 in the US)
+## Every open early-career posting, all tracks (131; 89 in the US)
 
-### Track 1 – Creative (64)
+### Track 1 – Creative (66)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
@@ -175,6 +193,8 @@ None.
 | Veeva | Associate Product Manager - Vault CRM Suite | Massachusetts - Boston | yes | yes | [posting](https://jobs.lever.co/veeva/6bcc8228-5b43-43e5-b96b-d62679b8c64a) |
 | Veeva | Associate Product Manager - Vault CRM Suite | Massachusetts - Boston | yes | yes | [posting](https://jobs.lever.co/veeva/9a6eaa9b-0d86-4fd7-a687-17e70add8961) |
 | Vonage | Technical Writer (junior/mid) | Wrocław, Poland | yes |  | [posting](https://job-boards.greenhouse.io/vonage/jobs/8905434002) |
+| Western Union | Associate Product Manager | USA - GA - Atlanta | yes | yes | [posting](https://job-boards.greenhouse.io/westernunion/jobs/4564613009) |
+| Western Union | Associate Product Manager | USA - CO - Denver | yes | yes | [posting](https://job-boards.greenhouse.io/westernunion/jobs/4564654009) |
 | Zoox | Service Designer Intern [Summer 2027] | Foster City, CA | yes | yes | [posting](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a) |
 | Zoox | UX Designer Intern [Summer 2027] | Foster City, CA | yes | yes | [posting](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93) |
 | Zoox | UX Researcher Intern, Rider Experience [Summer 2027] | Foster City, CA | yes | yes | [posting](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) |
@@ -260,12 +280,12 @@ None.
 
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
-| Product Manager | 1,194 | 284 | 22 | Veeva, Stripe, Anduril, Databricks |
-| Project / Program Manager | 1,055 | 206 | 11 | Anduril, OpenAI, Anthropic, Zoox |
-| Product Designer | 253 | 107 | 13 | Palantir, Anduril, Stripe, Harvey |
-| AI Product Manager | 144 | 81 | 1 | Veeva, Wrike, Decagon, Sierra |
-| Creative Director / Art Director | 62 | 30 | 0 | Ogilvy, AKQA, WPP, Hasbro |
-| Design Manager / Design Lead | 58 | 37 | 0 | AbbVie, AKQA, IDEO, Nubank |
+| Product Manager | 1,192 | 284 | 24 | Veeva, Stripe, Anduril, Databricks |
+| Project / Program Manager | 1,045 | 204 | 11 | Anduril, OpenAI, Anthropic, Zoox |
+| Product Designer | 254 | 108 | 13 | Palantir, Anduril, Stripe, Harvey |
+| AI Product Manager | 140 | 80 | 1 | Veeva, Wrike, Sierra, Decagon |
+| Creative Director / Art Director | 61 | 29 | 0 | Ogilvy, AKQA, WPP, Hasbro |
+| Design Manager / Design Lead | 57 | 36 | 0 | AbbVie, AKQA, IDEO, Nubank |
 | Visual / Brand / Graphic Designer | 54 | 43 | 0 | Brex, SpaceX, Stripe, Render |
 | Technical Writer / Documentation Engineer | 47 | 22 | 3 | Anduril, Saronic, Palantir, ClickHouse |
 | UX Designer | 36 | 19 | 1 | Scopely, Ubiquiti, Canonical, OneTrust |
@@ -273,9 +293,9 @@ None.
 | AI Product Designer | 20 | 16 | 0 | Decagon, Dashlane, Five9, GitLab |
 | Responsible AI Specialist | 17 | 15 | 0 | SpaceX, Decagon, Strava, Adaptive Biotechnologies |
 | Content Designer / UX Writer | 15 | 13 | 1 | Harvey, Legora, Illumio, Perplexity |
-| Learning Experience Designer | 14 | 11 | 1 | Harvey, Duolingo, PointClickCare, OpenAI |
 | UI Designer | 14 | 7 | 0 | Ubiquiti, Scopely, Socure, Accenture Federal Services |
 | Experience Designer | 13 | 11 | 0 | AppFolio, Harvey, Decagon, TELUS Digital |
+| Learning Experience Designer | 13 | 10 | 1 | Harvey, Duolingo, PointClickCare, OpenAI |
 | Motion / Interactive Designer or Developer | 12 | 12 | 2 | Perplexity, Saronic, Deliveroo, Duolingo |
 | Instructional Designer | 10 | 5 | 5 | Qualtrics, Anduril, Mindtickle, AbbVie |
 | Design Systems Designer | 4 | 3 | 0 | Harvey, Canonical, Zscaler |
@@ -305,9 +325,9 @@ None.
 | Technical Artist | 10 | 5 | 0 | Riot Games, Scopely, Lucid Motors, Roblox |
 | Design Systems Engineer | 8 | 7 | 0 | Thumbtack, ClickHouse, LangChain, Legora |
 | Creative Developer / Creative Engineer | 5 | 5 | 1 | Accenture Federal Services, Duolingo, IDEO, Riot Games |
+| UI Engineer / UI Developer | 3 | 3 | 0 | Gamma, Anduril, Nasdaq |
 | UX Engineer | 3 | 3 | 0 | Ping Identity, Pinterest, Experian |
 | Accessibility Engineer / Specialist | 2 | 1 | 0 | Scopely |
-| UI Engineer / UI Developer | 2 | 2 | 0 | Gamma, Anduril |
 | XR / Spatial Experience Designer or Developer | 2 | 2 | 0 | Gecko Robotics, SpaceX |
 | Creative Technologist | 1 | 1 | 0 | Stability AI |
 | Design Technologist | 1 | 1 | 0 | Orca Security |
@@ -321,21 +341,21 @@ None.
 
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
-| Solutions Engineer / Solutions Architect | 1,121 | 177 | 8 | Databricks, MongoDB, Snowflake, Stripe |
-| Forward Deployed Engineer | 491 | 96 | 35 | Palantir, Databricks, OpenAI, Anduril |
-| Full-Stack Engineer | 457 | 141 | 6 | SpaceX, Affirm, OpenAI, Accenture Federal Services |
-| AI Engineer / Applied AI Engineer | 227 | 102 | 1 | OpenAI, DataCamp, Endava, Rubrik |
-| Customer Engineer / Implementation Engineer | 167 | 35 | 1 | Cloudflare, Veeva, Adyen, Stripe |
-| Front-End Engineer / Developer | 115 | 56 | 4 | Roblox, ClickUp, Brex, Harvey |
-| Automation / Workflow Engineer | 101 | 56 | 1 | Stripe, Accenture Federal Services, AbbVie, Grab |
+| Solutions Engineer / Solutions Architect | 1,118 | 177 | 8 | Databricks, MongoDB, Snowflake, Stripe |
+| Forward Deployed Engineer | 482 | 96 | 35 | Palantir, Databricks, OpenAI, Anduril |
+| Full-Stack Engineer | 458 | 142 | 6 | SpaceX, OpenAI, Affirm, Accenture Federal Services |
+| AI Engineer / Applied AI Engineer | 222 | 102 | 1 | OpenAI, DataCamp, Endava, Rubrik |
+| Customer Engineer / Implementation Engineer | 169 | 36 | 1 | Cloudflare, Veeva, Adyen, Stripe |
+| Front-End Engineer / Developer | 113 | 55 | 4 | Roblox, ClickUp, Brex, Harvey |
+| Automation / Workflow Engineer | 98 | 55 | 1 | Stripe, Accenture Federal Services, AbbVie, Grab |
 | Product Engineer | 95 | 37 | 1 | Esri, Docebo, Ashby, ClickHouse |
 | Growth Engineer / Marketing Technologist | 75 | 45 | 2 | Fivetran, Tailscale, ClickHouse, Sigma Computing |
 | Developer Advocate / Developer Relations | 60 | 34 | 0 | Elastic, Databricks, Supabase, Anthropic |
-| AI Agent Engineer / Developer | 56 | 25 | 1 | Cresta, Veeva, Dashlane, Nubank |
+| AI Agent Engineer / Developer | 55 | 24 | 1 | Cresta, Veeva, Dashlane, Nubank |
 | AI Evaluation / Evals | 41 | 19 | 1 | LangChain, Mercor, Anduril, Harvey |
 | Web Developer / Web Engineer | 20 | 12 | 3 | Esri, Canonical, Robinhood, Showpad |
 | Front-End / UI Platform Engineer | 9 | 8 | 0 | Stripe, Harvey, LangChain, Anduril |
-| LLM / Generative AI Application Developer | 6 | 4 | 1 | Accenture Federal Services, Dataiku, The New York Times, Experian |
+| LLM / Generative AI Application Developer | 5 | 4 | 1 | Dataiku, Accenture Federal Services, The New York Times, Experian |
 | Design Tooling / Design Infrastructure | 3 | 1 | 0 | Brex |
 | UI Programmer (games) | 2 | 1 | 0 | Epic Games |
 
