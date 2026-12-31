@@ -1,4 +1,4 @@
-# Digital Experience Engineering (INFO 7375): new postings, 2026-12-30
+# Digital Experience Engineering (INFO 7375): new postings, 2026-12-31
 
 ## Executive summary
 
@@ -6,13 +6,15 @@
 
 **Why read it.** These are the two groups worth checking every day. The full list of every open posting is in [jobs.csv](jobs.csv) and the full report is in [report.md](report.md).
 
-**What it found.** Nothing new today in these two groups. 48 postings are new since 2026-12-29 across all tracks, none of them in a core track or with an early-career title.
+**What it found.** Since 2026-12-30: 1 new in Track 2 – Creative Engineer; 0 new with an early-career title (0 in the US). Across all tracks 28 postings are new.
 
 The track of each job title is a proposal made by an AI. The course designers have not confirmed it.
 
-## New in Track 2 – Creative Engineer (0)
+## New in Track 2 – Creative Engineer (1)
 
-None today.
+| Company | Job title | Location | In the US | Link |
+|---|---|---|---|---|
+| Nebius | Structured Cabling Design Engineer | United States | yes | [posting](https://careers.nebius.com/?gh_jid=5083154101) |
 
 ## New early-career postings, all tracks (0)
 

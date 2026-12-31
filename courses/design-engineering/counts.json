@@ -1,12 +1,12 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-30",
- "postings_in_file": 231291,
- "open_postings": 82278,
+ "snapshot": "2026-12-31",
+ "postings_in_file": 232752,
+ "open_postings": 82138,
  "track_totals": {
-  "1": 2872,
-  "3": 2964,
-  "2": 72
+  "1": 2854,
+  "3": 2960,
+  "2": 73
  },
  "track_early": {
   "3": 64,
@@ -14,7 +14,7 @@
   "2": 1
  },
  "track_also": {
-  "2": 382,
+  "2": 383,
   "3": 22,
   "1": 2
  },
@@ -22,8 +22,8 @@
   {
    "title": "Design Engineer",
    "track": "2",
-   "postings": 25,
-   "companies": 14,
+   "postings": 26,
+   "companies": 15,
    "early": 0,
    "top_companies": [
     "Ashby",
@@ -53,6 +53,7 @@
     "Granola: Design Engineer (Web & Brand)",
     "Mindtickle: Lead Design Engineer",
     "Minerva: Senior Design Engineer",
+    "Nebius: Structured Cabling Design Engineer",
     "Notion: Design Engineer, Notion.com",
     "Palantir: Web Design Engineer",
     "Perplexity: Design Engineer, Growth & Marketing",
@@ -180,7 +181,7 @@
   {
    "title": "Front-End Engineer / Developer",
    "track": "3",
-   "postings": 113,
+   "postings": 114,
    "companies": 55,
    "early": 4,
    "top_companies": [
@@ -254,7 +255,7 @@
   {
    "title": "Product Engineer",
    "track": "3",
-   "postings": 95,
+   "postings": 96,
    "companies": 37,
    "early": 1,
    "top_companies": [
@@ -262,7 +263,7 @@
     "Docebo",
     "Ashby",
     "ClickHouse",
-    "Render"
+    "HelloFresh"
    ],
    "early_examples": [
     "Formlabs: Product Engineer, Early Career (Budapest, HU)"
@@ -318,7 +319,7 @@
    "title": "Growth Engineer / Marketing Technologist",
    "track": "3",
    "postings": 76,
-   "companies": 46,
+   "companies": 47,
    "early": 2,
    "top_companies": [
     "Fivetran",
@@ -392,6 +393,7 @@
     "Sigma Computing: GTM Engineer",
     "Sigma Computing: Lead GTM Engineer",
     "Sigma Computing: Lead GTM Engineer",
+    "Socure: Growth Engineer",
     "Tailscale: GTM Engineer",
     "Tailscale: GTM Engineer",
     "Tailscale: GTM Engineer",
@@ -406,14 +408,13 @@
     "ZoomInfo: Senior GTM Engineer",
     "Zscaler: Principal Technical Marketing Engineer",
     "Zscaler: Principal Technical Marketing Engineer",
-    "Zscaler: Principal Technical Marketing Engineer",
     "Zscaler: Senior Technical Marketing Engineer"
    ],
    "examples": [
     "GTM Engineer",
     "Marketing Engineer, Paid Media",
     "Senior GTM Engineer",
-    "Principal Technical Marketing Engineer"
+    "Growth Engineer"
    ]
   },
   {
@@ -659,8 +660,8 @@
   {
    "title": "AI Agent Engineer / Developer",
    "track": "3",
-   "postings": 55,
-   "companies": 24,
+   "postings": 51,
+   "companies": 22,
    "early": 1,
    "top_companies": [
     "Cresta",
@@ -694,8 +695,6 @@
     "Dashlane: Senior Product Designer, AI Agents & Assistants",
     "Dashlane: Staff Product Manager, AI Agents & Assistants",
     "Dashlane: Staff Product Manager, AI Agents & Assistants",
-    "Endava: QA Automation Lead with AI Agent Testing experience",
-    "Endava: Senior Automation Tester with AI Agent Testing experience",
     "Netgear: Windows Desktop Agent Developer",
     "Netskope: AI Agent Developer",
     "Netskope: AI Agent Quality Engineer",
@@ -706,8 +705,6 @@
     "Nuro: Senior/Staff Software Engineer, AI Agent Infrastructure",
     "Observe.AI: AI Agent Engineer, Client Facing",
     "Observe.AI: AI Agent Experience Designer",
-    "Otter.ai: Senior Software Engineer, AI Agent & LLM",
-    "Otter.ai: Software Engineer, AI Agent & LLM",
     "Payoneer: Principal Product Manager, AI Agent Platform",
     "Replicant: Engineering Manager, Agent Engineering",
     "Replit: AI Agent Security Architect",
@@ -786,7 +783,7 @@
     "C3 AI: Forward Deployed Engineer,  New Grad 2027",
     "Coinbase: Forward Deployed Engineer Intern (HR Technology)",
     "Cresta: Forward Deployed Engineering Intern (AI Agent)",
-    "Databricks: AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+    "Databricks: AI FDE (Forward Deployed Engineer) - New Grad (2027)",
     "Databricks: Associate Forward Deployed Engineer",
     "Domino Data Lab: Forward Deployed Engineer, Intern - Campus Recruiting 2027",
     "Legora: Junior/Mid-level Forward Deployed Engineer",
@@ -819,8 +816,8 @@
   {
    "title": "Solutions Engineer / Solutions Architect",
    "track": "3",
-   "postings": 1119,
-   "companies": 180,
+   "postings": 1122,
+   "companies": 178,
    "early": 8,
    "top_companies": [
     "Databricks",
@@ -949,7 +946,7 @@
   {
    "title": "Automation / Workflow Engineer",
    "track": "3",
-   "postings": 101,
+   "postings": 98,
    "companies": 56,
    "early": 1,
    "top_companies": [
@@ -964,8 +961,8 @@
    ],
    "all_matches": null,
    "examples": [
-    "Senior Automation Engineer",
     "Automation Engineer",
+    "Senior Automation Engineer",
     "Integration Engineer",
     "Vehicle Integration Engineer"
    ]
@@ -1013,8 +1010,8 @@
   {
    "title": "Product Designer",
    "track": "1",
-   "postings": 254,
-   "companies": 108,
+   "postings": 255,
+   "companies": 109,
    "early": 13,
    "top_companies": [
     "Palantir",
@@ -1228,11 +1225,12 @@
     "SpaceX",
     "Stripe",
     "Render",
-    "Bill.com"
+    "Accenture Federal Services"
    ],
    "early_examples": [],
    "all_matches": [
     "Accenture Federal Services: Graphic Designer",
+    "Accenture Federal Services: Senior Visual Designer",
     "Accor: Marcom Executive & Graphic Designer",
     "Affirm: Visual Designer II",
     "Baseten: Brand Designer",
@@ -1244,6 +1242,7 @@
     "Brex: Staff Brand Designer",
     "Canonical: Visual Designer",
     "CoStar: Brand Designer",
+    "Coalfire: Graphic Designer & Content Creator",
     "Dapper Labs: Graphic Designer",
     "Discord: Senior Staff Brand Designer",
     "Docebo: Brand Designer",
@@ -1254,7 +1253,6 @@
     "Flexport: Senior Brand Designer",
     "Freshworks: Senior Graphic Designer",
     "Freshworks: Senior Graphic Designer",
-    "Gusto: Staff Brand Designer",
     "Harvey: Staff Product Brand Designer",
     "HeyGen: Brand Designer (Contract)",
     "IDEO: Senior Visual Communication Designer",
@@ -1272,7 +1270,6 @@
     "Ripple: Senior Brand Designer",
     "Robinhood: Staff Visual Designer, Product Creative",
     "Rocket Lab: Graphic Designer",
-    "Rocket Lab: Senior Graphic Designer",
     "Saronic: Brand Designer",
     "Skydio: Senior Brand Designer",
     "SpaceX: Graphic Designer (Starlink)",
@@ -1491,8 +1488,8 @@
   {
    "title": "Learning Experience Designer",
    "track": "1",
-   "postings": 13,
-   "companies": 10,
+   "postings": 14,
+   "companies": 11,
    "early": 1,
    "top_companies": [
     "Harvey",
@@ -1506,6 +1503,7 @@
    ],
    "all_matches": [
     "Adyen: Senior Learning Experience Designer - Global L&D",
+    "Carvana: Learning Experience, Program Manager",
     "Duolingo: Learning Designer, Indian Languages",
     "Duolingo: Senior Learning Designer, Indian Languages",
     "Harvey: Learning Experience Designer, Agentic Content",
@@ -1774,8 +1772,8 @@
   {
    "title": "Customer Engineer / Implementation Engineer",
    "track": "3",
-   "postings": 169,
-   "companies": 36,
+   "postings": 170,
+   "companies": 37,
    "early": 1,
    "top_companies": [
     "Cloudflare",
@@ -1931,7 +1929,7 @@
   {
    "title": "Full-Stack Engineer",
    "track": "3",
-   "postings": 454,
+   "postings": 452,
    "companies": 143,
    "early": 6,
    "top_companies": [
@@ -1960,8 +1958,8 @@
   {
    "title": "Product Manager",
    "track": "1",
-   "postings": 1190,
-   "companies": 285,
+   "postings": 1185,
+   "companies": 286,
    "early": 24,
    "top_companies": [
     "Veeva",
@@ -2004,8 +2002,8 @@
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1055,
-   "companies": 204,
+   "postings": 1041,
+   "companies": 203,
    "early": 10,
    "top_companies": [
     "Anduril",
@@ -2261,14 +2259,14 @@
    ]
   }
  ],
- "matched": 5870,
+ "matched": 5849,
  "first_run": false,
- "previous_snapshot": "2026-12-29",
- "new": 48,
- "closed": 47,
+ "previous_snapshot": "2026-12-30",
+ "new": 28,
+ "closed": 53,
  "track_new": {
-  "1": 24,
-  "2": 0,
-  "3": 24
+  "1": 7,
+  "2": 1,
+  "3": 20
  }
 }

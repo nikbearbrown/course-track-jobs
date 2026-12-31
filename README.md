@@ -14,13 +14,13 @@ them, which are open to people at the start of a career, and what is new since y
 <!-- headline:start -->
 ### Digital Experience Engineering (INFO 7375)
 
-Snapshot **2026-12-30**: 5,870 open postings matched, out of 82,278 searched. Files: [new today](courses/design-engineering/new-today.md), [full report](courses/design-engineering/report.md), [every posting](courses/design-engineering/jobs.csv).
+Snapshot **2026-12-31**: 5,849 open postings matched, out of 82,138 searched. Files: [new today](courses/design-engineering/new-today.md), [full report](courses/design-engineering/report.md), [every posting](courses/design-engineering/jobs.csv).
 
 | Track | Open postings | With an early-career title | New since the last run |
 |---|---:|---:|---:|
-| Track 1 – Creative | 2,872 | 65 | 24 |
-| Track 2 – Creative Engineer | 72 | 1 | 0 |
-| Track 3 – Engineer | 2,964 | 64 | 24 |
+| Track 1 – Creative | 2,854 | 65 | 7 |
+| Track 2 – Creative Engineer | 73 | 1 | 1 |
+| Track 3 – Engineer | 2,960 | 64 | 20 |
 <!-- headline:end -->
 
 **What to keep in mind.** Which track a job title belongs to is a proposal made by an AI. The course designers
