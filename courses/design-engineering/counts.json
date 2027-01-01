@@ -1,12 +1,12 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2026-12-31",
- "postings_in_file": 232752,
- "open_postings": 82138,
+ "snapshot": "2027-01-01",
+ "postings_in_file": 234516,
+ "open_postings": 82071,
  "track_totals": {
-  "1": 2854,
-  "3": 2960,
-  "2": 73
+  "1": 2845,
+  "3": 2943,
+  "2": 72
  },
  "track_early": {
   "3": 64,
@@ -14,7 +14,7 @@
   "2": 1
  },
  "track_also": {
-  "2": 383,
+  "2": 384,
   "3": 22,
   "1": 2
  },
@@ -134,19 +134,13 @@
   {
    "title": "Design Technologist",
    "track": "2",
-   "postings": 1,
-   "companies": 1,
+   "postings": 0,
+   "companies": 0,
    "early": 0,
-   "top_companies": [
-    "Orca Security"
-   ],
+   "top_companies": [],
    "early_examples": [],
-   "all_matches": [
-    "Orca Security: AI Design Technologist"
-   ],
-   "examples": [
-    "AI Design Technologist"
-   ]
+   "all_matches": [],
+   "examples": []
   },
   {
    "title": "Creative Developer / Creative Engineer",
@@ -181,15 +175,15 @@
   {
    "title": "Front-End Engineer / Developer",
    "track": "3",
-   "postings": 114,
+   "postings": 115,
    "companies": 55,
    "early": 4,
    "top_companies": [
     "Roblox",
     "ClickUp",
+    "Accenture Federal Services",
     "Brex",
-    "Harvey",
-    "LangChain"
+    "Harvey"
    ],
    "early_examples": [
     "Lyft: Software Engineer Intern, Frontend (Summer 2027)",
@@ -636,8 +630,8 @@
   {
    "title": "AI Engineer / Applied AI Engineer",
    "track": "3",
-   "postings": 223,
-   "companies": 103,
+   "postings": 222,
+   "companies": 102,
    "early": 1,
    "top_companies": [
     "OpenAI",
@@ -816,7 +810,7 @@
   {
    "title": "Solutions Engineer / Solutions Architect",
    "track": "3",
-   "postings": 1122,
+   "postings": 1108,
    "companies": 178,
    "early": 8,
    "top_companies": [
@@ -946,8 +940,8 @@
   {
    "title": "Automation / Workflow Engineer",
    "track": "3",
-   "postings": 98,
-   "companies": 56,
+   "postings": 99,
+   "companies": 57,
    "early": 1,
    "top_companies": [
     "Stripe",
@@ -970,8 +964,8 @@
   {
    "title": "Responsible AI Specialist",
    "track": "1",
-   "postings": 17,
-   "companies": 15,
+   "postings": 16,
+   "companies": 14,
    "early": 0,
    "top_companies": [
     "SpaceX",
@@ -997,8 +991,7 @@
     "SpaceX: Security Engineer, GRC Frameworks & AI Governance",
     "SpaceX: Security Engineer, GRC Frameworks & AI Governance",
     "SpaceX: Security Engineer, GRC Frameworks & AI Governance",
-    "Strava: Director, Privacy & AI Governance (DPO)",
-    "Trace3: Architect | GRC/AI Governance (Remote)"
+    "Strava: Director, Privacy & AI Governance (DPO)"
    ],
    "examples": [
     "Security Engineer, GRC Frameworks & AI Governance",
@@ -1010,8 +1003,8 @@
   {
    "title": "Product Designer",
    "track": "1",
-   "postings": 255,
-   "companies": 109,
+   "postings": 254,
+   "companies": 108,
    "early": 13,
    "top_companies": [
     "Palantir",
@@ -1772,7 +1765,7 @@
   {
    "title": "Customer Engineer / Implementation Engineer",
    "track": "3",
-   "postings": 170,
+   "postings": 169,
    "companies": 37,
    "early": 1,
    "top_companies": [
@@ -1929,8 +1922,8 @@
   {
    "title": "Full-Stack Engineer",
    "track": "3",
-   "postings": 452,
-   "companies": 143,
+   "postings": 449,
+   "companies": 144,
    "early": 6,
    "top_companies": [
     "SpaceX",
@@ -1958,8 +1951,8 @@
   {
    "title": "Product Manager",
    "track": "1",
-   "postings": 1185,
-   "companies": 286,
+   "postings": 1182,
+   "companies": 285,
    "early": 24,
    "top_companies": [
     "Veeva",
@@ -1995,14 +1988,14 @@
    "examples": [
     "Senior Product Manager",
     "Product Manager",
-    "Principal Product Manager",
-    "Staff Product Manager"
+    "Staff Product Manager",
+    "Principal Product Manager"
    ]
   },
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1041,
+   "postings": 1038,
    "companies": 203,
    "early": 10,
    "top_companies": [
@@ -2114,7 +2107,7 @@
   {
    "title": "Creative Director / Art Director",
    "track": "1",
-   "postings": 59,
+   "postings": 58,
    "companies": 27,
    "early": 0,
    "top_companies": [
@@ -2133,7 +2126,6 @@
     "AKQA: Senior Art Director",
     "AKQA: Senior Art Director",
     "Airbnb: Creative Director Copy, Social",
-    "Block: Creative Director, Block",
     "Block: Creative Director, Experiential",
     "Datadog: Art Director - Brand",
     "Duolingo: Associate Creative Director",
@@ -2259,14 +2251,14 @@
    ]
   }
  ],
- "matched": 5849,
+ "matched": 5822,
  "first_run": false,
- "previous_snapshot": "2026-12-30",
- "new": 28,
- "closed": 53,
+ "previous_snapshot": "2026-12-31",
+ "new": 9,
+ "closed": 37,
  "track_new": {
-  "1": 7,
-  "2": 1,
-  "3": 20
+  "1": 3,
+  "2": 0,
+  "3": 6
  }
 }
