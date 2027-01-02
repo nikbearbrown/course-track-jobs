@@ -1,43 +1,40 @@
-# Digital Experience Engineering (INFO 7375): job search by track, 2027-01-01
+# Digital Experience Engineering (INFO 7375): job search by track, 2027-01-02
 
 ## Executive summary
 
-**What this is.** The day's search of 82,071 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
+**What this is.** The day's search of 82,004 open job postings for the 68 job titles mapped to this course's tracks. A server runs it each morning on postings it has already collected from company job boards.
 
 **Why read it.** To see what is open now for each track, what appeared since the last run, and which postings are open to people at the start of a career.
 
 **What it found.**
 
-- **Track 1 – Creative:** 2,845 open postings, 65 with an early-career word in the title; 3 new since 2026-12-31.
-- **Track 2 – Creative Engineer:** 72 open postings, 1 with an early-career word in the title; 0 new since 2026-12-31.
-- **Track 3 – Engineer:** 2,943 open postings, 64 with an early-career word in the title; 6 new since 2026-12-31.
-- **Closed since 2026-12-31:** 37 postings that matched last time are no longer open.
+- **Track 1 – Creative:** 2,848 open postings, 65 with an early-career word in the title; 4 new since 2027-01-01.
+- **Track 2 – Creative Engineer:** 72 open postings, 1 with an early-career word in the title; 0 new since 2027-01-01.
+- **Track 3 – Engineer:** 2,945 open postings, 64 with an early-career word in the title; 2 new since 2027-01-01.
+- **Closed since 2027-01-01:** 4 postings that matched last time are no longer open.
 - **The track of each title is a proposal made by an AI.** The course designers have not confirmed it.
 
-## New since 2026-12-31
+## New since 2027-01-01
 
-### Track 1 – Creative (3 new)
+### Track 1 – Creative (4 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| Nebius | Senior Technical Program Manager – GPU & Cloud Capacity Planning (Agentic Search) | Amsterdam, Netherlands |  |  | [posting](https://careers.nebius.com/?gh_jid=5088575101) |
-| Stanford Medicine Children's Health | Radiology Program Manager - Quality, Safety and Research | PALO ALTO, CA, United States |  | yes | [posting](https://jobs.smartrecruiters.com/stanfordmedicinechildrenshealth/3743990017678076) |
-| Western Union | Regulatory Compliance Project Manager | IRE - Dublin |  |  | [posting](https://job-boards.greenhouse.io/westernunion/jobs/4564978009) |
+| Block | Creative Director, Block | New York, NY, United States of America |  | yes | [posting](http://block.xyz/careers/jobs/5522132008?gh_jid=5522132008) |
+| ClickHouse | Staff Product Manager, Connectors | United States; Denver; Chicago; Seattle; New York; Los Angeles; Boston |  | yes | [posting](https://jobs.ashbyhq.com/clickhouse/a4efab7c-64d1-43d8-a194-02c5d89d2b56) |
+| N26 | Senior Product Manager - Screening & Alerts Platform | Berlin |  |  | [posting](https://n26.com/en-eu/careers/positions/8500440?gh_jid=8500440) |
+| N26 | Senior Product Manager - Screening & Alerts Platform | Barcelona |  |  | [posting](https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740) |
 
 ### Track 2 – Creative Engineer (0 new)
 
 None.
 
-### Track 3 – Engineer (6 new)
+### Track 3 – Engineer (2 new)
 
 | Company | Job title | Location | Early-career | In the US | Link |
 |---|---|---|---|---|---|
-| ClickUp | Senior Solutions Engineer / Commercial | United States - San Diego Office; United States - Dallas Office; Unite |  | yes | [posting](https://jobs.ashbyhq.com/clickup/9d8d9598-1367-4626-877f-800440e0172d) |
-| Coupa | Sr AI Engineer - 11853 | Prague |  |  | [posting](https://jobs.lever.co/coupa/5c37ec52-b456-458a-ad29-161e838c2fa1) |
-| Tanium | Solution Engineer | Seoul, South Korea |  |  | [posting](https://job-boards.greenhouse.io/tanium/jobs/8488258) |
-| Western Union | Senior Full-Stack Developer | USA - GA - Atlanta |  | yes | [posting](https://job-boards.greenhouse.io/westernunion/jobs/4564263009) |
-| Western Union | Senior Full-Stack Developer, Blockchain Focus | USA - GA - Atlanta |  | yes | [posting](https://job-boards.greenhouse.io/westernunion/jobs/4564255009) |
-| Western Union | Senior QA Automation Engineer | USA - GA - Atlanta |  | yes | [posting](https://job-boards.greenhouse.io/westernunion/jobs/4564257009) |
+| Turing | Principal AI Engineer | New York, New York, United States |  | yes | [posting](https://job-boards.greenhouse.io/turing/jobs/6306839004) |
+| Turing | Staff Forward Deployed Engineer | New York, New York, United States |  | yes | [posting](https://job-boards.greenhouse.io/turing/jobs/6306840004) |
 
 ## Every open posting in Track 2 – Creative Engineer (72)
 
@@ -269,11 +266,11 @@ None.
 
 | Job title | Open postings | Companies | Early-career titles | Who posts it |
 |---|---:|---:|---:|---|
-| Product Manager | 1,182 | 285 | 24 | Veeva, Stripe, Anduril, Databricks |
-| Project / Program Manager | 1,038 | 203 | 10 | Anduril, OpenAI, Anthropic, Zoox |
+| Product Manager | 1,185 | 287 | 24 | Veeva, Stripe, Anduril, Databricks |
+| Project / Program Manager | 1,037 | 203 | 10 | Anduril, OpenAI, Anthropic, Zoox |
 | Product Designer | 254 | 108 | 13 | Palantir, Anduril, Stripe, Harvey |
-| AI Product Manager | 139 | 79 | 1 | Veeva, Wrike, Sierra, Decagon |
-| Creative Director / Art Director | 58 | 27 | 0 | Ogilvy, AKQA, WPP, Hasbro |
+| AI Product Manager | 140 | 80 | 1 | Veeva, Wrike, Sierra, Decagon |
+| Creative Director / Art Director | 59 | 27 | 0 | Ogilvy, AKQA, WPP, Hasbro |
 | Design Manager / Design Lead | 57 | 36 | 0 | AbbVie, AKQA, IDEO, Nubank |
 | Visual / Brand / Graphic Designer | 54 | 43 | 0 | Brex, SpaceX, Stripe, Render |
 | Technical Writer / Documentation Engineer | 47 | 22 | 3 | Anduril, Saronic, Palantir, ClickHouse |
@@ -334,7 +331,7 @@ None.
 | Forward Deployed Engineer | 483 | 97 | 35 | Palantir, Databricks, OpenAI, Anduril |
 | Full-Stack Engineer | 449 | 144 | 6 | SpaceX, OpenAI, Affirm, Accenture Federal Services |
 | AI Engineer / Applied AI Engineer | 222 | 102 | 1 | OpenAI, DataCamp, Endava, Rubrik |
-| Customer Engineer / Implementation Engineer | 169 | 37 | 1 | Cloudflare, Veeva, Adyen, Stripe |
+| Customer Engineer / Implementation Engineer | 171 | 37 | 1 | Cloudflare, Veeva, Adyen, Stripe |
 | Front-End Engineer / Developer | 115 | 55 | 4 | Roblox, ClickUp, Accenture Federal Services, Brex |
 | Automation / Workflow Engineer | 99 | 57 | 1 | Stripe, Accenture Federal Services, AbbVie, Grab |
 | Product Engineer | 96 | 37 | 1 | Esri, Docebo, Ashby, ClickHouse |

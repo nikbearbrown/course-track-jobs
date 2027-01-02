@@ -1,11 +1,11 @@
 {
  "course": "Digital Experience Engineering (INFO 7375)",
- "snapshot": "2027-01-01",
- "postings_in_file": 234516,
- "open_postings": 82071,
+ "snapshot": "2027-01-02",
+ "postings_in_file": 235224,
+ "open_postings": 82004,
  "track_totals": {
-  "1": 2845,
-  "3": 2943,
+  "1": 2848,
+  "3": 2945,
   "2": 72
  },
  "track_early": {
@@ -839,8 +839,8 @@
   {
    "title": "AI Product Manager",
    "track": "1",
-   "postings": 139,
-   "companies": 79,
+   "postings": 140,
+   "companies": 80,
    "early": 1,
    "top_companies": [
     "Veeva",
@@ -1765,7 +1765,7 @@
   {
    "title": "Customer Engineer / Implementation Engineer",
    "track": "3",
-   "postings": 169,
+   "postings": 171,
    "companies": 37,
    "early": 1,
    "top_companies": [
@@ -1951,8 +1951,8 @@
   {
    "title": "Product Manager",
    "track": "1",
-   "postings": 1182,
-   "companies": 285,
+   "postings": 1185,
+   "companies": 287,
    "early": 24,
    "top_companies": [
     "Veeva",
@@ -1995,7 +1995,7 @@
   {
    "title": "Project / Program Manager",
    "track": "1",
-   "postings": 1038,
+   "postings": 1037,
    "companies": 203,
    "early": 10,
    "top_companies": [
@@ -2107,7 +2107,7 @@
   {
    "title": "Creative Director / Art Director",
    "track": "1",
-   "postings": 58,
+   "postings": 59,
    "companies": 27,
    "early": 0,
    "top_companies": [
@@ -2126,6 +2126,7 @@
     "AKQA: Senior Art Director",
     "AKQA: Senior Art Director",
     "Airbnb: Creative Director Copy, Social",
+    "Block: Creative Director, Block",
     "Block: Creative Director, Experiential",
     "Datadog: Art Director - Brand",
     "Duolingo: Associate Creative Director",
@@ -2251,14 +2252,14 @@
    ]
   }
  ],
- "matched": 5822,
+ "matched": 5827,
  "first_run": false,
- "previous_snapshot": "2026-12-31",
- "new": 9,
- "closed": 37,
+ "previous_snapshot": "2027-01-01",
+ "new": 6,
+ "closed": 4,
  "track_new": {
-  "1": 3,
+  "1": 4,
   "2": 0,
-  "3": 6
+  "3": 2
  }
 }
